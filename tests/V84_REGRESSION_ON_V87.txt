@@ -1,0 +1,11 @@
+PASS nouvelle donne après trois Passe
+PASS nouvelle donne commençant par Passe
+PASS nouvelle donne après passe général
+PASS le quatrième Passe ferme la donne courante
+PASS continuation normale
+PASS restart rapide V72 conservé
+PASS Passe reste une continuation hors enchère fermée
+PASS X ne peut pas ouvrir une nouvelle donne
+PASS snapshot avant remplacement alternatif
+PASS branche affichage statut terminal
+RESULT 10/10

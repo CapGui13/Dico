@@ -1,0 +1,69 @@
+DICTIONNAIRE JESS — V86 — EXTRAITS SOURCE 3eF / 4eF
+======================================================================
+Source : 02 - Ouverture mineure/07 - 3eF & 4eF.docx
+
+Extraits exacts récupérés du corpus Jess intégral ; aucune réécriture dans cette annexe.
+
+§0 — La 3e couleur forcing
+§2 — 2e enchère du répondant : la 3e couleur forcing
+§3 — Il n’existe que 3 séquences
+§8 — Avec cette redemande dans sa couleur d’ouverture, l’ouvreur se zone 11-16H
+§10 — Après la 3eF, il devra donner le plein de sa main et donc indiquer s’il est mini ou maxi via sa 3e enchère
+§11 — On considère qu’il est mini s’il a 11-13H
+§12 — et maxi avec   13-16H
+§16 — Les réponses à la 3eF par ordre de priorité :
+§17 — 1 - Soutien de la M du répondant			3 cartes, voire parfois 2 si pas de meilleure enchère
+§18 — 2 - Enchère à SA					Arrêt dans les deux couleurs restantes
+§19 — 3 - Répétition de la couleur d’ouverture		6 cartes au moins correctes
+§20 — 4 - Soutien de la 3e couleur		Exception : sur la 3eF à 2♥ ; cf infra
+§21 — 5 - 4e couleur					Souvent un surplus de force, sans enchère naturelle disponible
+§27 — La priorité de l’ouvreur est de montrer avoir ♠3 même s’il a également ♥4
+§28 — D’une part, l’enchère de 2♠ est plus économique, d’autre part si le répondant a ♥4 il a forcément ♠5, donc il y a double fit alors que la réciproque n’est pas vraie : il peut y avoir fit 5/3 à ♠ sans fit 4/4 à ♥
+§29 — A défaut	d’avoir ♠3, s’il a ♥4 l’ouvreur doit obligatoirement l’annoncer même s’il a une main mini
+§30 — On ne joue donc pas le gadget du Splinter à 4♣ (montrant spécifiquement un 3451), ce qui évite de dépasser le palier de 3SA alors que le répondant peut avoir utilisé la 4eF parce qu’il a un pb à ♥ sans ♠5
+§34 — Les enchères de zone A (11-13H)		Elles sont NF !
+§36 — - Soutien de la majeure du répondant sans saut : prioritaire dès qu’on a 3 cartes
+§37 — Peut se faire avec seulement 2 cartes si pas de meilleure enchère
+§41 — - 2SA : dénie un soutien de 3 cartes, garantit l’arrêt dans les couleurs non encore nommées naturellement
+§44 — - Répétition de la mineure d’ouverture : couleur 6e correcte, sans meilleure information à donner
+§48 — Les enchères de zone B (13H-16HL)		Elles sont FM
+§49 — Elles montrent souvent un jeu non-rég, car sinon on aurait ouvert de 1SA dans la zone 15-16H
+§51 — - Soutien de la majeure du répondant à saut : garantit 3 cartes
+§53 — - 3SA : tenue dans les deux couleurs restantes, souvent singleton dans la couleur du partenaire
+§55 — - Soutien de la 3e couleur : dépend selon que c’est ♦ ou ♥
+§56 — > ♦	♦4, jamais 3 cartes dans la majeure, souvent un 64xx ou 5431 ♣♦ (trop faible pour bicolore cher)
+§57 — Si on est trop faible (zone A), on se contente alors de répéter les ♣
+§58 — > ♥	♥4, SANS DISTINCTION DE ZONE, c’est une exception afin de pouvoir retrouver un fit 4/4
+§59 — On sera parfois trop haut, si l’ouvreur n’a que 12H et le répondant 11 sans même ♥4. Tant pis.
+§64 — - 4e couleur : elle peut-être chère ou éco
+§70 — > Chère	> main de zone B, sans enchère naturelle satisfaisante
+§71 — Ce n’est PAS FORCEMENT AFFIRMATIF (ne promet pas une tenue), NI INTERROGATIF (ne dénie pas une tenue)
+§72 — Parfois la seule enchère utilisable pour montrer une main forte sans autre élément
+§73 — > pas de soutien, pas de gardes dans les couleurs restantes
+§83 — > Eco > une seule séquence, doublement ambigüe, autant en force (11H-16HL) qu’en localisation des honneurs
+§85 — Peut montrer ♥4, mais pas nécessairement
+§86 — Ou ♣6 trop mauvais pour être répétés (RVxxxx), dans la zone A
+§87 — Ou une tenue à ♥ sans tenue ♦ ; ou l’inverse ; voire pas de tenue du tout dans ces couleurs
+§88 — Ou une main de zone B sans enchère naturelle satisfaisante
+§89 — Cette enchère correspond souvent à des mains 6322 de 14H, légèrement trop faibles pour répétition à saut
+§102 — La nomination d’une couleur après une 3eF y promet en principe une force (y compris s’il s’agit de la 3eF elle-même)
+§111 — Note : l’EE à 2SA promet forcément M5 puisqu’avec 4 cartes sans problème d’arrêt le répondant aurait annoncé 2SA au T2
+§112 — C’est donc une sorte d’enchère impossible, prenant un sens conventionnel
+§113 — L’ouvreur mini revient à 3M, sur quoi le répondant mini également peut passer
+§123 — Répétition de la troisième couleur sur, et uniquement sur, l'enchère de 2SA de l'ouvreur
+§124 — Comme il n'y a plus de raison de rechercher une tenue, cette enchère est naturelle et décrit un 5-5 encourageant (comme on joue le Bessis, je dirais que c’est exactement 10H voire 11 mal faits (par exemple très court dans la couleur d’ouverture), trop fort pour un Bessis mais un peu trop faible pour imposer la manche). Avec un 5-5 forcing, le répondant aurait directement fait un saut dans sa deuxième couleur dès sa deuxième enchère. Le cas le plus utile est la répétition des ♥.
+§132 — 3eF naturelle
+§133 — Lorsqu’après la répétition de sa mineure par l’ouvreur, la 2e enchère du répondant ne correspond pas à la collante
+§134 — Inférence du Bessis : garantit 10H+
+§138 — 2♠ pouvant être une simple préférence avec 2 cartes
+§141 — Avec 6-9 H on passe par le Bessis et à partir de 11H bien faits on saute directement à 3C (FM) sur 2T. Donc ça correspondrait à une main de 10H ou 11 mal faits – par exemple très court dans la couleur d’ouverture (ne justifiant pas d’imposer la manche face à l’ouverture d’1T). En tout cas ça ne peut être que propositionnel de manche puisqu’un 55 FM s’annonce par un saut à 3C sur 2T (cf. fiche 3eF Levy + décodeur FB) et je pense que c’est pas mal de pouvoir proposer la manche plutôt que de l’imposer avec la main que je viens de décrire
+§146 — Avec un 55 de 6-9 H, on passe par le Bessis
+§147 — Avec un 55 limite (10-11-H), 1♠ suivi de 3♥ sur tout redemande (qui ici est forcément naturel quelle que soit la redemande puisqu’on n’est pas dans un cas de 3eF artificielle – collante)
+§149 — Notes :
+§150 — - Ici 2SA n’est pas EE agréant le fit à ♠, car 2♥ étant nat (couleur tenue), il faut pouvoir montrer la tenue dans la 4e couleur via une enchère à SA
+§151 — - 3♠ est une enchère limite (et non Propex), 2♠ pouvant être une préférence
+§155 — Dans les séquences où l’on peut recourir à une 3eF artificielle (collante), nommer une autre couleur dénie la possession d’une M5+. Ex :
+§160 — Mais ce raisonnement n’est pas valable dans le cas de la 3eF naturelle :
+§169 — Contrairement au standard, nous ne jouons pas la 4eF 100 % autoforcing : en cas de redemande à SA, l’ouvreur doit donner le plein sa main et le répondant peut donc passer avec 11H sur une redemande à 2SA.
+§174 — Comme pour la 3eF, le soutien au palier de 3 de la 4eF garantit au moins 14H si c’est une mineure. En revanche, il doit se faire dès 12H (mais reste bien entendu forcing de manche car non limité) s’il s’agit d’une majeure afin de ne pas rater le fit. Cela conduira parfois à jouer des manches en majeure à 23H mais la priorité est donnée à la découverte du fit majeur.
+§176 — La répétition de la 4e couleur lorsque l’arrêt n’y a pas déjà été annoncé est à interpréter a priori comme une demande d’arrêt et non comme une enchère naturelle (alors que la répétition de la 3eF par son auteur y promet au contraire a minima une force).

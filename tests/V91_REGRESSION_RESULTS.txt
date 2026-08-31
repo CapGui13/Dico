@@ -1,0 +1,105 @@
+V91 REGRESSION SUITE
+====================
+UTC 2026-08-20T16:38:01Z
+
+### tests/v89_selftest.js
+[OK] Collision cœur attestée : Jess FM vs Chailley NF
+[OK] Collision pique attestée : singleton Jess vs sans singleton Chailley
+[OK] Le cas utilisateur 3♣ est bien une fiche Chailley sous la barrière
+[OK] La branche cœur symétrique est également protégée
+[OK] Mode Chailley exclusif reste consultable
+[OK] Séquences Jess prévues sans sens autonome restent hors du garde V89
+[OK] Le garde est branché sur affichage + hints + index complet + labels
+[OK] Runtimes métier inchangés depuis V88
+
+### tests/v88_selftest.js
+[OK] Index léger Chailley fidèle au runtime complet
+[OK] Régression visuelle reproduite : Jess et Chailley peuvent coexister avec des enchères externes seules
+[OK] Bidding box V88 calcule l’externe même si Jess existe
+[OK] Hints chargés avant app.js sans charger external-runtime.js
+[OK] Index léger nettement plus petit que le runtime externe
+[OK] Caches V88 présents pour les scans chauds
+[OK] Runtimes métier inchangés depuis V87
+[OK] Fusion V87 conservée
+
+### tests/v87_selftest.js
+[OK] Cas utilisateur fusionné en une seule définition
+[OK] Analogue 1♣–1♠ fusionné
+[OK] Analogue 1♦–1♠ fusionné sans perdre les compléments utiles
+[OK] Doublon strict/subsumé fusionné hors famille 3eF
+[OK] Une vraie pluralité sémantique reste séparée
+[OK] Aucun renvoi documentaire ciblé ne survit dans les significations mode 2 affichées
+[OK] Les références parenthétiques cf./voir sont retirées du texte affiché
+[OK] external-runtime.js inchangé depuis V86
+[OK] jess-runtime.js inchangé depuis V86
+[OK] app.js contient la fusion V87 et les sources fusionnées
+[OK] Réduction globale conservatrice mesurable
+[INFO] mode2: 6231 variantes brutes -> 6150 cartes d’affichage ; 80 séquences réduites.
+
+### tests/v86_selftest.js
+[OK] Runtime V86 chargé
+[OK] V85 conservée
+[OK] 15 continuations source-fermé créées
+[OK] 42 groupes pédagogiques V86
+[OK] Nombre total de groupes = 3706
+[OK] IDs uniques
+[OK] Les 4 racines 3eF sont clarifiées
+[OK] Zone A 2SA matérialisée proprement
+[OK] Répétitions de mineure zone A présentes
+[OK] Soutien de 3e couleur ♦ zone B correctement formulé
+[OK] Soutiens majeurs zone B à saut présents
+[OK] 3SA est traité comme manche atteinte, pas comme forcing de reparler
+[OK] Exception ♥4 après 1♦–1♠–2♦–2♥ explicitée
+[OK] 4e couleur V85 reste source et reçoit le contexte V86
+[OK] 3eF naturelle : préférence 2♠ non surinterprétée
+[OK] Continuations profondes après le fit ♥ clarifiées
+[OK] PoC naturel développé en Passe ou Corrige
+[OK] Répétition de la 3e couleur après 2SA distinguée
+[OK] Aucune symétrie 1♦–1♥ artificiellement inventée
+[OK] Toutes les créations V86 sont mode 2 et sourcées
+[OK] app.js donne priorité à pedagogy_v86
+[OK] external-runtime.js bit-identique à V85
+[OK] 17 arbitrages humains bit-identiques à V85
+[OK] Conflits forts V83 bit-identiques
+
+### history/v84_selftest.js
+PASS nouvelle donne après trois Passe
+PASS nouvelle donne commençant par Passe
+PASS nouvelle donne après passe général
+PASS le quatrième Passe ferme la donne courante
+PASS continuation normale
+PASS restart rapide V72 conservé
+PASS Passe reste une continuation hors enchère fermée
+PASS X ne peut pas ouvrir une nouvelle donne
+PASS snapshot avant remplacement alternatif
+PASS branche affichage statut terminal
+RESULT 10/10
+
+### tests/v90_selftest.js
+[OK] V90 ajoute exactement 10 fermetures source
+[OK] Scanner V90 reproductible : 24 routes / 13 déjà indexées / 11 manquantes
+[OK] 3♣ Baron est désormais une fiche Jess exacte
+[OK] 3♦ Baron préexistant n’est pas dupliqué
+[OK] 3SA après le même 2SA FM est maintenant référencé Jess
+[OK] Texas cœur puis 2SA FM ferme fit + deux mineures
+[OK] Roudi explicite 2♠ / 2SA est matérialisé
+[OK] 2♣ fort : M4 après relais 3♦ est matérialisée
+[OK] Toutes les fermetures V90 ont une source et un parent
+[OK] Chargement V90 précède app.js
+[OK] Garde sémantique V89 conservé
+[OK] Gros runtimes métier restent bit-identiques V89
+
+### tests/v91_selftest.js
+[OK] V91 ajoute exactement 26 routes source-sûres
+[OK] Les deux quarantaines Check-back V90 sont résolues
+[OK] Cachalot : 4 routes fermées
+[OK] 102c : 7 choix aval matérialisés
+[OK] 401a : 6 routes propres matérialisées
+[OK] Kerlero : rectification + 3♠ + 3♣ + 2SA
+[OK] 405b : 3 routes de recherche de fit matérialisées
+[OK] Audit des 59 continuation_rule est exhaustif
+[OK] Les 153 structurels historiques sont tous couverts exactement
+[OK] Chaque route V91 a source, paragraphe et parent
+[OK] Ordre de chargement runtime < V90 < V91 < app
+[OK] Runtimes et app restent bit-identiques à V90/V89
+

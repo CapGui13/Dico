@@ -1,0 +1,602 @@
+{
+  "version": "V91",
+  "total": 59,
+  "classification_counts": {
+    "covered_or_closed": 19,
+    "dynamic_general_rule": 14,
+    "quarantine_mixed_perspective": 25,
+    "quarantine_ambiguous_reconstruction": 1
+  },
+  "rules": [
+    {
+      "index": 1,
+      "mode": "4",
+      "scenario": "A — Notre camp ouvre / silence adverse",
+      "sequence": "2♥ – X",
+      "definition": "X puis 3♥ en réponse au 2SA mini-CB est moins positif que 3♥ directement car plus économique",
+      "source_path": "05 - Ouverture barrage/02 - 2M Muiderberg.docx",
+      "paragraph_index": 59,
+      "classification": "covered_or_closed"
+    },
+    {
+      "index": 2,
+      "mode": "4",
+      "scenario": "A — Notre camp ouvre / silence adverse",
+      "sequence": "2♥ – X – Passe",
+      "definition": "P puis X Punitif",
+      "source_path": "05 - Ouverture barrage/02 - 2M Muiderberg.docx",
+      "paragraph_index": 84,
+      "classification": "dynamic_general_rule"
+    },
+    {
+      "index": 3,
+      "mode": "4",
+      "scenario": "B — Notre camp ouvre / intervention adverse",
+      "sequence": "1♣ – 1♦ – 2♦ – Passe",
+      "definition": "1♣ 1♦ 2♦ P // 2♥ 2♠ / 2SA 3♣ ♥6♠4♣3",
+      "source_path": "11 - Séq à 4/102b - Cachalot.docx",
+      "paragraph_index": 163,
+      "classification": "covered_or_closed"
+    },
+    {
+      "index": 4,
+      "mode": "4",
+      "scenario": "B — Notre camp ouvre / intervention adverse",
+      "sequence": "1♣ – 1♦ – 2♦ – Passe",
+      "definition": "1♣ 1♦ 2♦ P // 2SA 3♦ ♥7+  Re-Texas pour imposer les ♥ (7+ ou 6 beaux)",
+      "source_path": "11 - Séq à 4/102b - Cachalot.docx",
+      "paragraph_index": 225,
+      "classification": "covered_or_closed"
+    },
+    {
+      "index": 5,
+      "mode": "4",
+      "scenario": "B — Notre camp ouvre / intervention adverse",
+      "sequence": "1♣ – 1♦ – 2♥ – Passe",
+      "definition": "1♣ 1♦ 2♥ P // 2SA 3♥ ♠7+  Re-Texas pour imposer les ♠ (7+ ou 6 beaux)",
+      "source_path": "11 - Séq à 4/102b - Cachalot.docx",
+      "paragraph_index": 221,
+      "classification": "covered_or_closed"
+    },
+    {
+      "index": 6,
+      "mode": "4",
+      "scenario": "B — Notre camp ouvre / intervention adverse",
+      "sequence": "1♣ – 1♦ – 2♥ – Passe",
+      "definition": "1♣ 1♦ 2♥ P // 2SA 4♥ : ♠6♥5   4♥ est ici naturel, on ne fait pas de re-Texas à saut",
+      "source_path": "11 - Séq à 4/102b - Cachalot.docx",
+      "paragraph_index": 248,
+      "classification": "covered_or_closed"
+    },
+    {
+      "index": 7,
+      "mode": "4",
+      "scenario": "B — Notre camp ouvre / intervention adverse",
+      "sequence": "1♣ – 2♦ – 2♠ – Passe – X",
+      "definition": "X puis X est donc toujours d’appel",
+      "source_path": "11 - Séq à 4/104a - Itv par MCB ou équivalents.docx",
+      "paragraph_index": 117,
+      "classification": "dynamic_general_rule"
+    },
+    {
+      "index": 8,
+      "mode": "4",
+      "scenario": "B — Notre camp ouvre / intervention adverse",
+      "sequence": "1♦ – 2♣ – X – Passe",
+      "definition": "1♦ 2♣ X P // 3♣ 3♥   Le répondant a ♠4 sans ♥4, et l’arrêt ♣ ; l’ouvreur choisit entre 3SA et 4♠",
+      "source_path": "11 - Séq à 4/102c - Séquence 1K 2T X.docx",
+      "paragraph_index": 139,
+      "classification": "covered_or_closed"
+    },
+    {
+      "index": 9,
+      "mode": "4",
+      "scenario": "B — Notre camp ouvre / intervention adverse",
+      "sequence": "1♦ – 2♣ – X – Passe",
+      "definition": "1♦ 2♣ X P // 3♣ 3♠                 ♥4 sans ♠4, et l’arrêt ♣ ;                         3SA et 4♥",
+      "source_path": "11 - Séq à 4/102c - Séquence 1K 2T X.docx",
+      "paragraph_index": 140,
+      "classification": "covered_or_closed"
+    },
+    {
+      "index": 10,
+      "mode": "4",
+      "scenario": "B — Notre camp ouvre / intervention adverse",
+      "sequence": "1♦ – 2♣ – X – Passe",
+      "definition": "1♦ 2♣ X P // 3♣ 3SA  Le répondant a ♥4 et ♠4, ainsi que l’arrêt ♣ ;                    4♥, 4♠ et 3SA",
+      "source_path": "11 - Séq à 4/102c - Séquence 1K 2T X.docx",
+      "paragraph_index": 141,
+      "classification": "covered_or_closed"
+    },
+    {
+      "index": 11,
+      "mode": "4",
+      "scenario": "B — Notre camp ouvre / intervention adverse",
+      "sequence": "1♥ – 2♥ – X",
+      "definition": "X puis X : d’appel.",
+      "source_path": "11 - Séq à 4/104a - Itv par MCB ou équivalents.docx",
+      "paragraph_index": 18,
+      "classification": "dynamic_general_rule"
+    },
+    {
+      "index": 12,
+      "mode": "4",
+      "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+      "sequence": "1SA – 2♦ – X",
+      "definition": "X puis X du répondant : punitif",
+      "source_path": "11 - Séq à 4/201a - Défense contre itv sur 1SA (Rubensohl).docx",
+      "paragraph_index": 116,
+      "classification": "dynamic_general_rule"
+    },
+    {
+      "index": 13,
+      "mode": "4",
+      "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+      "sequence": "1SA – 2SA – Passe",
+      "definition": "P puis X  D’appel",
+      "source_path": "11 - Séq à 4/201a - Défense contre itv sur 1SA (Rubensohl).docx",
+      "paragraph_index": 94,
+      "classification": "dynamic_general_rule"
+    },
+    {
+      "index": 14,
+      "mode": "4",
+      "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+      "sequence": "1SA – 2SA – X",
+      "definition": "X puis X  Punitif",
+      "source_path": "11 - Séq à 4/201a - Défense contre itv sur 1SA (Rubensohl).docx",
+      "paragraph_index": 95,
+      "classification": "dynamic_general_rule"
+    },
+    {
+      "index": 15,
+      "mode": "4",
+      "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+      "sequence": "1SA – X",
+      "definition": "X puis X :  100 % punitif (le premier contre étant pré-punitif)",
+      "source_path": "11 - Séq à 4/201a - Défense contre itv sur 1SA (Rubensohl).docx",
+      "paragraph_index": 79,
+      "classification": "dynamic_general_rule"
+    },
+    {
+      "index": 16,
+      "mode": "4",
+      "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+      "sequence": "1SA – X",
+      "definition": "X puis CB > Nomination de la couleur tenue (celle qu’on comptait punir, donc, les adversaires s’étant sauvés dans l’autre)",
+      "source_path": "11 - Séq à 4/201a - Défense contre itv sur 1SA (Rubensohl).docx",
+      "paragraph_index": 80,
+      "classification": "dynamic_general_rule"
+    },
+    {
+      "index": 17,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♣ – X – Passe – 1♥",
+      "definition": "1♣ - X - P - 1♥ // P  13-17HLD & 4+ cartes",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 0,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 18,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♣ – X – Passe – 1♥",
+      "definition": "1♣ - X - P - 1♥ // 2♥  18-20HLD & 4+ cartes  Le X étant forcing, 1♥ ne promet presque rien",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 0,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 19,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♣ – X – Passe – 1♥",
+      "definition": "1♣ - X - P - 1♥ // 3♥  21-23HLD & 5 cartes  Avec un jeu non nul, le répondant met 4♥",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 0,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 20,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♣ – X – Passe – 1♥",
+      "definition": "1♣ - X - P - 1♥ // 2♣  CB : 18H+ sans meilleure enchère. Le partenaire doit donner un signe de force dans la zone 5-7 H, sinon répète sa couleur",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 2,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 21,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♣ – X – Passe – 1♥",
+      "definition": "1♣ - X - P - 1♥ // 2♣ - 2♥ / 3♥    24+21-23HLD & 4 cartes  CB puis fit, car #4 peut n’avoir que 3 cartes",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 2,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 22,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♣ – X – Passe – 1♥",
+      "definition": "1♣ - X - P - 1♥ // 4♥     24+HLD & 5 cartes",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 3,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 23,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♣ – X – Passe – 1♥",
+      "definition": "1♣ - X - P - 1♥ // P  12-16H   & 3 ou 4 cartes à ♥",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 3,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 24,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♣ – X – Passe – 1♥",
+      "definition": "1♣ - X - P - 1♥ // 1♠       Nouvelle couleur sans saut : 17H+&19-21 HL & couleur 5+",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 3,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 25,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♣ – X – Passe – 1♥",
+      "definition": "1♣ - X - P - 1♥ // 2♦       Idem",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 3,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 26,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♣ – X – Passe – 1♥",
+      "definition": "1♣ - X - P - 1♥ // 2♠       Nouvelle couleur avec saut : 18H+21-23 HL & couleur 6+ (2 fort)",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 3,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 27,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♣ – X – Passe – 1♥",
+      "definition": "1♣ - X - P - 1♥ // 1SA  19-20HL régs & arrêt",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 3,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 28,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♣ – X – Passe – 1♥",
+      "definition": "1♣ - X - P - 1♥ // 2SA  21-22HL régs & arrêt",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 3,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 29,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♣ – X – Passe – 1♥",
+      "definition": "1♣ - X - P - 1♥ // 2♥  18-20HLD & 4+ cartes",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 3,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 30,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♣ – X – Passe – 1♥",
+      "definition": "1♣ - X - P - 1♥ // 3♥  21-23HLD & 5+ cartes",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 3,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 31,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♣ – X – Passe – 1♥",
+      "definition": "1♣ - X - P - 1♥ // 4♥  23-24+HLD & 5+ cartes",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 3,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 32,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♣ – X – Passe – 1♥",
+      "definition": "1♣ - X - P - 1♥ // 2♣  X puis CB : main trop forte pour être enchérie directement",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 4,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 33,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♦ – 2♣ – X – Passe",
+      "definition": "1♦ - 2♣ - X - P // 2♥ - P      8-9H & fitté à ♥  Pas d’espoir de manche",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 25,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 34,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♦ – 2♣ – X – Passe",
+      "definition": "1♦ - 2♣ - X - P // 2♥ - 3♥ 10-11H & fitté à ♥  Prop de manche affiner ZP",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 25,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 35,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♦ – 2♣ – X – Passe",
+      "definition": "1♦ - 2♣ - X - P // 2♥ - 4♥ 12-15H & fitté à ♥",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 25,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 36,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♦ – 2♣ – X – Passe",
+      "definition": "1♦ - 2♣ - X - P // 2♥ - 2♠ 9-107-10H & 5 cartes à ♠",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 25,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 37,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♦ – 2♣ – X – Passe",
+      "definition": "1♦ - 2♣ - X - P // 2♥ - 2SA 10-11H & l’arrêt à ♣ (et donc par inférence ♠4. Si l’ouvreur possède les 2 M4, il rectifie à 3/4♠)",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 25,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 38,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♦ – 2♣ – X – Passe",
+      "definition": "1♦ - 2♣ - X - P // 2♥ - 3♣ 11H+ & demande la nomination d’une M4 à ♠ ou, à défaut, de l’arrêt à ♣",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 25,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 39,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "1♦ – 2♣ – X – Passe",
+      "definition": "1♦ - 2♣ - X - P // 2♥ - 3♦ 10H-, dénie le fit à ♥ NF, contrat de repli",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Réponse au X.docx",
+      "paragraph_index": 25,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 40,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp intervient",
+      "sequence": "1♣ – X – Passe – 1♥",
+      "definition": "1♣ X P 1♥ // 2♥  18-20HLD & ♥4+  XTD, prop de manche. Avec 17H-, le p ayant 0-7H, aucune raison de reparler",
+      "source_path": "11 - Séq à 4/401a - Ouverture p1 et silence de #3.docx",
+      "paragraph_index": 64,
+      "classification": "covered_or_closed"
+    },
+    {
+      "index": 41,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp intervient",
+      "sequence": "1♣ – X – Passe – 2♣",
+      "definition": "1♣ X P 2♣ // 2♥  ♥4, ne dénie pas ♠4, illimité en force",
+      "source_path": "11 - Séq à 4/401a - Ouverture p1 et silence de #3.docx",
+      "paragraph_index": 69,
+      "classification": "covered_or_closed"
+    },
+    {
+      "index": 42,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp intervient",
+      "sequence": "1♠ – X – Passe – 2♠",
+      "definition": "1♠ X P 2P // 2SA",
+      "source_path": "11 - Séq à 4/401a - Ouverture p1 et silence de #3.docx",
+      "paragraph_index": 46,
+      "classification": "covered_or_closed"
+    },
+    {
+      "index": 43,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp intervient",
+      "sequence": "1♠ – X – Passe – 2♠",
+      "definition": "1♠ - X - P - 2♠ // 2SA   12-14H régs, contre mini. Avec 15H+, Baron au palier de 3",
+      "source_path": "11 - Séq à 4/401a - Ouverture p1 et silence de #3.docx",
+      "paragraph_index": 48,
+      "classification": "covered_or_closed"
+    },
+    {
+      "index": 44,
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp intervient",
+      "sequence": "1♠ – X – Passe – 2♠",
+      "definition": "1♠ X P 2♠ // 2SA 3♥ ♥4  Le contreur choisit entre 3SA et 4♥",
+      "source_path": "11 - Séq à 4/401a - Ouverture p1 et silence de #3.docx",
+      "paragraph_index": 59,
+      "classification": "covered_or_closed"
+    },
+    {
+      "index": 45,
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "1SA – X – Passe – 2♥",
+      "definition": "1SA X P 2♥ // 2♠ 3♣",
+      "source_path": "11 - Séq à 4/407a - Défense - 1SA faible (Kerlero).docx",
+      "paragraph_index": 223,
+      "classification": "covered_or_closed"
+    },
+    {
+      "index": 46,
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "1SA – X – Passe – 2♥",
+      "definition": "1SA X P 2♥ // 2♠ 2SA",
+      "source_path": "11 - Séq à 4/407a - Défense - 1SA faible (Kerlero).docx",
+      "paragraph_index": 235,
+      "classification": "covered_or_closed"
+    },
+    {
+      "index": 47,
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture/intervention adverse",
+      "sequence": "1♣ – 2♦ – 2♥ – Passe – 2♠ – Passe – X",
+      "definition": "X puis X est donc toujours d’appel",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Défense - Interventions bicolores (Landy & Michaëls).docx",
+      "paragraph_index": 59,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 48,
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture/intervention adverse",
+      "sequence": "1SA – 2♣ – 2SA – Passe",
+      "definition": "1SA 2♣ 2SA P // 3♣ 3♦ m55 chelemisant",
+      "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Défense - Interventions bicolores (Landy & Michaëls).docx",
+      "paragraph_index": 33,
+      "classification": "quarantine_mixed_perspective"
+    },
+    {
+      "index": 49,
+      "mode": "4",
+      "scenario": "H — Séquence de sandwich / intervention de notre camp",
+      "sequence": "1♠ – Passe – 2♠ – 2SA",
+      "definition": "1♠ P 2♠ 2SA // 3♣ 3♦ / 3♥",
+      "source_path": "11 - Séq à 4/405b - Intervention sur séquence de fit majeur adverse.docx",
+      "paragraph_index": 60,
+      "classification": "covered_or_closed"
+    },
+    {
+      "index": 50,
+      "mode": "4",
+      "scenario": "H — Séquence de sandwich / intervention de notre camp",
+      "sequence": "1♠ – Passe – 2♠ – 2SA",
+      "definition": "1♠ P 2♠ 2SA // 3♦ 3♥ : l’intervenant possède les T et les C. Il ne peut donc pas passer sur 3K et rectifie à 3C.",
+      "source_path": "11 - Séq à 4/405b - Intervention sur séquence de fit majeur adverse.docx",
+      "paragraph_index": 66,
+      "classification": "covered_or_closed"
+    },
+    {
+      "index": 51,
+      "mode": "4",
+      "scenario": "H — Séquence de sandwich / intervention de notre camp",
+      "sequence": "1♠ – Passe – 2♠ – 2SA",
+      "definition": "1♠ P 2♠ 2SA // 3♣ P : l’intervenant possède les T et [les K ou les C]. Un fit est trouvé, il passe.",
+      "source_path": "11 - Séq à 4/405b - Intervention sur séquence de fit majeur adverse.docx",
+      "paragraph_index": 67,
+      "classification": "covered_or_closed"
+    },
+    {
+      "index": 52,
+      "mode": "4",
+      "scenario": "H — Séquence de sandwich / intervention de notre camp",
+      "sequence": "1♠ – Passe – 2♠ – 2SA",
+      "definition": "1♠ P 2♠ 2SA // 3♦ P : l’intervenant possède les K et [les T ou les C]. Il ne prend pas le risque de rectifier à 3C sans certitude de trouver un fit chez son partenaire.",
+      "source_path": "11 - Séq à 4/405b - Intervention sur séquence de fit majeur adverse.docx",
+      "paragraph_index": 68,
+      "classification": "covered_or_closed"
+    },
+    {
+      "index": 53,
+      "mode": "4",
+      "scenario": "I — Réveil de notre camp après ouverture adverse",
+      "sequence": "1♣ – Passe – Passe – X",
+      "definition": "X puis couleur  5+ cartes & 12H+15HL+  Si 6 cartes, limité à 13-15H (voir plus bas)",
+      "source_path": "11 - Séq à 4/406a - Réveil de #4.docx",
+      "paragraph_index": 7,
+      "classification": "dynamic_general_rule"
+    },
+    {
+      "index": 54,
+      "mode": "4",
+      "scenario": "I — Réveil de notre camp après ouverture adverse",
+      "sequence": "1♣ – Passe – Passe – X",
+      "definition": "X puis couleur à saut 6 cartes & 15H+Z2 Si on se base sur la ZP du réveil à saut direct (limité à une ouverture vraiment mini avec 6 cartes), ce serait 15HL+. Mais ça paraît vraiment exagéré de contrer puis jumper (surtout quand ça propulse au p3 selon la réponse) avec seulement 13H (15HL). Donc, à moins que tu ne disposes d’une source disant le contraire (rien trouvé de précis à ce sujet dans le SEF ni dans Bien enchérir en défense), il vaut mieux rester sur : X puis couleur 15HL+ 5+ cartes (6 cartes possibles si 13-15H) et X puis couleur à saut 6 cartes et Z2 (Argine le zone 17-18 mais je pense que c’est des HL, j’ai mis Z2 comme je n’arrive pas à trouver d’info fiable dans mes livres).",
+      "source_path": "11 - Séq à 4/406a - Réveil de #4.docx",
+      "paragraph_index": 8,
+      "classification": "dynamic_general_rule"
+    },
+    {
+      "index": 55,
+      "mode": "4",
+      "scenario": "I — Réveil de notre camp après ouverture adverse",
+      "sequence": "1♣ – Passe – Passe – X",
+      "definition": "X puis SA  14-16H",
+      "source_path": "11 - Séq à 4/406a - Réveil de #4.docx",
+      "paragraph_index": 13,
+      "classification": "dynamic_general_rule"
+    },
+    {
+      "index": 56,
+      "mode": "4",
+      "scenario": "I — Réveil de notre camp après ouverture adverse",
+      "sequence": "1♣ – Passe – Passe – X",
+      "definition": "X puis SA à saut  20-21H",
+      "source_path": "11 - Séq à 4/406a - Réveil de #4.docx",
+      "paragraph_index": 14,
+      "classification": "dynamic_general_rule"
+    },
+    {
+      "index": 57,
+      "mode": "4",
+      "scenario": "I — Réveil de notre camp après ouverture adverse",
+      "sequence": "1♣ – Passe – Passe – X",
+      "definition": "X puis CB puis SA 22-23H",
+      "source_path": "11 - Séq à 4/406a - Réveil de #4.docx",
+      "paragraph_index": 15,
+      "classification": "dynamic_general_rule"
+    },
+    {
+      "index": 58,
+      "mode": "2",
+      "scenario": "A — Notre camp ouvre / silence adverse",
+      "sequence": "2SA – 2M",
+      "definition": "2M  puis 3M     8H+ & 6 cartes, FM sans ambition de chelem OU Propex mais mauvaise couleur",
+      "source_path": "02 - Ouverture mineure/06 - Bicolores chers, à saut et BCS (65xx).docx",
+      "paragraph_index": 45,
+      "classification": "quarantine_ambiguous_reconstruction"
+    },
+    {
+      "index": 59,
+      "mode": "4",
+      "scenario": "B — Notre camp ouvre / intervention adverse",
+      "sequence": "1♥ – 2♥ – Passe",
+      "definition": "Passe puis X : punitif (attention de bien anticiper la suite de la séquence si on espère punir la mineure car, si on passe initialement, le contre ne pourra plus servir de CB éco pour vérifier l’arrêt dans la majeure ; or, si on est long dans une mineure, il est peu probable que ce soit celle de l’adversaire donc les chances de pouvoir punir cette couleur sont minces et il vaut mieux privilégier directement la recherche du contrat de 3SA).",
+      "source_path": "11 - Séq à 4/104a - Itv par MCB ou équivalents.docx",
+      "paragraph_index": 19,
+      "classification": "dynamic_general_rule"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),crypto=require('crypto');
+const out=[];function ok(name,fn){try{fn();out.push('[OK] '+name)}catch(e){out.push('[FAIL] '+name+' — '+e.message);process.exitCode=1}}
+const ctx={window:{}};vm.createContext(ctx);vm.runInContext(fs.readFileSync('jess-runtime.js','utf8'),ctx);vm.runInContext(fs.readFileSync('external-hints.js','utf8'),ctx);vm.runInContext(fs.readFileSync('external-runtime.js','utf8'),ctx);
+const G=ctx.window.JESS_DB.dictionary,H=ctx.window.JESS_EXT_HINTS,EXT=ctx.window.EXT19,app=fs.readFileSync('app.js','utf8'),html=fs.readFileSync('index.html','utf8');
+const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const set=(x)=>new Set(x||[]);const same=(a,b)=>a.size===b.size&&[...a].every(x=>b.has(x));
+function forbidden(e){const s=String(e?.meaning||'').trim().toLowerCase();if(String(e?.forcing||'').trim().toLowerCase()==='interdit')return true;return /^(?:n[’']existe pas\b|impossible\b|interdit\b|indisponible\b|faute de bridge\b|sacril[eè]ge\b|vous dormez\b)/i.test(s)||/\bvous devez une ench[eè]re\b/i.test(s)}
+function build(db,pred=()=>true){const M=new Map;for(const [seq,vals] of Object.entries(db||{})){const t=seq.split(' – ');for(const e of (Array.isArray(vals)?vals:[vals])){if(!e||forbidden(e)||!pred(e))continue;const scope=e.scope||'mode4_any';for(let i=0;i<t.length;i++){const k=scope+'|'+t.slice(0,i).join(' – ');if(!M.has(k))M.set(k,new Set);M.get(k).add(t[i]);}}}return M}
+const live=build(EXT);
+ok('Index léger Chailley fidèle au runtime complet',()=>{for(const [k,v] of live){assert(same(v,set(H.ch[k])),k)}assert.strictEqual(Object.keys(H.ch).length,live.size)});
+ok('Régression visuelle reproduite : Jess et Chailley peuvent coexister avec des enchères externes seules',()=>{const p='1♣ – 1♦ – 1♥ – 1♠',j=new Set();for(const g of G){if(String(g.mode)!=='2')continue;const t=String(g.sequence||'').split(' – ');if(t.length>4&&t.slice(0,4).join(' – ')===p)j.add(t[4])}const e=set(H.ch['mode2|'+p]);assert(j.size>0);assert([...e].some(x=>!j.has(x)));assert(e.has('2♣'));assert(!j.has('2♣'))});
+ok('Bidding box V88 calcule l’externe même si Jess existe',()=>{assert(app.includes('externalBase=externalReady()?externalNextBids(prefix):externalHintNextBids(prefix)'));assert(!app.includes('const externalNext=jessNext.size\n    ? new Set()'));assert(app.includes("b.classList.toggle('externalNext',externalOnly"));assert(app.includes("b.classList.toggle('hardDimmed',pureUnknown)"))});
+ok('Hints chargés avant app.js sans charger external-runtime.js',()=>{assert(html.indexOf('external-hints.js')<html.indexOf('app.js'));assert(!html.includes('<script src="external-runtime.js"></script>'))});
+ok('Index léger nettement plus petit que le runtime externe',()=>{assert(fs.statSync('external-hints.js').size<500000);assert(fs.statSync('external-runtime.js').size>10000000)});
+ok('Caches V88 présents pour les scans chauds',()=>{for(const token of ['V88_CACHE','V88_EXACT_INDEX','v88CtxKey','V88_CACHE.jessNext','V88_CACHE.extDisplay','V88_CACHE.all2'])assert(app.includes(token),token)});
+ok('Runtimes métier inchangés depuis V87',()=>{assert.strictEqual(sha('jess-runtime.js'),'8eb940d155d63e267593c29f5b82f3395a5470b73c9980bfcf93018d3209e395');assert.strictEqual(sha('external-runtime.js'),'bd5f116a9951434f39e5774274854dc5ab69425841759df1455672c71edd10a6')});
+ok('Fusion V87 conservée',()=>{assert(app.includes('mergeExternalDisplayVariants'));assert(app.includes('cleanExternalDisplayText'));assert(app.includes('sources concordantes'))});
+console.log(out.join('\n'));if(process.exitCode)process.exit(process.exitCode);

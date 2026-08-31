@@ -1,0 +1,12 @@
+[OK] V91 ajoute exactement 26 routes source-sûres
+[OK] Les deux quarantaines Check-back V90 sont résolues
+[OK] Cachalot : 4 routes fermées
+[OK] 102c : 7 choix aval matérialisés
+[OK] 401a : 6 routes propres matérialisées
+[OK] Kerlero : rectification + 3♠ + 3♣ + 2SA
+[OK] 405b : 3 routes de recherche de fit matérialisées
+[OK] Audit des 59 continuation_rule est exhaustif
+[OK] Les 153 structurels historiques sont tous couverts exactement
+[OK] Chaque route V91 a source, paragraphe et parent
+[OK] Ordre de chargement runtime < V90 < V91 < app
+[OK] Runtimes et app restent bit-identiques à V90/V89

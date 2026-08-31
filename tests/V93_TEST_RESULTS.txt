@@ -1,0 +1,10 @@
+[OK] Parser manuel valide : notation française et SA normalisées
+[OK] Parser manuel strict : aucun fragment inconnu n’est supprimé silencieusement
+[OK] Undo est isolé par mode : snapshot Séq à 2 inaccessible en Séq à 4
+[OK] Undo est aussi isolé par donneur et filtre de source
+[OK] Les 89 anciennes routes mode4 commençant par Passe sont encore présentes
+[OK] Passe initial est éclairable en Séq à 4, donneur Nous
+[OK] Passe initial est éclairable en Séq à 4, donneur Eux
+[OK] Filtres source visibles dans index.html
+[OK] Mode Chailley exclusif reste sélectionnable et ne modifie pas la séquence
+[OK] Runtimes métier restent bit-identiques à V92/V91

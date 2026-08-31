@@ -1,0 +1,12 @@
+[OK] V90 ajoute exactement 10 fermetures source
+[OK] Scanner V90 reproductible : 24 routes / 13 déjà indexées / 11 manquantes
+[OK] 3♣ Baron est désormais une fiche Jess exacte
+[OK] 3♦ Baron préexistant n’est pas dupliqué
+[OK] 3SA après le même 2SA FM est maintenant référencé Jess
+[OK] Texas cœur puis 2SA FM ferme fit + deux mineures
+[OK] Roudi explicite 2♠ / 2SA est matérialisé
+[OK] 2♣ fort : M4 après relais 3♦ est matérialisée
+[OK] Toutes les fermetures V90 ont une source et un parent
+[OK] Chargement V90 précède app.js
+[OK] Garde sémantique V89 conservé
+[OK] Gros runtimes métier restent bit-identiques V89

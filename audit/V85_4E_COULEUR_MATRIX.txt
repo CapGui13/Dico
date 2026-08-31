@@ -1,0 +1,21 @@
+V85 — MATRICE 4e COULEUR APRÈS 3e COULEUR FORCING
+==================================================
+
+1♣ – 1♥ – 2♣ – 2♦ – 2♠
+  2♦ = 3e couleur forcing
+  2♠ = 4e couleur CHÈRE
+  Idée : surplus / zone B sans redemande naturelle satisfaisante ; ♠ non garantis ; tenue non déterminée.
+
+1♣ – 1♠ – 2♣ – 2♦ – 2♥
+  2♦ = 3e couleur forcing
+  2♥ = 4e couleur ÉCONOMIQUE
+  Idée : peut montrer ♥4 mais pas forcément ; zone très large ; enchère d'attente/description faute de mieux.
+
+1♦ – 1♠ – 2♦ – 2♥ – 3♣
+  2♥ = 3e couleur forcing
+  3♣ = 4e couleur CHÈRE
+  Idée : zone B / jeu fort sans redemande naturelle satisfaisante ; ♣ non garantis ; tenue non déterminée.
+
+NON CRÉÉ PAR SYMÉTRIE :
+1♦ – 1♥ – 2♦ – 2♠ – 3♣
+  Source exacte absente du corpus Jess actif.

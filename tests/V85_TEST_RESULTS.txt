@@ -1,0 +1,10 @@
+[OK] node --check app.js
+[OK] node --check jess-runtime.js
+[OK] Runtime V85 chargé
+[OK] Exactement 3 groupes clarifiés
+[OK] Nombre de groupes Jess inchangé
+[OK] Les 3 séquences exactes possèdent la clarification
+[OK] Les fragments bruts source sont conservés
+[OK] Le cas symétrique non sourcé n’est pas créé
+[OK] app.js donne priorité à pedagogy_v85
+[OK] external-runtime.js inchangé par rapport à V84

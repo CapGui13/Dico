@@ -1,0 +1,511 @@
+[
+  {
+    "s": "1♣ – 1♦ – 1♥",
+    "jf": "F",
+    "ef": "NF",
+    "blocked": false,
+    "j": [
+      "♥4, non-rég 5431 ou 4441 19H max, sauf en cas de 4441, mais forcing",
+      "5431 ou 4441 Soit 5431, soit M44 avec 1ton ♦"
+    ],
+    "e": [
+      {
+        "forcing": "NF",
+        "meaning": "4 cartes à ♥, parfois 5 (si l’on a 6 cartes à ♣). De 12H à 19HL. Avec 6HL exactement, le répondant peut passer (♠864 ♥954 ♦RD863 ♣75). A partir de 8HL, il doit toujours dire au moins 1SA.",
+        "source": "Chailley — S-1T-1K-Q-corr-1.json"
+      }
+    ]
+  },
+  {
+    "s": "1♣ – 1♦ – 1♥ – 3♥",
+    "jf": "F",
+    "ef": "NF",
+    "blocked": false,
+    "j": [
+      "♦5+♥4 & 12-15DH, FM Le vrai fit se donne au p3. Avec 16DH+: 4eF avant de fitter"
+    ],
+    "e": [
+      {
+        "forcing": "NF",
+        "meaning": "Classiquement, fit forcing avec espoir de chelem. Aujourd’hui, depuis le SEF 2018, main de 11-12HL, simplement propositionnelle et non forcing. Exemple : ♠105 ♥D1042 ♦ADV43 ♣95  3♥.",
+        "source": "Chailley — S-1T-1K-1C-corr-5.json"
+      }
+    ]
+  },
+  {
+    "s": "1♣ – 1♦ – 1SA – 3♦",
+    "jf": "F",
+    "ef": "NF",
+    "blocked": false,
+    "j": [
+      "♦6 FM Avec unicolore ♦ limite: 2♣ puis 3♦"
+    ],
+    "e": [
+      {
+        "forcing": "NF",
+        "meaning": "Unicolore, 6 cartes à ♦, 11-12HL avec au moins 2 gros honneurs, peu d’arrêts en majeures. Forcing avec 13HL et + si l’on joue la réponse directe1♣-3♦ limit-bid (11-12HL, 6 cartes). Nord (non forcing) :",
+        "source": "Chailley — S-1T-1K-1SA-Q-corr-1.json"
+      }
+    ]
+  },
+  {
+    "s": "1♣ – 1♠ – 2♥ – 2♠ – 3♠",
+    "jf": "NF",
+    "ef": "F",
+    "blocked": false,
+    "j": [
+      "17-18H & ♠2 NF, le répondant mini peut passer"
+    ],
+    "e": [
+      {
+        "forcing": "F",
+        "meaning": "Descriptif, 3-4-1-5 le plus souvent, fit ♠ par 3 cartes. Plutôt fort, 21HLD et plus (avec moins, conclure à 4♠). Exemple : ♠RD7 ♥AR105 ♦6 ♣RDV103.",
+        "source": "Chailley — S-1T-1P-2C-corr-1.json"
+      }
+    ]
+  },
+  {
+    "s": "1♣ – 1♠ – 2♠ – 2SA – 3♠",
+    "jf": "NF",
+    "ef": "F",
+    "blocked": false,
+    "j": [
+      "Mini: 12H plats Le répondant en zone d’essai de manche passe; 4M ou continue sinon"
+    ],
+    "e": [
+      {
+        "forcing": "F",
+        "meaning": "Main minimale, pas intéressée par le chelem, aucune des autres enchères possibles : distribution régulière, mauvaise qualité d’atout, peu d’As ou de Rois, 13-14HLD. Les autres enchères sont positives pour le chelem.",
+        "source": "Chailley — S-1T-1P-2P-corr-2.json"
+      }
+    ]
+  },
+  {
+    "s": "1♣ – 2♣",
+    "jf": "F",
+    "ef": "NF",
+    "blocked": false,
+    "j": [
+      "♣5, FM Main non-rég OU d’espoir de chelem OU pour orienter l’entame",
+      "♣5 & 12H+, sans M4 SMI: FM"
+    ],
+    "e": [
+      {
+        "forcing": "NF",
+        "meaning": "6-10HLD, 5 cartes à ♣, dénie une majeure 4ème. Jeu plutôt irrégulier, interdisant 1SA. Par exemple : ♠V95 ♥8 ♦D63 ♣V108754 (4H, mais 10HLD)  2♣.",
+        "source": "Chailley — S-1T-Q-corr-3.json"
+      }
+    ]
+  },
+  {
+    "s": "1♦ – 2♦",
+    "jf": "F",
+    "ef": "NF",
+    "blocked": false,
+    "j": [
+      "♦5, FM"
+    ],
+    "e": [
+      {
+        "forcing": "NF",
+        "meaning": "6-10HLD, 5 cartes à ♦, dénie une majeure 4ème. Jeu irrégulier ou interdisant 1SA. Par exemple : ♠V95 ♥876 ♦D10874 ♣V3 → 2♦.",
+        "source": "Chailley — S-1K-Q-corr-5.json"
+      }
+    ]
+  },
+  {
+    "s": "1♦ – 2♥ – 3♣",
+    "jf": "NF",
+    "ef": "F",
+    "blocked": false,
+    "j": [
+      "♦5♣5 NF mais encourageant On n’améliore pas la partielle"
+    ],
+    "e": [
+      {
+        "forcing": "F",
+        "meaning": "Bicolore, avec concentration des honneurs dans le bicolore. Un soutien à ♥ peut exister, donné dans la suite des enchères. Exemple : ♠106 ♥V2 ♦RDV85 ♣AR74 • 3♣.",
+        "source": "Chailley — S-1K-2C-Q.json"
+      }
+    ]
+  },
+  {
+    "s": "1♦ – 2SA – 3♣",
+    "jf": "NF",
+    "ef": "F",
+    "blocked": false,
+    "j": [
+      "m55 NF"
+    ],
+    "e": [
+      {
+        "forcing": "F",
+        "meaning": "Bicolore 5+ ♦ - 4+ ♣, économique, à partir de 13HL, ou simple force à ♣, de 13 à 17H, montrant un problème à ♥ et/ou à ♠. Exemple : ♠6 ♥AD8 ♦RV1075 ♣D653. ● 3♦ y 5 cartes à ♦ ou plus, jeu irrégulier, en général un singleton, problème pour jouer 3SA. Main minimum, enchère de fermeture. Exemple. : ♠7 ♥A532 ♦RD986 ♣R97.",
+        "source": "Chailley — S-1K-2SA-Q-corr-1.json"
+      }
+    ]
+  },
+  {
+    "s": "1♦ – 2SA – 4♥",
+    "jf": "F",
+    "ef": "NF",
+    "blocked": false,
+    "j": [
+      "65xx FM Il faut sauter pour montrer une main très distribuée"
+    ],
+    "e": [
+      {
+        "forcing": "NF",
+        "meaning": "Bicolore 6 ♦ - 5 ♥, avec une ouverture minimale. Nord choisit passe ou 5♦.",
+        "source": "Chailley — S-1K-2SA-Q-corr-1.json"
+      }
+    ]
+  },
+  {
+    "s": "1♥ – 1SA",
+    "jf": "F",
+    "ef": "NF",
+    "blocked": false,
+    "j": [
+      "6-11H Semi-forcing: l’ouvreur avec 14H doit reparler, la manche étant possible",
+      "6-11H 1SA semi-forcing (inférence du 2/1 FM), sauf après passe d’entrée"
+    ],
+    "e": [
+      {
+        "forcing": "NF",
+        "meaning": "6–10HL, toute main sans 4♠ : SA poubelle.",
+        "source": "Chailley — 1♥-? (réponses SEF)"
+      },
+      {
+        "forcing": "NF",
+        "meaning": "6-10HL, main quelconque sans 4 cartes à ♠ (« sans-atout poubelle »).",
+        "source": "Chailley — S-1C-Q.json"
+      },
+      {
+        "forcing": "NF",
+        "meaning": "6-10HL, main quelconque sans 4 cartes à ♠ (« sans-atout poubelle »).",
+        "source": "Chailley — S-1C-Q-corr-1.json"
+      }
+    ]
+  },
+  {
+    "s": "1♥ – 3♣",
+    "jf": "NF",
+    "ef": "F",
+    "blocked": false,
+    "j": [
+      "♣6 & 11-13 HL Unicolore limite; NF donc belle couleur de préférence",
+      "♣6 & 11-13 HL Unicolore limite. NF, donc garantit une belle couleur"
+    ],
+    "e": [
+      {
+        "forcing": "F",
+        "meaning": "Saut fort : unicolore ♣ solide, 16H+ environ.",
+        "source": "Chailley — 1♥-? (réponses SEF)"
+      },
+      {
+        "forcing": "F",
+        "meaning": "Changement de couleur à saut, fort : au moins 6 cartes, unicolore (dénie 4 cartes à ♠ ou à ♦) à ♣ avec 3 honneurs dont deux gros, ou 7 cartes dont deux gros honneurs, au moins 16H donc 18HL.",
+        "source": "Chailley — S-1C-Q.json"
+      },
+      {
+        "forcing": "F",
+        "meaning": "Changement de couleur à saut, fort : au moins 6 cartes, unicolore (dénie 4 cartes à ♠ ou à ♦) à ♣ avec 3 honneurs dont deux gros, ou 7 cartes dont deux gros honneurs, au moins 16H donc 18HL.",
+        "source": "Chailley — S-1C-Q-corr-1.json"
+      }
+    ]
+  },
+  {
+    "s": "1SA – 2♦ – 2♥ – 2♠",
+    "jf": "NF",
+    "ef": "F",
+    "blocked": false,
+    "j": [
+      "♥5♠5 limite (5-7 H) NF"
+    ],
+    "e": [
+      {
+        "forcing": "F",
+        "meaning": "Artificiel 2024 : bicolore 5-5 avec ♥ et une autre couleur, espoir de manche ; relais 2SA de l’ouvreur.",
+        "source": "Chailley — 1SA-2♦-2♥-? (SEF 2024)"
+      },
+      {
+        "forcing": "F",
+        "meaning": "Exactement 6-7H, 10-11HLD (voir introduction), espoir de manche, avec classiquement un bicolore 5+♥-5+♠. Exemple (M. Lebel, La nouvelle super Majeure 5ème) : ♠DV873 ♥R9852 ♦104 ♣3. Aujourd’hui, convention A. Lévy 2023 : bicolore 5+♥-5+x (♣/♦/♠). Enchère forcing. Nord poursuit :",
+        "source": "Chailley — S-1SA-2K-2C-corr-4.json"
+      }
+    ]
+  },
+  {
+    "s": "1SA – 2♦ – 2♥ – 2SA",
+    "jf": "F",
+    "ef": "NF",
+    "blocked": true,
+    "j": [
+      "Relais FM Sur 2SA, l’ouvreur annonce son fit ou m4 (puis Baron si nécessaire)"
+    ],
+    "e": [
+      {
+        "forcing": "NF",
+        "meaning": "Exactement 5♥, 8–9HL environ, proposition de 3SA/4♥.",
+        "source": "Chailley — 1SA-2♦-2♥-? (SEF 2024)"
+      },
+      {
+        "forcing": "NF",
+        "meaning": "Enchère très précise : exactement 9HL (8H) et exactement 5 cartes à ♥ sans singleton.",
+        "source": "Chailley — S-1SA-2K-2C-corr-4.json"
+      }
+    ]
+  },
+  {
+    "s": "1SA – 2♥ – 2♠ – 2SA",
+    "jf": "F",
+    "ef": "NF",
+    "blocked": true,
+    "j": [
+      "2SA forcing manche après le Texas majeur. L’ouvreur non fitté conclut à 3SA s’il le peut; sinon il nomme une mineure quatrième en Baron."
+    ],
+    "e": [
+      {
+        "forcing": "NF",
+        "meaning": "Exactement 5♠, environ 8H/9HL, sans singleton ; proposition de manche.",
+        "source": "Chailley — 1SA-2♥-2♠-? (SEF)"
+      },
+      {
+        "forcing": "NF",
+        "meaning": "Enchère très précise : exactement 9HL (8H) et exactement 5 cartes à ♠ sans singleton. Exemple : ♠R10854 ♥D64 ♦DV6 ♣105 → 2SA. Nord répond :",
+        "source": "Chailley — S-1SA-2C-2P-corr-1.json"
+      }
+    ]
+  },
+  {
+    "s": "1SA – 4SA",
+    "jf": "F",
+    "ef": "NF",
+    "blocked": false,
+    "j": [
+      "16-17HL Sur quoi l’ouvreur maxi peut initier un Baron: 5m = m4; 6m = m5"
+    ],
+    "e": [
+      {
+        "forcing": "NF",
+        "meaning": "Quantitatif, 16–17HL, proposition de petit chelem.",
+        "source": "Chailley — 1SA-? (SEF)"
+      },
+      {
+        "forcing": "NF",
+        "meaning": "Quantitatif, 16-17H(L), proposition de chelem. Ex. : ♠AD6 ♥RD8 ♦D1075 ♣R109.",
+        "source": "Chailley — S-1SA-Q-corr-1.json"
+      }
+    ]
+  },
+  {
+    "s": "2♦ – 2♥ – 2♠ – 3♥",
+    "jf": "NF",
+    "ef": "F",
+    "blocked": false,
+    "j": [
+      "Proposition de manche à ♥, NF (♥6 ou 5 très beaux, 15-17H; avec plus, on passe par 2SA)"
+    ],
+    "e": [
+      {
+        "forcing": "F",
+        "meaning": "Au moins 5 cartes à ♥ (4 seulement s’il y a un fit ♠), au moins 4HL.",
+        "source": "Chailley — S-2K-2C-2P.json"
+      }
+    ]
+  },
+  {
+    "s": "2♦ – 2♥ – 3♣",
+    "jf": "NF",
+    "ef": "F",
+    "blocked": false,
+    "j": [
+      "Naturel, NF"
+    ],
+    "e": [
+      {
+        "forcing": "F",
+        "meaning": "Naturel, longue ♣ forte, forcing de manche.",
+        "source": "Chailley — 2♦-2♥-? (SEF)"
+      },
+      {
+        "forcing": "F",
+        "meaning": "6+ cartes à ♣ (rarement 5 très belles), 10+ levées de jeu (la manche moins 1 levée).",
+        "source": "Chailley — S-2K-2C-Q-corr-2.json"
+      }
+    ]
+  },
+  {
+    "s": "2♦ – 2SA",
+    "jf": "NF",
+    "ef": "F",
+    "blocked": false,
+    "j": [
+      "Relais fort, 15H+ Peut cacher un unicolore mineur fort (3m en réponse directe étant NF)",
+      "est le relais fort conventionnel. Les enchères de 3m sont naturelles, NF"
+    ],
+    "e": [
+      {
+        "forcing": "F",
+        "meaning": "8H+, pas d’As et pas de singleton.",
+        "source": "Chailley — 2♦ forcing de manche, SEF 2024"
+      },
+      {
+        "forcing": "F",
+        "meaning": "8 points H et plus, pas d'As. Attention (nouveau !) : pas de singleton. Toutes les couleurs ont donc au moins 2 cartes. La réponse avec 6-7HL et 2 Rois n’existe plus (on dira 2♥).",
+        "source": "Chailley — S-2K-Q-corr-2.json"
+      }
+    ]
+  },
+  {
+    "s": "2♦ – 3♣",
+    "jf": "NF",
+    "ef": "F",
+    "blocked": false,
+    "j": [
+      "Naturel: ♣6 & 12-14H NF mais encourageant pour 3SA. L’ouvreur maxi nomme une force ou ccl"
+    ],
+    "e": [
+      {
+        "forcing": "F",
+        "meaning": "As de ♣ sans autre As.",
+        "source": "Chailley — 2♦ forcing de manche, SEF 2024"
+      },
+      {
+        "forcing": "F",
+        "meaning": "L'♣A sans autre As, toute forme de jeu (faible ou fort, 4+H). Ex. : ♠108653 ♥9732 ♦875 ♣A.",
+        "source": "Chailley — S-2K-Q-corr-2.json"
+      }
+    ]
+  },
+  {
+    "s": "2♦ – 3♣ – 3♦",
+    "jf": "NF",
+    "ef": "F",
+    "blocked": false,
+    "j": [
+      "Naturel, NF"
+    ],
+    "e": [
+      {
+        "forcing": "F",
+        "meaning": "Naturel, forte couleur ; la réponse précédente montrait l’As de ♣.",
+        "source": "Chailley — 2♦-3♣-? (réponse As ♣)"
+      },
+      {
+        "forcing": "F",
+        "meaning": "2 fort à ♦, 9 levées de jeu avec 5 cartes à ♦ dont 4 honneurs, ou 6+ cartes dont 3 honneurs.",
+        "source": "Chailley — S-2K-3T-Q.json"
+      }
+    ]
+  },
+  {
+    "s": "2♦ – 3♦ – 4♣",
+    "jf": "NF",
+    "ef": "F",
+    "blocked": false,
+    "j": [
+      "Unicolore ♣, NF On s’adapte au manque d’espace disponible. 4♣ sans saut est PLJ"
+    ],
+    "e": [
+      {
+        "forcing": "F",
+        "meaning": "6 cartes à ♣ dont 3 honneurs (dont 2 gros), ou 7 cartes dont 2 gros honneurs, 10 levées de jeu. Exemple : ♠AR4 ♥RDV ♦4 ♣ARD1097.",
+        "source": "Chailley — S-2K-3K-Q.json"
+      }
+    ]
+  },
+  {
+    "s": "2♥ – 2♠",
+    "jf": "NF",
+    "ef": "F",
+    "blocked": false,
+    "j": [
+      "Nat, NF Contrairement à 2♠ 3♥ qui est F1 !",
+      "Muiderberg"
+    ],
+    "e": [
+      {
+        "forcing": "F",
+        "meaning": "5+♠ très solides, forcing ; recherche fit 5-3, 15HL+ si 2♥ doubleton, davantage si misfit.",
+        "source": "Chailley — ouverture 2♥ faible (SEF)"
+      },
+      {
+        "forcing": "F",
+        "meaning": "Couleur très solide, 5ème au moins, recherche de fit 5-3 (l’ouvreur peut avoir 3 cartes à ♠). Avec un misfit ♥ (une seule carte ou chicane), exige 17HL ou plus. Avec 2 cartes à ♥, 15HL suffisent. • 2SA*1 F Attention : convention, demandant renseignements supplémentaires, « 2SA relais », toujours fitté (2 ou 3+ cartes). Aucun renseignement sur la distribution, qui est quelconque, avec 15HLD et plus (SEF). On peut aussi utiliser ce 2SA-relais pour exprimer des mains limites 14 à 16HLD exactement (attention, convention hors SEF), à titre d’exploration pour la manche ou le chelem (voir fiche 2♥-2SA-?). 2 cas : o 3 atouts, de 14 beaux HLD (donc 12H), à 16 vilains HLD (donc 14H). o 2 atouts, de 14 beaux HLD (donc 14H), à 16 vilains HLD (donc 16H).",
+        "source": "Chailley — S-2C-Q-corr-3.json"
+      }
+    ]
+  },
+  {
+    "s": "2♥ – 2SA",
+    "jf": "NF",
+    "ef": "F",
+    "blocked": false,
+    "j": [
+      "Relais fort, espoir de manche 2SA suivi de 3♠: F1; 2SA suivi de 3♥: NF"
+    ],
+    "e": [
+      {
+        "forcing": "F",
+        "meaning": "Relais fitté, 15HLD+ SEF, demande renseignements.",
+        "source": "Chailley — ouverture 2♥ faible (SEF)"
+      }
+    ]
+  },
+  {
+    "s": "2♥ – 3♦",
+    "jf": "NF",
+    "ef": "F",
+    "blocked": false,
+    "j": [
+      "Nat, NF C’est un choix de contrat et non une prop pour 3SA !"
+    ],
+    "e": [
+      {
+        "forcing": "F",
+        "meaning": "5–6+♦, 16HL+, forcing, en principe misfit.",
+        "source": "Chailley — ouverture 2♥ faible (SEF)"
+      },
+      {
+        "forcing": "F",
+        "meaning": "6 cartes, ou 5 belles (SEF), en principe misfitté. Forcing, fit à donner par l’ouvreur avec 2 cartes. 16HL ou plus, recherche de manche ou de chelem.",
+        "source": "Chailley — S-2C-Q-corr-3.json"
+      }
+    ]
+  },
+  {
+    "s": "2♠ – 4♥",
+    "jf": "F",
+    "ef": "NF",
+    "blocked": false,
+    "j": [
+      "Interrogative; après Muiderberg, elle ne se joue que dans l’autre majeure",
+      "Interrogative Pour jouer 4♥, on passe par 3♥ forcing"
+    ],
+    "e": [
+      {
+        "forcing": "NF",
+        "meaning": "Pour les jouer, misfitté (attention : ce n’est pas un splinter !). Arrêt.",
+        "source": "Chailley — S-2P-Q-corr-1.json"
+      }
+    ]
+  },
+  {
+    "s": "1♣ – 1♦ – 1♥ – 1♠ – 1SA",
+    "jf": "F",
+    "ef": "NF",
+    "blocked": false,
+    "j": [
+      "Promet l’arrêt ♠ en réponse à la 4e forcing artificielle à 1♠."
+    ],
+    "e": [
+      {
+        "forcing": "NF",
+        "meaning": "12 à 14H ou 15HL, main régulière, ne promet pas d’arrêt ♠. Nord peut s’arrêter s’il n’a que 8 à 10H. Exemple* : ♠963 ♥ADV4 ♦V65 ♣RD7  1SA. Nord :",
+        "source": "Chailley — S-1T-1K-1C-corr-5.json"
+      }
+    ]
+  }
+]

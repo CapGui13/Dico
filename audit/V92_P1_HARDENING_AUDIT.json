@@ -1,0 +1,33 @@
+{
+  "version": "V92_P1_HARDENING",
+  "baseline": "V91_FULL_SOURCE_CLOSURE",
+  "p1_closed": [
+    "Jess→Chailley semantic guard generalized",
+    "semantic guard applied to silent-opponent mode4 equivalents",
+    "mode4 partnership/table provenance separated and canonical four-seat routes computed",
+    "Jess path lighting, actor ownership and meaning resolution unified"
+  ],
+  "semantic_barriers": 34,
+  "forcing_conflicts_audited": 27,
+  "forcing_conflicts_blocked": 26,
+  "intentional_false_positive_excluded": "1SA – 4SA",
+  "scenario_a_groups": 138,
+  "scenario_a_partnership": 61,
+  "scenario_a_table": 77,
+  "quarantined_unresolved_routes": 5,
+  "lit_transition_scan_checked": 9807,
+  "lit_transition_scan_failures": 0,
+  "large_runtime_files_unchanged": [
+    "jess-runtime.js",
+    "external-runtime.js",
+    "external-hints.js"
+  ],
+  "historical_regressions_green": [
+    "V86",
+    "V87",
+    "V88",
+    "V89",
+    "V90"
+  ],
+  "browser_e2e": "not claimed; environment blocked reliable Chromium E2E, validation performed with static checks + DOM harness + exhaustive business-function scan"
+}

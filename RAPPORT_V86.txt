@@ -1,0 +1,135 @@
+DICTIONNAIRE JESS — RAPPORT V86 — FAMILLE 3e COULEUR FORCING
+================================================================
+
+1. OBJECTIF
+-----------
+V85 avait clarifié la 4e couleur de l'ouvreur après une 3e couleur forcing.
+V86 remonte d'un niveau et ferme pédagogiquement toute la famille documentée :
+- déclenchement de la 3eF ;
+- différence 3eF collante / naturelle ;
+- rôle exact de l'enchère du répondant ;
+- ordre de priorité des réponses de l'ouvreur ;
+- distinction zone A / zone B ;
+- continuations déjà documentées ;
+- conservation des exceptions propres à Jess.
+
+2. SOURCE
+---------
+Source unique utilisée :
+  02 - Ouverture mineure/07 - 3eF & 4eF.docx
+
+Le corpus Jess intégral a permis de récupérer les paragraphes de règle qui n'étaient
+pas tous rattachés à une séquence exacte dans le runtime V85. Ils sont archivés dans :
+  audit/V86_SOURCE_EXCERPTS.txt
+
+3. LES TROIS 3eF COLLANTES JESS
+-------------------------------
+Jess dit explicitement qu'il n'existe que trois séquences de 3eF collante :
+- 1♣ – 1♥ – 2♣ – 2♦
+- 1♣ – 1♠ – 2♣ – 2♦
+- 1♦ – 1♠ – 2♦ – 2♥
+
+V86 les identifie désormais immédiatement comme 3e couleur forcing et explique
+pourquoi l'ouvreur doit reparler.
+
+Cas particuliers :
+- 1♣–1♠–2♣–2♦ dénie ♥4 ;
+- 1♦–1♠–2♦–2♥ est semi-naturel, 10H+, F1 mais pas FM et peut être fait avec ou sans ♥4 ;
+- 1♦–1♠–2♦–2♥ peut servir à poursuivre la description des ♠ sans promettre à lui seul ♠5.
+
+4. 3eF NATURELLE
+----------------
+La source sépare explicitement :
+  1♣ – 1♠ – 2♣ – 2♥
+
+Ici 2♥ n'est pas la collante : l'enchère est naturelle.
+V86 affiche : ♠5♥4+, 10H+, forcing un tour mais pas forcing manche.
+La préférence ultérieure à 2♠ est également clarifiée : elle peut être faite avec
+seulement 2 cartes et ne garantit donc pas un fit 5/3.
+
+5. ORDRE DE PRIORITÉ DES RÉPONSES À LA 3eF
+-------------------------------------------
+La fiche donne l'ordre suivant :
+1. soutien de la majeure du répondant ;
+2. SA avec les arrêts ;
+3. répétition de la couleur d'ouverture ;
+4. soutien de la 3e couleur ;
+5. 4e couleur.
+
+V86 utilise cette hiérarchie pour rendre les continuations lisibles dans l'interface.
+
+6. ZONES
+--------
+La fiche écrit :
+- Zone A : 11–13H, enchères non forcing ;
+- Zone B : 13H–16HL, enchères forcing manche.
+
+Le chevauchement documentaire à 13 est CONSERVÉ ; V86 ne tranche pas silencieusement
+une frontière que la source elle-même écrit des deux côtés.
+
+En zone A sont notamment matérialisés quand la séquence le permet :
+- soutien majeur sans saut ;
+- 2SA sans fit de 3 cartes et avec les arrêts requis ;
+- répétition de la mineure avec 6+ cartes correctes.
+
+En zone B :
+- soutien majeur à saut avec 3 cartes ;
+- soutien de la 3e couleur ♦ avec 4 cartes ;
+- 3SA avec les arrêts ;
+- 4e couleur chère faute de redemande naturelle satisfaisante.
+
+Pour 3SA, V86 évite volontairement le libellé « forcing » : la manche est déjà atteinte.
+
+7. EXCEPTION 1♦–1♠–2♦–2♥
+-------------------------
+Jess donne une priorité spéciale :
+- avec ♠3, montrer le fit ♠ avant tout, même avec ♥4 ;
+- sans ♠3 mais avec ♥4, annoncer les ♥ même minimum.
+
+La réponse à 3♥ ne zone donc pas à elle seule la main : la découverte du fit 4/4 prime.
+Le 4♣ Splinter 3451 de Lévy reste explicitement NON joué dans Jess.
+
+8. CONTINUATIONS CRÉÉES
+-----------------------
+V86 crée 15 groupes exacts qui n'existaient pas comme nœuds primaires en V85 mais
+sont déterminés sans ambiguïté par les règles générales de la fiche :
+- 5 après 1♣–1♥–2♣–2♦ ;
+- 6 après 1♣–1♠–2♣–2♦ ;
+- 4 après 1♦–1♠–2♦–2♥.
+
+Chaque groupe créé conserve la provenance de la fiche et les paragraphes de base.
+Aucune symétrie 1♦–1♥–2♦–2♠ n'est inventée.
+
+9. INTERFACE
+------------
+Pour les nœuds V86, la carte principale affiche maintenant :
+- un résumé lisible ;
+- des badges (3eF, collante/naturelle, zone, F1/NF/FM, fit, etc.) ;
+- un bloc « Comment lire cette enchère » découpé par fonction.
+
+Les cartes de continuations et l'historique utilisent le même résumé V86.
+La clarification V85 de la 4e couleur reste dans le runtime et n'est pas supprimée.
+
+10. INTÉGRITÉ
+-------------
+- V85 : conservée.
+- Groupes Jess avant V86 : 3691.
+- Groupes Jess après V86 : 3706.
+- Nouveaux groupes : 15.
+- Groupes portant une pédagogie V86 : 42.
+- external-runtime.js : bit-identique à V85.
+- 17 arbitrages humains V83 : bit-identiques.
+- 14 conflits forts V83 : bit-identiques.
+- Aucun cas symétrique non sourcé ajouté.
+
+11. TESTS
+---------
+- node --check app.js : OK
+- node --check jess-runtime.js : OK
+- self-test V86 : 24/24 OK
+
+Voir :
+- tests/V86_TEST_RESULTS.txt
+- tests/v86_selftest.js
+- audit/V86_3EF_MATRIX.txt
+- audit/V86_3EF_MATRIX.json

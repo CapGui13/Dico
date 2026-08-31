@@ -1,0 +1,83 @@
+DICTIONNAIRE JESS — RAPPORT V92 P1 HARDENING
+=============================================
+
+BASELINE
+--------
+V91 FULL SOURCE CLOSURE.
+Aucune définition métier n'a été réécrite dans jess-runtime.js, external-runtime.js ou external-hints.js.
+
+OBJECTIF
+--------
+Fermer les quatre P1 de l'audit logiciel V91 :
+1. garde Jess → Chailley trop local ;
+2. contournement du garde en Séq à 4 ;
+3. confusion entre séquences de partenariat et séquences réelles à quatre sièges ;
+4. bouton éclairé par un chemin Jess puis perte de provenance/sens après clic.
+
+1 — GARDE SEMANTIQUE GLOBAL
+---------------------------
+Le garde V89 limité à deux racines est remplacé/complété par une table de 34 barrières sémantiques issues de l'audit des overlaps Jess/Chailley.
+
+Les 27 conflits F/NF recensés par l'audit sont couverts par ces barrières, à l'exception volontaire de 1SA–4SA : l'analyse du texte source montre que les deux sources décrivent le même 4SA quantitatif 16–17 malgré un flag F/NF différent. Le bloquer aurait créé un faux positif.
+
+Le mode « Chailley seul » n'est pas filtré : le garde ne s'applique qu'au mode mixte, lorsqu'un chemin a déjà été interprété selon Jess.
+
+2 — SEQ A 4 / SILENCE ADVERSE
+------------------------------
+Le garde travaille désormais sur le chemin affiché ET sur son équivalent sémantique lorsque les adversaires ont passé.
+
+Reproducteur fermé :
+1SA – Passe – 2♥ – Passe – 2♠ – Passe – 2SA – Passe
+est reconnu comme descendant sémantique de
+1SA – 2♥ – 2♠ – 2SA
+et ne peut plus recevoir en aval une greffe Chailley incompatible en mode mixte.
+
+3 — PROVENANCE QUATRE SIEGES
+----------------------------
+Nouveau module : jess-route-provenance-v92.js.
+
+Les anciennes séquences Jess mode 4 ne sont plus supposées être des suites littérales Nous/Eux/Nous/Eux. Une couche de provenance reconstruit leur route d'affichage réelle :
+- un Passe adverse omis par la source peut être inséré ;
+- aucune action de notre camp n'est inventée ;
+- une définition Jess significative doit aboutir à notre camp ;
+- les séquences de scénario A sont classées « partnership » ou « table » selon leur structure et leur sens direct.
+
+Bilan scénario A :
+- 138 groupes ;
+- 61 routes de partenariat / main passée ;
+- 77 routes de table réellement compétitives.
+
+Exemple Drury :
+source Jess : Passe – 1♥ – 2♣
+route UI V92 : Passe – Passe – 1♥ – Passe – 2♣
+Le 1♥ est donc bien l'ouverture du partenaire, et 2♣ la réponse Drury de notre camp.
+
+Cinq anciennes entrées adverses mono-carton ne donnent pas le carton d'ouverture adverse nécessaire à une reconstruction à quatre sièges. Elles ne sont pas devinées : elles sont mises en quarantaine de routage. Leur liste exacte figure dans audit/V92_ROUTE_PROVENANCE_AUDIT.json.
+
+4 — ECLAIRAGE / ACTEUR / SENS
+-----------------------------
+Les helpers suivants utilisent maintenant la même provenance V92 :
+- recherche des matches Jess en Séq à 4 ;
+- détection d'un chemin Jess ;
+- calcul des continuations éclairées ;
+- recherche d'une définition exacte ;
+- résolution du sens après clic.
+
+Sur un tour adverse, une définition externe exacte garde la priorité. Si aucune définition adverse externe n'existe mais que le carton est nécessaire à une route Jess attestée, l'interface conserve désormais l'information de provenance Jess au lieu de tomber sur « aucune définition ».
+
+Le Passe adverse silencieux est explicitement décrit comme compatible avec une branche Jess documentée.
+
+CONTROLES
+---------
+- tests/v92_selftest.js : 16 contrôles P1, tous OK ;
+- scan exhaustif des transitions éclairées sur les routes V92 : 9 807 transitions testées, 0 bouton éclairé perdant toute signification/provenance après clic ;
+- régressions historiques V86, V87, V88, V89, V90 : toutes OK ;
+- données V91 : 3 742 groupes, 26 routes V91 conservées ;
+- syntaxe app.js et jess-route-provenance-v92.js : OK ;
+- jess-runtime.js, external-runtime.js, external-hints.js : bit-identiques à V91.
+
+LIMITES VOLONTAIRES
+-------------------
+Cette passe ne traite pas les P2 de l'audit (undo par contexte, parser manuel strict, contrôles de source visibles, décision UX sur certaines continuations externes). Ils sont laissés à une passe ultérieure afin de ne pas mélanger les causes.
+
+L'environnement d'exécution ne permet pas une validation E2E Chromium fiable ; les contrôles V92 sont donc effectués par analyse statique, harness DOM et exécution exhaustive des fonctions métier.

@@ -1,0 +1,63 @@
+{
+  "version": "V91",
+  "base": "V90 SOURCE RULE CLOSURE",
+  "original_runtime_group_count": 3706,
+  "after_v90_group_count": 3716,
+  "expected_after_v91_group_count": 3742,
+  "v91_materialized_routes": 26,
+  "v90_quarantines_resolved": 2,
+  "continuation_rule_total": 59,
+  "continuation_rule_classification": {
+    "covered_or_closed": 19,
+    "dynamic_general_rule": 14,
+    "quarantine_mixed_perspective": 25,
+    "quarantine_ambiguous_reconstruction": 1
+  },
+  "structural_snapshot_v83_total": 153,
+  "structural_snapshot_exact_meaning_covered_in_v90": 153,
+  "structural_snapshot_unresolved": 0,
+  "note_structural": "Les 153 entrées de V83_REMAINING_STRUCTURAL_153.json sont désormais toutes couvertes par une fiche exacte non masquée ; ce snapshot historique ne représente plus 153 trous actifs.",
+  "materialized_sequences": [
+    "1♣ – 1♦ – 2SA – 3♣ – 3♦ – 3♥",
+    "1♣ – 1♦ – 2SA – 3♣ – 3♦ – 3♠",
+    "1♣ – 1♦ – 2♦ – Passe – 2♥ – Passe – 2♠ – Passe – 2SA – Passe – 3♣",
+    "1♣ – 1♦ – 2♦ – Passe – 2SA – Passe – 3♦",
+    "1♣ – 1♦ – 2♥ – Passe – 2SA – Passe – 3♥",
+    "1♣ – 1♦ – 2♥ – Passe – 2SA – Passe – 4♥",
+    "1♦ – 2♣ – X – Passe – 3♣ – Passe – 3♥ – Passe – 3SA",
+    "1♦ – 2♣ – X – Passe – 3♣ – Passe – 3♥ – Passe – 4♠",
+    "1♦ – 2♣ – X – Passe – 3♣ – Passe – 3♠ – Passe – 3SA",
+    "1♦ – 2♣ – X – Passe – 3♣ – Passe – 3♠ – Passe – 4♥",
+    "1♦ – 2♣ – X – Passe – 3♣ – Passe – 3SA – Passe – Passe",
+    "1♦ – 2♣ – X – Passe – 3♣ – Passe – 3SA – Passe – 4♥",
+    "1♦ – 2♣ – X – Passe – 3♣ – Passe – 3SA – Passe – 4♠",
+    "1♣ – X – Passe – 1♥ – Passe – 2♥",
+    "1♣ – X – Passe – 2♣ – Passe – 2♥",
+    "1♠ – X – Passe – 2♠ – Passe – 2SA",
+    "1♠ – X – Passe – 2♠ – Passe – 2SA – Passe – 3♥",
+    "1♠ – X – Passe – 2♠ – Passe – 2SA – Passe – 3♥ – Passe – 3SA",
+    "1♠ – X – Passe – 2♠ – Passe – 2SA – Passe – 3♥ – Passe – 4♥",
+    "1SA – X – Passe – 2♥ – Passe – 2♠",
+    "1SA – X – Passe – 2♥ – Passe – 2♠ – Passe – 3♠",
+    "1SA – X – Passe – 2♥ – Passe – 2♠ – Passe – 3♣",
+    "1SA – X – Passe – 2♥ – Passe – 2♠ – Passe – 2SA",
+    "1♠ – Passe – 2♠ – 2SA – Passe – 3♦ – Passe – 3♥",
+    "1♠ – Passe – 2♠ – 2SA – Passe – 3♣ – Passe – Passe",
+    "1♠ – Passe – 2♠ – 2SA – Passe – 3♦ – Passe – Passe"
+  ],
+  "families": {
+    "checkback_cross_resolution": 2,
+    "cachalot": 4,
+    "sequence_1D_2C_X_downstream_choices": 7,
+    "takeout_double_401a": 6,
+    "weak_1NT_kerlero": 4,
+    "sandwich_405b": 3
+  },
+  "not_materialized": {
+    "dynamic_general_rules": 14,
+    "mixed_perspective_rules": 25,
+    "ambiguous_reconstruction": 1,
+    "policy": "Ces règles sont conservées comme continuation_rule ; elles nécessitent une action intermédiaire non spécifiée, une normalisation de perspective MIXTE ou un arbitrage de source. V91 ne fabrique aucune séquence pour elles."
+  },
+  "core_runtime_policy": "jess-runtime.js, external-runtime.js, external-hints.js et app.js restent inchangés ; V91 est une couche additive séparée."
+}

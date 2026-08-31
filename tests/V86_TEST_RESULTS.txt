@@ -1,0 +1,24 @@
+[OK] Runtime V86 chargé
+[OK] V85 conservée
+[OK] 15 continuations source-fermé créées
+[OK] 42 groupes pédagogiques V86
+[OK] Nombre total de groupes = 3706
+[OK] IDs uniques
+[OK] Les 4 racines 3eF sont clarifiées
+[OK] Zone A 2SA matérialisée proprement
+[OK] Répétitions de mineure zone A présentes
+[OK] Soutien de 3e couleur ♦ zone B correctement formulé
+[OK] Soutiens majeurs zone B à saut présents
+[OK] 3SA est traité comme manche atteinte, pas comme forcing de reparler
+[OK] Exception ♥4 après 1♦–1♠–2♦–2♥ explicitée
+[OK] 4e couleur V85 reste source et reçoit le contexte V86
+[OK] 3eF naturelle : préférence 2♠ non surinterprétée
+[OK] Continuations profondes après le fit ♥ clarifiées
+[OK] PoC naturel développé en Passe ou Corrige
+[OK] Répétition de la 3e couleur après 2SA distinguée
+[OK] Aucune symétrie 1♦–1♥ artificiellement inventée
+[OK] Toutes les créations V86 sont mode 2 et sourcées
+[OK] app.js donne priorité à pedagogy_v86
+[OK] external-runtime.js bit-identique à V85
+[OK] 17 arbitrages humains bit-identiques à V85
+[OK] Conflits forts V83 bit-identiques

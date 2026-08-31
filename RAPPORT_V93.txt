@@ -1,0 +1,120 @@
+DICTIONNAIRE JESS — RAPPORT V93 P2 / UX + BROWSER GATE
+======================================================
+
+BASELINE
+--------
+V92 P1 HARDENING.
+Les définitions métier ne sont pas modifiées : jess-runtime.js, external-runtime.js,
+external-hints.js, jess-source-closure-v90.js, jess-source-closure-v91.js et
+jess-route-provenance-v92.js restent inchangés.
+
+OBJECTIF
+--------
+Fermer les P2 utiles de l'audit logiciel et exécuter enfin un gate Chromium réel :
+1. Passe initial des routes Séq à 4 ;
+2. Undo qui pouvait traverser un changement de contexte ;
+3. saisie manuelle qui supprimait silencieusement les fragments inconnus ;
+4. modes source présents dans le moteur mais absents de l'interface ;
+5. validation desktop/mobile, clics réels et absence de sauts visuels.
+
+1 — PASSE INITIAL EN SEQ A 4
+-----------------------------
+Le lot historique contient exactement 89 groupes mode 4 commençant par Passe.
+La couche de provenance V92 avait déjà fermé ce défaut comme effet secondaire du P1 :
+Passe est maintenant une continuation Jess éclairée au départ, donneur Nous comme
+donneur Eux. V93 ne rajoute donc pas de règle métier ; elle certifie ce point par test
+statique et par clic/inspection Chromium.
+
+2 — UNDO ISOLE PAR CONTEXTE
+----------------------------
+Les snapshots Annuler portent désormais une clé de contexte :
+- mode 2/4 ;
+- camp du donneur ;
+- filtre de source ;
+- scénario ;
+- profil adverse.
+
+Un snapshot créé en Séq à 2 ne peut plus être restauré en Séq à 4. Même principe
+pour un changement de donneur ou de filtre source. Le bouton Annuler n'est actif
+que si un snapshot compatible avec le contexte courant existe, ou si la séquence
+courante peut être dépilée normalement.
+
+3 — PARSER MANUEL STRICT
+-------------------------
+Avant V93 : "1T toto 1K" devenait silencieusement "1♣ 1♦".
+V93 conserve les notations admises (T/K/C/P, symboles, NT/SA, Passe, X, XX), mais
+refuse toute saisie contenant un fragment inconnu. Un message visible sous le champ
+indique l'élément non reconnu et la séquence courante n'est pas modifiée.
+
+4 — FILTRES SOURCE RESTAURES
+-----------------------------
+Les quatre modes déjà supportés par le moteur redeviennent pilotables dans l'UI,
+dans un bloc compact en bas de la colonne gauche :
+- Mixte ;
+- Jess ;
+- Chailley ;
+- Références.
+
+Le mode Chailley reste réellement exclusif : il ne retombe pas sur Jess/FFB/ClaireBridge.
+Le mode Mixte reste le défaut. Le runtime externe complet n'est chargé à la demande
+que lorsqu'un mode externe exclusif est explicitement choisi (ou lorsqu'une fonction
+existante en a besoin).
+
+5 — GATE CHROMIUM DESKTOP / MOBILE
+-----------------------------------
+Un gate Playwright/Chromium headless exécute le DOM réel, les styles et les handlers
+de clic. La politique de l'environnement bloque la navigation directe file:// ; le
+gate injecte donc les fichiers locaux dans un document Chromium en mémoire. Ce n'est
+pas un simple harness Node : le moteur de layout, les clics, les classes CSS, les
+mesures scrollWidth et les captures d'écran sont ceux de Chromium.
+
+Bilan final : 27/27 contrôles PASS.
+Contrôles couverts notamment :
+- parser strict ;
+- filtres source visibles et actifs ;
+- Undo inter-mode bloqué ;
+- Passe initial éclairé avec les deux donneurs ;
+- route Drury complète jouée par clics sur quatre sièges et sens Jess rendu ;
+- inversion du donneur sans perte de séquence ;
+- absence de saut vertical au rerender ;
+- absence d'exception JavaScript ;
+- layout mobile sans débordement horizontal ;
+- les 4 colonnes de la table restent entièrement visibles sur 390 px.
+
+Le premier passage du gate a d'ailleurs détecté un débordement mobile réel après
+interaction (scrollWidth 416 px pour 390 px de viewport). Cause : min-content des
+grid items. V93 ajoute min-width:0 sur layout/panels ; second passage : 375 px de
+scrollWidth pour 390 px de viewport, contrôle vert. Un second contrôle géométrique
+certifie aussi que les quatre colonnes et leurs cartons restent dans la table visible.
+
+REGRESSIONS
+-----------
+- V86, V87, V88, V89, V90 : tests historiques compatibles PASS ;
+- V92 : 16 contrôles P1 PASS ;
+- V93 : 10 contrôles P2 PASS ;
+- Browser gate : 27/27 PASS ;
+- syntaxe app.js : PASS.
+
+Le test v91_selftest.js contient un hash exact de app.js propre à V91 et n'est donc
+pas un gate pertinent après V92/V93. Les données V91 (3 742 groupes / 26 routes
+source-fermées) sont explicitement contrôlées par le test V92 et restent conservées.
+
+FICHIERS V93
+------------
+- app.js : parser strict, Undo contextuel, hooks filtres source ;
+- index.html : filtres source visibles, erreur de saisie, correction overflow mobile ;
+- tests/v93_selftest.js ;
+- tests/v93_browser_gate.py ;
+- tests/V93_TEST_RESULTS.txt ;
+- tests/V93_BROWSER_GATE_RESULTS.txt ;
+- tests/V93_REGRESSION_RESULTS.txt ;
+- audit/V93_BROWSER_GATE.json ;
+- audit/V93_BROWSER_DESKTOP.png ;
+- audit/V93_BROWSER_MOBILE.png.
+
+CONCLUSION
+----------
+Les P1 V92 restent fermés, les P2 utiles sont fermés et le logiciel dispose maintenant
+d'un gate navigateur desktop/mobile reproductible. Aucun nouveau chantier structurel
+prioritaire n'est identifié par cette passe ; les prochaines corrections peuvent être
+pilotées par des cas réellement rencontrés à l'usage.

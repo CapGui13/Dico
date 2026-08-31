@@ -1,0 +1,65 @@
+DICTIONNAIRE JESS — V90 SOURCE RULE CLOSURE
+==========================================
+
+BASE
+- V89 SEMANTIC PATH GUARD.
+- jess-runtime.js, external-runtime.js et external-hints.js restent bit-identiques à V89.
+
+1. POURQUOI 3♦ ÉTAIT TROUVÉ ET PAS 3♣
+La base avait déjà une fiche concrète pour :
+  1SA – 2♥ – 2♠ – 2SA – 3♦
+mais la règle source du parent disait en prose :
+  « l’ouvreur ... conclut à 3SA ... sinon il nomme une mineure quatrième en Baron ».
+Le moteur V89 savait développer les séquences explicites/génériques, mais ne matérialisait pas encore systématiquement
+les continuations contenues uniquement dans une règle sémantique en prose.
+
+2. CE QUI AVAIT DÉJÀ ÉTÉ FAIT
+- V77 : descendants profonds utilisés pour éclairer un carton intermédiaire sans fiche autonome.
+- Règles génériques du runtime : 1m / 1M / 2x / etc. déjà développées.
+- V80 (présent dans les métadonnées du runtime) : 68 définitions de continuations embarquées déjà matérialisées.
+- 59 définitions restent explicitement classées continuation_rule : elles sont conservées séparément du sens courant
+  lorsqu’une conversion automatique serait ambiguë.
+
+Il restait donc un angle mort : les phrases sémantiques du type « l’ouvreur nomme une mineure quatrième » ou
+« conclut à 3SA », sans séquence enfant écrite telle quelle.
+
+3. SCAN V90
+Le scanner passe sur les 3 706 groupes Jess de V89 et recherche les actions de continuation source-fermes :
+- sujet explicite = prochain joueur ;
+- annonce / nomme une m4 ou M4 ;
+- conclut / rectifie / revient / annonce un contrat explicite ;
+- choisit entre deux contrats explicites ;
+- légalité de l’enchère contrôlée.
+
+Résultat du scanner strict :
+- 24 routes déterministes reconnues ;
+- 13 étaient déjà indexées ;
+- 11 manquaient dans la base concrète.
+
+V90 matérialise 10 routes source-fermes. Deux propositions Check-back « M44 ... annonce sa M4 en croisé » restent
+volontairement en quarantaine, car la seule phrase ne suffit pas à attribuer sans risque le sens exact à 3♥ vs 3♠.
+La continuation 3♥ après 1SA–2♦–2♥–2SA est ajoutée séparément : « annonce son fit » désigne ici de façon univoque le fit ♥.
+
+4. CAS 1SA – 2♥ – 2♠ – 2SA
+Après V90 :
+- 3♣ : Jess, ♣4 en Baron, source §125 ;
+- 3♦ : fiche Jess préexistante, ♦4 en Baron ;
+- 3SA : Jess, conclusion lorsque l’ouvreur peut jouer Sans-Atout.
+Aucun sens Chailley incompatible n’est réintroduit.
+
+5. AUTRES FERMETURES MATÉRIALISÉES
+- Roudi : retour 2♠ / 2SA après 1♣–1♠–1SA–2♣–2♦ ;
+- 1SA–2♦–2♥–2SA : 3♣, 3♦ et 3♥ ;
+- 2♣ fort : 3♥ / 3♠ après le relais 3♦ dans la branche ♣6 + M4 ;
+- une branche 4♥ explicitement donnée comme choix avec 3SA après 1♠–1SA–2SA...
+
+6. POLITIQUE
+V90 ne transforme pas toute phrase vague en règle. Elle référence automatiquement uniquement les développements
+source-fermes et légalement univoques. Les formulations non univoques restent visibles dans l’audit au lieu d’être inventées.
+
+FICHIERS AJOUTÉS
+- jess-source-closure-v90.js
+- tools/v90_source_rule_scanner.js
+- audit/V90_SOURCE_RULE_CLOSURE_AUDIT.json
+- tests/v90_selftest.js
+- tests/V90_TEST_RESULTS.txt

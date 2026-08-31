@@ -1,0 +1,52 @@
+DICTIONNAIRE JESS — V86 — MATRICE 3e COULEUR FORCING
+======================================================================
+
+1♣ – 1♥ – 2♣ – 2♦
+  3e couleur forcing à 2♦ : relais de poursuite artificiel/collant ; l’ouvreur doit reparler et donner le plein de sa main.
+  -> 2♥ : Réponse prioritaire de zone A : soutien ♥ sans saut, normalement 3 cartes (parfois 2 faute de meilleure enchère) ; 11–13H, non forcing.
+  -> 2♠ : 4e couleur chère de zone B : pas de redemande naturelle satisfaisante ; forcing manche, sans promesse ni déni automatique de tenue ♠.
+  -> 2SA : Zone A : 2SA, 11–13H, non forcing ; pas de fit ♥ de 3 cartes et arrêts dans les deux couleurs restantes. [créé V86]
+  -> 3♣ : Zone A : 6+♣ corrects, répétition naturelle faute de meilleure information ; 11–13H, non forcing. [créé V86]
+  -> 3♦ : Zone B : 4 cartes à ♦, pas de fit ♥ de 3 cartes ; souvent 6-4 ou 5-4-3-1 ♣/♦ ; forcing manche. [créé V86]
+  -> 3♥ : Zone B : soutien à saut, garantit 3 cartes à ♥ ; 13H–16HL, forcing manche. [créé V86]
+  -> 3SA : Zone B : 3SA avec les arrêts dans les deux couleurs restantes ; la manche est atteinte. [créé V86]
+    -> 2♥ → 2SA : Enchère d’essai à 2SA après le fit ♥ : forcing jusqu’à 3♥ ; elle suppose ici au moins 5 cartes à ♥.
+    -> 2♥ → 3♥ : 3♥ = Propex Jess : après le fit et la zone minimum de l’ouvreur, le répondant garde une ambition de chelem.
+    -> 2♥ → 4♥ : 4♥ pour jouer : conclusion à la manche après le fit, sans poursuite d’exploration.
+      -> 2♥ → 2SA → 3♣ : Réponse à l’enchère d’essai : seulement ♥2 et 6♣ médiocres ; l’ouvreur n’a pas de meilleure description.
+      -> 2♥ → 2SA → 3♦ : Réponse à l’enchère d’essai : ouvreur maximum, seulement ♥2, avec un problème à ♠.
+      -> 2♥ → 2SA → 3♥ : Réponse à l’enchère d’essai : ouvreur fitté ♥ et minimum ; le répondant minimum peut passer.
+      -> 2♥ → 2SA → 3♠ : Réponse à l’enchère d’essai : ouvreur maximum, seulement ♥2, avec un problème à ♦.
+      -> 2♥ → 2SA → 3SA : Réponse à l’enchère d’essai : seulement ♥2, ouvreur maximum et arrêts nécessaires pour jouer 3SA.
+      -> 2♥ → 2SA → 4♥ : Réponse à l’enchère d’essai : ouvreur fitté ♥ et maximum ; conclusion à 4♥.
+
+1♣ – 1♠ – 2♣ – 2♦
+  3e couleur forcing collante à 2♦ : artificielle, dénie ♥4 et sert à poursuivre la description, notamment quand le répondant veut rallonger ses ♠.
+  -> 2♥ : 4e couleur économique : réponse très ambiguë à la 3eF ; peut montrer ♥4 ou non et couvre les deux zones.
+  -> 2♠ : Zone A : soutien ♠ sans saut, normalement 3 cartes (parfois 2 faute de meilleure enchère) ; 11–13H, non forcing. [créé V86]
+  -> 2SA : Zone A : 2SA, 11–13H, non forcing ; pas de fit ♠ de 3 cartes et arrêts dans ♦ et ♥. [créé V86]
+  -> 3♣ : Zone A : 6+♣ corrects, répétition naturelle faute de meilleure information ; 11–13H, non forcing. [créé V86]
+  -> 3♦ : Zone B : 4 cartes à ♦, pas de fit ♠ de 3 cartes ; souvent 6-4 ou 5-4-3-1 ♣/♦ ; forcing manche. [créé V86]
+  -> 3♠ : Zone B : soutien à saut, garantit 3 cartes à ♠ ; 13H–16HL, forcing manche. [créé V86]
+  -> 3SA : Zone B : 3SA avec les arrêts dans ♦ et ♥ ; la manche est atteinte. [créé V86]
+
+1♦ – 1♠ – 2♦ – 2♥
+  3e couleur forcing à 2♥ : semi-naturelle, 10H+, forcing un tour mais pas forcing manche ; elle peut être faite avec ou sans ♥4.
+  -> 2♠ : Fit ♠ prioritaire : 3 cartes à ♠ ; montrer ce fit passe avant l’annonce de ♥4.
+  -> 2SA : Zone A : 2SA, 11–13H, non forcing ; pas de ♠3 ni ♥4, avec arrêts à ♣ et ♥. [créé V86]
+  -> 3♣ : 4e couleur chère de zone B : main forte sans redemande naturelle satisfaisante ; forcing manche.
+  -> 3♦ : Zone A : 6+♦ corrects, répétition naturelle faute de meilleure information ; 11–13H, non forcing. [créé V86]
+  -> 3♥ : ♥4 sans ♠3 : annonce obligatoire pour retrouver le fit 4/4, même avec une main minimum ; la zone n’est donc pas distinguée par cette enchère.
+  -> 3♠ : Zone B : soutien à saut, garantit 3 cartes à ♠ ; 13H–16HL, forcing manche. [créé V86]
+  -> 3SA : Zone B : 3SA avec arrêts à ♣ et ♥ ; la manche est atteinte. [créé V86]
+  -> 4♣ : Traitement Jess : enchère inexistante dans cette structure ; le Splinter 3451 de Lévy n’est pas joué.
+    -> 2♠ → 3♥ : Après le fit ♠ : 3♥ montre une force à ♥ et un problème à ♣ ; la séquence reste une recherche de tenues.
+    -> 2SA → 3♥ : Répétition naturelle des ♥ après 2SA : 5-5 ♠/♥ encourageant mais non forcing ; l’arrêt ♥ a déjà été promis par 2SA.
+
+1♣ – 1♠ – 2♣ – 2♥
+  3e couleur forcing naturelle à 2♥ : ♠5♥4+, 10H+, forcing un tour mais pas forcing manche.
+  -> 2♠ : Préférence à ♠ : peut n’être faite qu’avec 2 cartes ; ne garantit donc pas un fit 5/3.
+    -> 2♠ → 2SA : 11H avec tenue ♦ : proposition de manche à SA ; montre la garde dans la 4e couleur.
+    -> 2♠ → 3♥ : 5-5 ♠/♥ autour de 10H : la manche est acquise ; 3♥ devient une exploration de chelem (Propex), pas une simple invitation de manche.
+    -> 2♠ → 3♠ : ♠6, main limite ; avec un véritable espoir de chelem, Jess passe par la 4e couleur forcing.
+    -> 2♠ → 4♥ : 5-5 ♠/♥, Passe ou Corrige : l’ouvreur peut jouer 4♥ ou corriger à 4♠ selon sa préférence.

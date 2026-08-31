@@ -1,0 +1,3770 @@
+[
+  {
+    "id": "424b68d193e2f9",
+    "mode": "2",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "1♣ – 1♠ – 2♣",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Répétition des ♣ par le même joueur, au palier de 2.",
+      "confidence": "certaine",
+      "kind": "repeat_own_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "02 - Ouverture mineure/07 - 3eF & 4eF.docx",
+        "paragraph_index": 161,
+        "section": "3eF naturelle",
+        "text": "1♣ 1♠ / 2♣ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "ceef3bb4911241",
+    "mode": "2",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "1♣ – 1♠ – 2♠",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Soutien de la couleur ♠ déjà annoncée par le partenaire, au palier de 2.",
+      "confidence": "certaine",
+      "kind": "support_partner"
+    },
+    "contexts": [
+      {
+        "source_path": "03 - Ouverture majeure/05 - Les EE modernes (Kerlero).docx",
+        "paragraph_index": 187,
+        "section": "2e enchère du répondant après fit majeur",
+        "text": "1♣ 1♠ / 2♠ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "6c54fed3c1a1ed",
+    "mode": "2",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "1♦ – 1♠ – 2♣",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Nouvelle couleur ♣ annoncée par le même joueur après sa première couleur.",
+      "confidence": "certaine",
+      "kind": "new_suit_by_same_player"
+    },
+    "contexts": [
+      {
+        "source_path": "02 - Ouverture mineure/09 - Séquence 1m 2C (Bessis).docx",
+        "paragraph_index": 7,
+        "section": "Convention Bessis",
+        "text": "et 1♦ 1♠ / 2♣ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "1fa34e96c62b08",
+    "mode": "2",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "1♦ – 1♠ – 2♦",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Répétition des ♦ par le même joueur, au palier de 2.",
+      "confidence": "certaine",
+      "kind": "repeat_own_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "02 - Ouverture mineure/07 - 3eF & 4eF.docx",
+        "paragraph_index": 156,
+        "section": "3eF naturelle",
+        "text": "1♦ 1♠ / 2♦ ?"
+      },
+      {
+        "source_path": "02 - Ouverture mineure/09 - Séquence 1m 2C (Bessis).docx",
+        "paragraph_index": 6,
+        "section": "Convention Bessis",
+        "text": "1♦ 1♠ / 2♦ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "106ed746509cb6",
+    "mode": "2",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "1♦ – 1SA – 2♣",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Nouvelle couleur ♣ annoncée par le même joueur après sa première couleur.",
+      "confidence": "certaine",
+      "kind": "new_suit_by_same_player"
+    },
+    "contexts": [
+      {
+        "source_path": "03 - Ouverture majeure/02 - 2 sur 1 FM (Larry Cohen).docx",
+        "paragraph_index": 117,
+        "section": "Le saut au p3 dans la majeure d’ouverture y garantit un gros honneur second",
+        "text": "Note : les EI existent également dans la séquence 1♦ 1SA 2♣ (même principe)"
+      },
+      {
+        "source_path": "03 - Ouverture majeure/06 - Les enchères impossibles.docx",
+        "paragraph_index": 44,
+        "section": "Le saut au p3 dans la majeure d’ouverture y garantit un gros honneur second",
+        "text": "Note : les EI existent également dans la séquence 1♦ 1SA 2♣ (même principe)"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "52d7baeb81e2f5",
+    "mode": "4",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "1♥ – Passe – 2♥ – 2♠",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♠ au palier de 2.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "03 - Ouverture majeure/05 - Les EE modernes (Kerlero).docx",
+        "paragraph_index": 342,
+        "section": "En cas d’itv adv",
+        "text": "1♥ P 2♥ 2♠ / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "4ac57a96f17b75",
+    "mode": "4",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "2♦ – X",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Contre. La signification conventionnelle précise n’est pas déduite automatiquement ici.",
+      "confidence": "certaine",
+      "kind": "double"
+    },
+    "contexts": [
+      {
+        "source_path": "05 - Ouverture barrage/01 - 2K Multi.docx",
+        "paragraph_index": 58,
+        "section": "- Itv par X",
+        "text": "2♦ X ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "87c1efdbf3b57d",
+    "mode": "4",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "2♥ – Passe – Passe – 2♠ – Passe – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "05 - Ouverture barrage/02 - 2M Muiderberg.docx",
+        "paragraph_index": 93,
+        "section": "3♣ après réveil adverse",
+        "text": "2♥ P P 2♠ / P P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "a9b1ea51d94dd2",
+    "mode": "2",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "2♠ – 2SA – 3♥ – 4♥",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Soutien de la couleur ♥ déjà annoncée par le partenaire, au palier de 4.",
+      "confidence": "certaine",
+      "kind": "support_partner"
+    },
+    "contexts": [
+      {
+        "source_path": "05 - Ouverture barrage/02 - 2M Muiderberg.docx",
+        "paragraph_index": 54,
+        "section": "Si on veut jouer 3♥ : 2SA puis 3♥",
+        "text": "Si on a les ♥ dans une main chelemisante, il est inconcevable de retarder l’annonce de la couleur et de se retrouver ensuite à devoir la nommer au p4 (ex : 2♠ 2SA / 3♥ 4♥)"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "ab5a2bd6e64abc",
+    "mode": "2",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "2SA – 3♣ – 3♦",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♦ au palier de 3.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "06 - Chelems/04 - Espoir de chelem après ouverture de 2SA.docx",
+        "paragraph_index": 15,
+        "section": "Recherche de chelem en mineure après un Stayman",
+        "text": "2SA 3♣ / 3♦ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "cf11b8bf4c1cc4",
+    "mode": "4",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "Passe – 1♣",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♣ au palier de 1.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "02 - Ouverture mineure/01 - Ouverture mineure.docx",
+        "paragraph_index": 39,
+        "section": "2e enchère du répondant après passe d’entrée, en réponse à une ouverture mineure",
+        "text": "P 1♣ / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "68d6ef65a12c59",
+    "mode": "4",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "Passe – 1♥",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♥ au palier de 1.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "03 - Ouverture majeure/04 - Drury.docx",
+        "paragraph_index": 9,
+        "section": "2e enchère du répondant après passe d’entrée",
+        "text": "P 1♥ / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "61b0861f3dd17b",
+    "mode": "4",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "Passe – 1♠ – 2♣",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♣ au palier de 2.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "03 - Ouverture majeure/04 - Drury.docx",
+        "paragraph_index": 25,
+        "section": "Cas spécifique du bicolore ♠5♥4",
+        "text": "P 1♠ / 2♣ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "7c0de06499d95a",
+    "mode": "4",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "Passe – 1♠ – 2♣ – 2SA – 3♥",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♥ au palier de 3.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "03 - Ouverture majeure/04 - Drury.docx",
+        "paragraph_index": 42,
+        "section": "Cas spécifique du bicolore ♠5♥4",
+        "text": "P 1♠ / 2♣ 2SA / 3♥\tc’était marqué que  ça promet 4 cartes car 5 ont déjà été déniées théoriquement mais c’est pas exact. Si tu as Dx/AVxxx/Rxx/Vxx, tu vas plutôt passer par le Drury que 2C (qui montrerait plutôt 6 cartes 8-10H, non ?)"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "8d3efa977b9366",
+    "mode": "4",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "Passe – Passe – 1♥ – Passe – 2♣ – X",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Contre. La signification conventionnelle précise n’est pas déduite automatiquement ici.",
+      "confidence": "certaine",
+      "kind": "double"
+    },
+    "contexts": [
+      {
+        "source_path": "03 - Ouverture majeure/04 - Drury.docx",
+        "paragraph_index": 87,
+        "section": "Lorsque l’adversaire intervient sur le Drury",
+        "text": "P P 1♥ P / 2♣ X ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "a33a7eb9910182",
+    "mode": "4",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "Passe – X",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Contre. La signification conventionnelle précise n’est pas déduite automatiquement ici.",
+      "confidence": "certaine",
+      "kind": "double"
+    },
+    "contexts": [
+      {
+        "source_path": "04 - Ouverture forte (SA & 2T)/03 - 2T (FM).docx",
+        "paragraph_index": 132,
+        "section": "Interventions sur l’ouverture de 2♣ : PassConCol",
+        "text": "Sur une intervention à la couleur, le répondant annonce ses CI en Pass/X/Coll"
+      },
+      {
+        "source_path": "11 - Séq à 4/301a - Défense contre itv sur 2T & BW.docx",
+        "paragraph_index": 6,
+        "section": "Intervention sur l’ouverture de 2♣",
+        "text": "Sur une intervention à la couleur, le répondant annonce ses CI en Pass/X/Coll"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "7a2e9aba81bba5",
+    "mode": "4",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "Passe – XX",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Surcontre. La signification conventionnelle précise n’est pas déduite automatiquement ici.",
+      "confidence": "certaine",
+      "kind": "redouble"
+    },
+    "contexts": [
+      {
+        "source_path": "04 - Ouverture forte (SA & 2T)/03 - 2T (FM).docx",
+        "paragraph_index": 131,
+        "section": "Interventions sur l’ouverture de 2♣ : PassConCol",
+        "text": "Sur une intervention par X, le répondant annonce ses CI en Pass/XX/Coll"
+      },
+      {
+        "source_path": "11 - Séq à 4/301a - Défense contre itv sur 2T & BW.docx",
+        "paragraph_index": 5,
+        "section": "Intervention sur l’ouverture de 2♣",
+        "text": "Sur une intervention par X, le répondant annonce ses CI en Pass/XX/Coll"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "59afa48f81f1b6",
+    "mode": "4",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "XX – XX",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Surcontre. La signification conventionnelle précise n’est pas déduite automatiquement ici.",
+      "confidence": "certaine",
+      "kind": "redouble"
+    },
+    "contexts": [
+      {
+        "source_path": "03 - Ouverture majeure/Technique - Le problème des Carreaux (Bellicaud).docx",
+        "paragraph_index": 126,
+        "section": "Tout ceci étant dit, je ne comprends absolument pas ce que tu racontes. 3C montre l’arrêt T",
+        "text": "Le répondant peut très bien avoir ARDxx/xx/xx/Dxxx ce qui le fait envisager 4P en 5/2"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "fe93fef93d8878",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 1♦ – 1♥ – Passe – 1SA – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102b - Cachalot.docx",
+        "paragraph_index": 302,
+        "section": "Après Txp1",
+        "text": "Ex 2 : 1♣ 1♦ 1♥ P / 1SA P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "9278804c29c08d",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 1♦ – 1♠ – Passe – 2♣ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102b - Cachalot.docx",
+        "paragraph_index": 69,
+        "section": "1e enchère du répondant",
+        "text": "Ex : 1♣ 1♦ 1P P / 2♣ P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "68dd82081d6598",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 1♦ – 2♦ – Passe – 2♥ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102b - Cachalot.docx",
+        "paragraph_index": 159,
+        "section": "Sur le TxMp2 :",
+        "text": "1♣ 1♦ 2♦ P / 2♥ P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "c2b56b2fcbe556",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 1♦ – 3♥ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102b - Cachalot.docx",
+        "paragraph_index": 277,
+        "section": "Sur le TxMp3 :",
+        "text": "1♣ 1♦ 3♥ P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "db43fdc0d1828b",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 1♦ – X – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102b - Cachalot.docx",
+        "paragraph_index": 91,
+        "section": "Cette enchère peut cacher 3 cartes dans la majeure du p, qui dispose du Check-back s’il veut allonger sa couleur",
+        "text": "1♣ 1♦ X P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "cf3593501ba8e4",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 1♦ – X – Passe – 1SA – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102d - Roudi en séquence à 4.docx",
+        "paragraph_index": 36,
+        "section": "Itv adverse après 1x 1y / 1SA chez nous :",
+        "text": "1♣ 1♦ X P / 1SA P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "afd98a58b4a678",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 1♥",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♥ au palier de 1.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "02 - Ouverture mineure/02 - Séquence 1m 1M & Roudi.docx",
+        "paragraph_index": 5,
+        "section": "2e enchère de l’ouvreur",
+        "text": "1♣ 1♥ / ?"
+      },
+      {
+        "source_path": "02 - Ouverture mineure/06 - Bicolores chers, à saut et BCS (65xx).docx",
+        "paragraph_index": 82,
+        "section": "Faux bicolore",
+        "text": "1♣ 1♥ / ?\tQue faire avec ♠Axx♥Ax♦xx♣ARDVxx ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/102a - Itv par couleur.docx",
+        "paragraph_index": 58,
+        "section": "Itv à 1♥",
+        "text": "1♣ 1♥ ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/102b - Cachalot.docx",
+        "paragraph_index": 56,
+        "section": "1e enchère du répondant",
+        "text": "1♣ 1♥ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "ee85f3cf5bf64c",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 1♥ – 2♦ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102a - Itv par couleur.docx",
+        "paragraph_index": 238,
+        "section": "Cf fiche cachalot + Tx facultatif",
+        "text": "1♣ 1♥ 2♦ P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "d82c9d5f55c5fb",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 1♥ – 2♥ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102a - Itv par couleur.docx",
+        "paragraph_index": 139,
+        "section": "Cf fiche cachalot + Tx facultatif",
+        "text": "1♣ 1♥ 2♥ P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "ad69f9522ca26f",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 1♥ – 3♥ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102a - Itv par couleur.docx",
+        "paragraph_index": 154,
+        "section": "Cf fiche cachalot + Tx facultatif",
+        "text": "1♣ 1♥ 3♥ P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "d0b77fd49d3a4b",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 1♥ – Passe – 2♣",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Enchère dans la couleur ♣ déjà annoncée par un adversaire. La nature exacte (cue-bid, naturel, conventionnel…) n’est pas déduite sans texte source.",
+      "confidence": "certaine",
+      "kind": "opponent_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102aC - Développements après itv au p1 et CB du p.docx",
+        "paragraph_index": 14,
+        "section": "Développements après itv au p1 et CB du #4",
+        "text": "1♣ 1♥ P 2♣ // ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "d1c83d5eef5eb3",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 1♥ – X – Passe – 1SA – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102b - Cachalot.docx",
+        "paragraph_index": 298,
+        "section": "Après Txp1",
+        "text": "Ex 1 : 1♣ 1♥ X P / 1SA P ?\t\tA revoir en fonction de cmt on module pr Roudi après itv"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "6b151660e09611",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 1♠",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♠ au palier de 1.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102a - Itv par couleur.docx",
+        "paragraph_index": 71,
+        "section": "Itv à 1♠",
+        "text": "1♣ 1♠ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "78b61cb2352b3d",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 1♠ – 2♥ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102a - Itv par couleur.docx",
+        "paragraph_index": 255,
+        "section": "Cf fiche cachalot + Tx facultatif",
+        "text": "1♣ 1♠ 2♥ P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "7d8d1db7dabfc5",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 1♠ – 2♠ – 3♠ – Passe – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102aB - 4m forcing ou non.docx",
+        "paragraph_index": 35,
+        "section": null,
+        "text": "1♣ 1♠ 2♠ 3♠ / P P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "2f9ef70ef44073",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 1SA",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Enchère à Sans-Atout au palier de 1SA.",
+      "confidence": "certaine",
+      "kind": "notrump"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/103a - Itv par 1SA.docx",
+        "paragraph_index": 10,
+        "section": "1e enchère du répondant",
+        "text": "1♣ 1SA ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "767b3e25d32faf",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 1SA – 2♣ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/103a - Itv par 1SA.docx",
+        "paragraph_index": 55,
+        "section": "2e enchère de l’ouvreur après Landik",
+        "text": "1♣ 1SA 2♣ P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "a6e66af298955e",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 2♦ – 2♥ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/104a - Itv par MCB ou équivalents.docx",
+        "paragraph_index": 98,
+        "section": "Euh, oui ?",
+        "text": "1♣ 2♦ 2♥ P / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Défense - Interventions bicolores (Landy & Michaëls).docx",
+        "paragraph_index": 46,
+        "section": "Défense contre MCB après ouverture mineure [TRANSFÉRÉ DANS LA FICHE SUR LA DÉFENSE CONTRE LES MCB]",
+        "text": "1♣ 2♦ 2♥ P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "322fcdec033782",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 2♦ – 2♥ – Passe – 2♠ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/104a - Itv par MCB ou équivalents.docx",
+        "paragraph_index": 104,
+        "section": "Euh, oui ?",
+        "text": "1♣ 2♦ 2♥ P / 2♠ P ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Défense - Interventions bicolores (Landy & Michaëls).docx",
+        "paragraph_index": 52,
+        "section": "Défense contre MCB après ouverture mineure [TRANSFÉRÉ DANS LA FICHE SUR LA DÉFENSE CONTRE LES MCB]",
+        "text": "1♣ 2♦ 2♥ P / 2♠ P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "03d85dda7d500f",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 2♦ – 2♠ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/104a - Itv par MCB ou équivalents.docx",
+        "paragraph_index": 109,
+        "section": "Euh, oui ?",
+        "text": "1♣ 2♦ 2♠ P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "64c14e194778b5",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – Passe – 1♦ – 2♥ – 2SA – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102aD 2SA Good-Bad.docx",
+        "paragraph_index": 25,
+        "section": "Conditions d’utilisation du 2SA Good-Bad :",
+        "text": "Ex : 1♣ P 1♦ 2♥ / 2SA P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "f9fb7016a7e978",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – Passe – 1♥ – 1♠",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♠ au palier de 1.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102a - Itv par couleur.docx",
+        "paragraph_index": 347,
+        "section": "La main forte non fittée s’annonce via le Contre",
+        "text": "1♣ P 1♥ 1♠ / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "ae89086c4a57fd",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – Passe – 1♥ – 2♦",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♦ au palier de 2.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102aD 2SA Good-Bad.docx",
+        "paragraph_index": 127,
+        "section": "2e enchère du répondant",
+        "text": "1♣ P 1♥ 2♦ / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "a441cfaccaae7c",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – X – 1♠ – 2♦",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♦ au palier de 2.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102aD 2SA Good-Bad.docx",
+        "paragraph_index": 132,
+        "section": "2e enchère du répondant",
+        "text": "ADDENDUM : 1T X 1P 2K / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "ee7d6f93489bc1",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♦ – 1♥ – 1♠ – 2♥",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Soutien de la couleur ♥ déjà annoncée par le partenaire, au palier de 2.",
+      "confidence": "certaine",
+      "kind": "support_partner"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102aD 2SA Good-Bad.docx",
+        "paragraph_index": 3,
+        "section": "2SA Good-Bad",
+        "text": "Ex : 1♦ 1♥ 1♠ 2♥ / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/102aD 2SA Good-Bad.docx",
+        "paragraph_index": 31,
+        "section": "2e enchère de l’ouvreur en situation de 2SA GB",
+        "text": "1♦ 1♥ 1♠ 2♥ / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/102aD 2SA Good-Bad.docx",
+        "paragraph_index": 60,
+        "section": "2e enchère de l’ouvreur en situation de 2SA GB",
+        "text": "1♦ 1♥ 1♠ 2♥ / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "cf81e0fb54a0e4",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♦ – 1♥ – 1♠ – 2♥ – Passe – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102b - Cachalot.docx",
+        "paragraph_index": 331,
+        "section": "Cas spécifiques en enchères à 4",
+        "text": "1♦ 1♥ 1♠ 2♥ / P P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "09d8f538f2747d",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♦ – 1♥ – 2♣ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102a - Itv par couleur.docx",
+        "paragraph_index": 264,
+        "section": "Cf fiche cachalot + Tx facultatif",
+        "text": "1♦ 1♥ 2♣ P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "49045774a4bc4e",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♦ – 1♠",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♠ au palier de 1.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102a - Itv par couleur.docx",
+        "paragraph_index": 8,
+        "section": "Grands principes :",
+        "text": "1♦ 1♠ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "de111723655b47",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♦ – 1♠ – 2♥ – 2♠",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Soutien de la couleur ♠ déjà annoncée par le partenaire, au palier de 2.",
+      "confidence": "certaine",
+      "kind": "support_partner"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102aD 2SA Good-Bad.docx",
+        "paragraph_index": 92,
+        "section": "2e enchère du répondant",
+        "text": "1K 1P 2C 2P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "4f988c25e7d9f9",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♦ – 1SA",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Enchère à Sans-Atout au palier de 1SA.",
+      "confidence": "certaine",
+      "kind": "notrump"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/103a - Itv par 1SA.docx",
+        "paragraph_index": 47,
+        "section": "1e enchère du répondant",
+        "text": "1♦ 1SA ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "53fdcc9150ae1c",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♦ – 2♣ – X – Passe – 2♥ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102c - Séquence 1K 2T X.docx",
+        "paragraph_index": 75,
+        "section": "Cas où l’ouvreur annonce 2♥ en réponse au X",
+        "text": "1♦ 2♣ X P / 2♥ P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "adfef2195c8d00",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♦ – Passe – 2♣ – 2♥ – Passe – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102a - Itv par couleur.docx",
+        "paragraph_index": 356,
+        "section": "Itv du #4 à la couleur",
+        "text": "1♦ P 2♣ 2♥ / P P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "3d4f7b56ab2632",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♦ – Passe – 2♣ – 2♠ – Passe – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102a - Itv par couleur.docx",
+        "paragraph_index": 376,
+        "section": "Itv du #4 à la couleur",
+        "text": "1♦ P 2♣ 2♠ / P P ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/102aB - 4m forcing ou non.docx",
+        "paragraph_index": 5,
+        "section": null,
+        "text": "1♦ P 2♣ 2♠ / P P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "4900d7eb018dc5",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♦ – Passe – 2♣ – 2♠ – Passe – Passe – 3♠ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102a - Itv par couleur.docx",
+        "paragraph_index": 391,
+        "section": "Itv du #4 à la couleur",
+        "text": "1♦ P 2♣ 2♠ / P P 3♠ P / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/102aB - 4m forcing ou non.docx",
+        "paragraph_index": 18,
+        "section": null,
+        "text": "1♦ P 2♣ 2♠ / P P 3♠ P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "e0da2b97ef5269",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♥ – 1♠ – 1SA – 2♠",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Soutien de la couleur ♠ déjà annoncée par le partenaire, au palier de 2.",
+      "confidence": "certaine",
+      "kind": "support_partner"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102aD 2SA Good-Bad.docx",
+        "paragraph_index": 73,
+        "section": "2e enchère de l’ouvreur en situation de 2SA GB",
+        "text": "Mais même principe sur 1C 1P 1SA 2P"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "c4112c97bda4f5",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♥ – 1♠ – 2♣ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102a - Itv par couleur.docx",
+        "paragraph_index": 275,
+        "section": "Cf fiche cachalot + Tx facultatif",
+        "text": "1♥ 1♠ 2♣ P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "569de9af721d26",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♥ – 1♠ – 2♠ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102a - Itv par couleur.docx",
+        "paragraph_index": 162,
+        "section": "Cf fiche cachalot + Tx facultatif",
+        "text": "1♥ 1♠ 2♠ P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "1bd4a7ff8f1e0e",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♥ – 2♣",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♣ au palier de 2.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "03 - Ouverture majeure/02 - 2 sur 1 FM (Larry Cohen).docx",
+        "paragraph_index": 189,
+        "section": "2e enchère de l’ouvreur après 2/1",
+        "text": "1♥ 2♣ / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/102a - Itv par couleur.docx",
+        "paragraph_index": 103,
+        "section": "Itv à 2♣",
+        "text": "1♥ 2♣ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "0b5647e37acbeb",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♥ – 2♣ – 2♠ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102a - Itv par couleur.docx",
+        "paragraph_index": 286,
+        "section": "MAIS",
+        "text": "1♥ 2♣ 2♠ P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "e2637ffe18ce02",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♥ – 2♣ – 3♣ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102a - Itv par couleur.docx",
+        "paragraph_index": 188,
+        "section": "Cf fiche cachalot + Tx facultatif",
+        "text": "1♥ 2♣ 3♣ P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "9f9557191810c6",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♥ – 2♣ – Passe – 2♠",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♠ au palier de 2.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102aD 2SA Good-Bad.docx",
+        "paragraph_index": 74,
+        "section": "2e enchère de l’ouvreur en situation de 2SA GB",
+        "text": "Et 1C 2T P 2P\tNon. Le répondant doit avoir enchéri, dc ne marche pas sauf MB si tu parles de 1C P 2T 2P"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "e963b3423b6e17",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♥ – 2♦ – 2♠ – Passe – 2SA – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102a - Itv par couleur.docx",
+        "paragraph_index": 325,
+        "section": "2SA ne montre donc aucun surplus de jeu après l’ouverture mineure (contrairement à 2SA après ouverture majeure)",
+        "text": "1♥ 2♦ 2♠ P / 2SA P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "593a9593dcc9b6",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♥ – 2♠",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♠ au palier de 2.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "03 - Ouverture majeure/02 - 2 sur 1 FM (Larry Cohen).docx",
+        "paragraph_index": 28,
+        "section": "1e enchère du répondant après ouverture de 1M",
+        "text": "Le saut montre un unicolore limite (sauf séquence spécifique 1♥ 2♠)"
+      },
+      {
+        "source_path": "03 - Ouverture majeure/03 - 2SA fitté limite+ (11-15DH).docx",
+        "paragraph_index": 57,
+        "section": "Inférence de la séquence 1C 2P (Semi ER)",
+        "text": "Inférence de la séquence 1C 2P (Semi ER)"
+      },
+      {
+        "source_path": "11 - Séq à 4/102a - Itv par couleur.docx",
+        "paragraph_index": 318,
+        "section": "2SA ne montre donc aucun surplus de jeu après l’ouverture mineure (contrairement à 2SA après ouverture majeure)",
+        "text": "En cas d’itv au p2 avec saut (barrage) > on applique le même principe (ex : 1♣ 2♥, ou encore 1♥ 2♠)"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "b5e49000148290",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♥ – Passe – 1SA – 2♠",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♠ au palier de 2.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102aD 2SA Good-Bad.docx",
+        "paragraph_index": 43,
+        "section": "2e enchère de l’ouvreur en situation de 2SA GB",
+        "text": "1♥ P 1SA 2♠ / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/102aD 2SA Good-Bad.docx",
+        "paragraph_index": 66,
+        "section": "2e enchère de l’ouvreur en situation de 2SA GB",
+        "text": "1♥ P 1SA 2♠ / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/102aD 2SA Good-Bad.docx",
+        "paragraph_index": 80,
+        "section": "2e enchère du répondant",
+        "text": "1♥ P 1SA 2♠ // 2SA 3♣ / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "c2e579a918f7c8",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♥ – Passe – 2♣ – 2♠",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♠ au palier de 2.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102aD 2SA Good-Bad.docx",
+        "paragraph_index": 74,
+        "section": "2e enchère de l’ouvreur en situation de 2SA GB",
+        "text": "Et 1C 2T P 2P\tNon. Le répondant doit avoir enchéri, dc ne marche pas sauf MB si tu parles de 1C P 2T 2P"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "ad85a1e1131be7",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♥ – X – 1♠ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/101a - Séquence 1M X.docx",
+        "paragraph_index": 114,
+        "section": "2e enchère du répondant",
+        "text": "1♥ X 1♠ P // 1SA ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "731e2ee8366ba3",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♠ – 1SA – 3♥",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♥ au palier de 3.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "03 - Ouverture majeure/07 - Séquence 1M 1SA - 2SA (FM).docx",
+        "paragraph_index": 3,
+        "section": "2SA FM après 1M 1SA",
+        "text": "Note : 1♠ 1SA - 3♥ promet donc maintenant sans ambiguïté une main M55 de manche"
+      },
+      {
+        "source_path": "11 - Séq à 4/103a - Itv par 1SA.docx",
+        "paragraph_index": 45,
+        "section": "1e enchère du répondant",
+        "text": "*Egalement valable pour 1♠ 1SA 3♥ a priori"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "e8d466fdf8ee46",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♠ – 2♣",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♣ au palier de 2.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102a - Itv par couleur.docx",
+        "paragraph_index": 112,
+        "section": "Itv à 2♣",
+        "text": "1♠ 2♣ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "5211217747a11b",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♠ – 2♥",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♥ au palier de 2.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102a - Itv par couleur.docx",
+        "paragraph_index": 120,
+        "section": "Itv à 2♥",
+        "text": "1♠ 2♥ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "ab0facdd6ab041",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♠ – 2SA – X – 3♣",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♣ au palier de 3.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/104a - Itv par MCB ou équivalents.docx",
+        "paragraph_index": 67,
+        "section": "Lorsque #4 fait une enchère de préférence sur le contre de #3",
+        "text": "1♠ 2SA X 3♣ / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "c390e8f31b4e55",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♠ – Passe – 1SA – 2♦",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♦ au palier de 2.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/102aD 2SA Good-Bad.docx",
+        "paragraph_index": 48,
+        "section": "2e enchère de l’ouvreur en situation de 2SA GB",
+        "text": "1♠ P 1SA 2♦ / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "4b773b715a8d9a",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "2♣ – 3♣",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Enchère dans la couleur ♣ déjà annoncée par un adversaire. La nature exacte (cue-bid, naturel, conventionnel…) n’est pas déduite sans texte source.",
+      "confidence": "certaine",
+      "kind": "opponent_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "02 - Ouverture mineure/04 - Séquence 1T 1K (dont Walsh).docx",
+        "paragraph_index": 84,
+        "section": "Sur la redemande à 1M :",
+        "text": "2♣\t\t3♣+ & 6-10\t\tPLJ, l’ouvreur étant non-rég"
+      },
+      {
+        "source_path": "11 - Séq à 4/102b - Cachalot.docx",
+        "paragraph_index": 32,
+        "section": "1e enchère du répondant",
+        "text": "Montre souvent une main rég, parfois du ♣ dans une main limite (on dira alors 2♣/3♣ ensuite)"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "f296e65210b220",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – 2♦ – X – Passe – Passe – 2♥ – Passe – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/201a - Défense contre itv sur 1SA (Rubensohl).docx",
+        "paragraph_index": 130,
+        "section": "1e enchère du répondant après itv sur 1SA",
+        "text": "1SA 2♦ X P / P 2♥ P P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "3c7d10765b7f3a",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – 2♥ – 2SA – Passe – 3♣ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/201a - Défense contre itv sur 1SA (Rubensohl).docx",
+        "paragraph_index": 217,
+        "section": "Doublon (voir plus haut) + 3P n’existe pas",
+        "text": "1SA 2♥ 2SA P / 3♣ P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "604d75941511e5",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – 2♠",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♠ au palier de 2.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "04 - Ouverture forte (SA & 2T)/01 - Ouvertures 1SA, 2SA & 2T.docx",
+        "paragraph_index": 77,
+        "section": "Texas mineur",
+        "text": "1SA 2♠ / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/201a - Défense contre itv sur 1SA (Rubensohl).docx",
+        "paragraph_index": 231,
+        "section": "Doublon (voir plus haut) + 3P n’existe pas",
+        "text": "1SA 2♠ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "64a6986cb655c4",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – 2♠ – 2SA – Passe – 3♣ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/201a - Défense contre itv sur 1SA (Rubensohl).docx",
+        "paragraph_index": 223,
+        "section": "Doublon (voir plus haut) + 3P n’existe pas",
+        "text": "1SA 2♠ 2SA P / 3♣ P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "ffbd2c1bb62fc8",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – 2♠ – 3♦ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/201a - Défense contre itv sur 1SA (Rubensohl).docx",
+        "paragraph_index": 152,
+        "section": "1e enchère du répondant après itv sur 1SA",
+        "text": "1SA 2♠ 3♦ P // 3♥ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "7dc206888d5a79",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – 3♣ – 3♥ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/201a - Défense contre itv sur 1SA (Rubensohl).docx",
+        "paragraph_index": 261,
+        "section": "Doublon (voir plus haut) + 3P n’existe pas",
+        "text": "1SA 3♣ 3♥ P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "ec4938cc740cbe",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – 3♣ – 3♠ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/201a - Défense contre itv sur 1SA (Rubensohl).docx",
+        "paragraph_index": 265,
+        "section": "Doublon (voir plus haut) + 3P n’existe pas",
+        "text": "1SA 3♣ 3♠ P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "e4376ee548e917",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – 3♦",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♦ au palier de 3.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/201a - Défense contre itv sur 1SA (Rubensohl).docx",
+        "paragraph_index": 274,
+        "section": "Doublon (voir plus haut) + 3P n’existe pas",
+        "text": "1SA 3♦ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "1508f0cd35b4c6",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – 3♦ – 3♠ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/201a - Défense contre itv sur 1SA (Rubensohl).docx",
+        "paragraph_index": 283,
+        "section": "Doublon (voir plus haut) + 3P n’existe pas",
+        "text": "1SA 3♦ 3♠ P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "ff8654d2d59a9c",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – 3♥",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♥ au palier de 3.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/201a - Défense contre itv sur 1SA (Rubensohl).docx",
+        "paragraph_index": 288,
+        "section": "Doublon (voir plus haut) + 3P n’existe pas",
+        "text": "1SA 3♥ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "137f38553cad76",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – Passe – 2♣ – 2♦",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♦ au palier de 2.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas V2.docx",
+        "paragraph_index": 152,
+        "section": "2e enchère de l’ouvreur",
+        "text": "1SA P 2♣ 2♦ / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas V3 (il faut tout revoir).docx",
+        "paragraph_index": 124,
+        "section": "2e enchère de l’ouvreur",
+        "text": "1SA P 2♣ 2♦ / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas.docx",
+        "paragraph_index": 142,
+        "section": "2e enchère de l’ouvreur",
+        "text": "1SA P 2♣ 2♦ / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/202b - LA BONNE MANIERE DE SE DEFENDRE CONTRE LES ITV SUR SM-TX (LEVY).docx",
+        "paragraph_index": 74,
+        "section": "Défense contre les interventions adverses sur Stayman ou Texas",
+        "text": "2 - 2♦ sur SM : 1SA P 2♣ 2♦"
+      },
+      {
+        "source_path": "11 - Séq à 4/202b - LA BONNE MANIERE DE SE DEFENDRE CONTRE LES ITV SUR SM-TX (LEVY).docx",
+        "paragraph_index": 82,
+        "section": "Défense contre les interventions adverses sur Stayman ou Texas",
+        "text": "1SA P 2♣ 2♦ / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "28ce6bb535467f",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – Passe – 2♣ – 2♦ – Passe – 3♦",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Soutien de la couleur ♦ déjà annoncée par le partenaire, au palier de 3.",
+      "confidence": "certaine",
+      "kind": "support_partner"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/202b - LA BONNE MANIERE DE SE DEFENDRE CONTRE LES ITV SUR SM-TX (LEVY).docx",
+        "paragraph_index": 109,
+        "section": "Défense contre les interventions adverses sur Stayman ou Texas",
+        "text": "1SA P 2♣ 2♦ / P 3♦ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "1a986a3fc29717",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – Passe – 2♣ – 2♦ – Passe – Passe – X – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas V2.docx",
+        "paragraph_index": 185,
+        "section": "3e enchère de l’ouvreur après X du répondant",
+        "text": "1SA P 2♣ 2♦ / P P X P / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas V3 (il faut tout revoir).docx",
+        "paragraph_index": 157,
+        "section": "3e enchère de l’ouvreur après X du répondant",
+        "text": "1SA P 2♣ 2♦ / P P X P / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas.docx",
+        "paragraph_index": 180,
+        "section": "3e enchère de l’ouvreur après X du répondant",
+        "text": "1SA P 2♣ 2♦ / P P X P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "fe643b713cfb2a",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – Passe – 2♣ – 2♥",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♥ au palier de 2.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas.docx",
+        "paragraph_index": 192,
+        "section": "3e enchère de l’ouvreur après X du répondant",
+        "text": "3 - 2♥/2♠ sur SM : 1SA P 2♣ 2♥"
+      },
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas.docx",
+        "paragraph_index": 197,
+        "section": "3e enchère de l’ouvreur après X du répondant",
+        "text": "1SA P 2♣ 2♥ / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/202b - LA BONNE MANIERE DE SE DEFENDRE CONTRE LES ITV SUR SM-TX (LEVY).docx",
+        "paragraph_index": 114,
+        "section": "Défense contre les interventions adverses sur Stayman ou Texas",
+        "text": "3 - 2♥/2♠ sur SM : 1SA P 2♣ 2♥"
+      },
+      {
+        "source_path": "11 - Séq à 4/202b - LA BONNE MANIERE DE SE DEFENDRE CONTRE LES ITV SUR SM-TX (LEVY).docx",
+        "paragraph_index": 119,
+        "section": "Défense contre les interventions adverses sur Stayman ou Texas",
+        "text": "1SA P 2♣ 2♥ / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "18109d1d5573a7",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – Passe – 2♣ – X – Passe – 3♣",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Enchère dans la couleur ♣ déjà annoncée par un adversaire. La nature exacte (cue-bid, naturel, conventionnel…) n’est pas déduite sans texte source.",
+      "confidence": "certaine",
+      "kind": "opponent_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/202b - LA BONNE MANIERE DE SE DEFENDRE CONTRE LES ITV SUR SM-TX (LEVY).docx",
+        "paragraph_index": 69,
+        "section": "Défense contre les interventions adverses sur Stayman ou Texas",
+        "text": "1SA P 2♣ X / P 3♣ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "6d9c7d439ac336",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – Passe – 2♦ – 2♠",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♠ au palier de 2.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas V2.docx",
+        "paragraph_index": 240,
+        "section": "2e enchère de l’ouvreur après itv à la couleur sur Texas",
+        "text": "1SA P 2♦ 2♠ / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas V3 (il faut tout revoir).docx",
+        "paragraph_index": 212,
+        "section": "2e enchère de l’ouvreur après itv à la couleur sur Texas",
+        "text": "1SA P 2♦ 2♠ / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas.docx",
+        "paragraph_index": 282,
+        "section": "2e enchère de l’ouvreur après itv à la couleur sur Texas",
+        "text": "1SA P 2♦ 2♠ / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/202b - LA BONNE MANIERE DE SE DEFENDRE CONTRE LES ITV SUR SM-TX (LEVY).docx",
+        "paragraph_index": 201,
+        "section": "7 - Couleur sur TX",
+        "text": "1SA P 2♦ 2♠ / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "ed95830a39f550",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – Passe – 3♣ – X",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Contre. La signification conventionnelle précise n’est pas déduite automatiquement ici.",
+      "confidence": "certaine",
+      "kind": "double"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas V2.docx",
+        "paragraph_index": 5,
+        "section": null,
+        "text": "1SA P 3♣ X / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas V2.docx",
+        "paragraph_index": 125,
+        "section": "3e enchère de l’ouvreur après XX du répondant",
+        "text": "1SA P 3♣ X / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas V3 (il faut tout revoir).docx",
+        "paragraph_index": 5,
+        "section": null,
+        "text": "1SA P 3♣ X / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas V3 (il faut tout revoir).docx",
+        "paragraph_index": 97,
+        "section": "3e enchère de l’ouvreur après XX du répondant",
+        "text": "1SA P 3♣ X / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas.docx",
+        "paragraph_index": 5,
+        "section": null,
+        "text": "1SA P 3♣ X / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas.docx",
+        "paragraph_index": 114,
+        "section": "En cas de contre du Puppet à 3♣",
+        "text": "1SA P 3♣ X / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "18574721da93fe",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – Passe – 3♣ – X – Passe – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas V2.docx",
+        "paragraph_index": 134,
+        "section": "3e enchère de l’ouvreur après XX du répondant",
+        "text": "1SA P 3♣ X / P P ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas V3 (il faut tout revoir).docx",
+        "paragraph_index": 106,
+        "section": "3e enchère de l’ouvreur après XX du répondant",
+        "text": "1SA P 3♣ X / P P ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas.docx",
+        "paragraph_index": 123,
+        "section": "En cas de contre du Puppet à 3♣",
+        "text": "1SA P 3♣ X / P P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "3614a15c31a0ac",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – Passe – 3♣ – X – Passe – Passe – XX – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas V2.docx",
+        "paragraph_index": 11,
+        "section": null,
+        "text": "1SA P 3♣ X / P P XX P / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas V3 (il faut tout revoir).docx",
+        "paragraph_index": 11,
+        "section": null,
+        "text": "1SA P 3♣ X / P P XX P / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas.docx",
+        "paragraph_index": 11,
+        "section": null,
+        "text": "1SA P 3♣ X / P P XX P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "24eb30da8dcdbd",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "2♦ – 2♥",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♥ au palier de 2.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "05 - Ouverture barrage/01 - 2K Multi.docx",
+        "paragraph_index": 77,
+        "section": "- Itv à la couleur",
+        "text": "2♦ 2♥ ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/202b - LA BONNE MANIERE DE SE DEFENDRE CONTRE LES ITV SUR SM-TX (LEVY).docx",
+        "paragraph_index": 161,
+        "section": "Défense contre les interventions adverses sur Stayman ou Texas",
+        "text": "5 - X sur 2♦/2♥ TX : 1SA P 2♦ X"
+      },
+      {
+        "source_path": "11 - Séq à 4/407a - Défense - 1SA faible (Kerlero).docx",
+        "paragraph_index": 69,
+        "section": "Sans pour autant trop s’exposer à une punition si l’on tombe mal",
+        "text": "2♦/2♥ TxM : à partir de 5 cartes, surtout si on est bicolore"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "67120b7debf203",
+    "mode": "4",
+    "scenario": "D — Notre camp en enchère forte / intervention adverse",
+    "sequence": "2♣ – 3♦",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♦ au palier de 3.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/301a - Défense contre itv sur 2T & BW.docx",
+        "paragraph_index": 25,
+        "section": "Intervention sur l’ouverture de 2♣",
+        "text": "Jusqu’à 2T 3K, on a 5 paliers dispos = aucun pb"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "b6e05fda01946e",
+    "mode": "4",
+    "scenario": "D — Notre camp en enchère forte / intervention adverse",
+    "sequence": "2♣ – 3♠",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♠ au palier de 3.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/301a - Défense contre itv sur 2T & BW.docx",
+        "paragraph_index": 26,
+        "section": "Intervention sur l’ouverture de 2♣",
+        "text": "Sur 2T 3P, on n’a que 3 paliers (P, X, 3SA), ce qui est déjà pas mal"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "1de963d52897f7",
+    "mode": "4",
+    "scenario": "D — Notre camp en enchère forte / intervention adverse",
+    "sequence": "2♣ – 4♣",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Enchère dans la couleur ♣ déjà annoncée par un adversaire. La nature exacte (cue-bid, naturel, conventionnel…) n’est pas déduite sans texte source.",
+      "confidence": "certaine",
+      "kind": "opponent_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "04 - Ouverture forte (SA & 2T)/03 - 2T (FM).docx",
+        "paragraph_index": 168,
+        "section": "Interventions sur l’ouverture de 2♣ : PassConCol",
+        "text": "2♣ 4♣ ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/301a - Défense contre itv sur 2T & BW.docx",
+        "paragraph_index": 33,
+        "section": "Intervention sur l’ouverture de 2♣",
+        "text": "2♣ 4♣ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "e058aa232fa2a1",
+    "mode": "4",
+    "scenario": "D — Notre camp en enchère forte / intervention adverse",
+    "sequence": "4♠ – 5♦",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♦ au palier de 5.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/301a - Défense contre itv sur 2T & BW.docx",
+        "paragraph_index": 66,
+        "section": "Itv sur BW",
+        "text": "4♠ 5♦ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "df31bca8814c8f",
+    "mode": "4",
+    "scenario": "D — Notre camp en enchère forte / intervention adverse",
+    "sequence": "4SA – 5♦",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♦ au palier de 5.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/301a - Défense contre itv sur 2T & BW.docx",
+        "paragraph_index": 59,
+        "section": "Itv sur BW",
+        "text": "4SA 5♦ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "b70fe6c0739e62",
+    "mode": "4",
+    "scenario": "D — Notre camp en enchère forte / intervention adverse",
+    "sequence": "Passe – X",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Contre. La signification conventionnelle précise n’est pas déduite automatiquement ici.",
+      "confidence": "certaine",
+      "kind": "double"
+    },
+    "contexts": [
+      {
+        "source_path": "04 - Ouverture forte (SA & 2T)/03 - 2T (FM).docx",
+        "paragraph_index": 132,
+        "section": "Interventions sur l’ouverture de 2♣ : PassConCol",
+        "text": "Sur une intervention à la couleur, le répondant annonce ses CI en Pass/X/Coll"
+      },
+      {
+        "source_path": "11 - Séq à 4/301a - Défense contre itv sur 2T & BW.docx",
+        "paragraph_index": 6,
+        "section": "Intervention sur l’ouverture de 2♣",
+        "text": "Sur une intervention à la couleur, le répondant annonce ses CI en Pass/X/Coll"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "198815275b4dee",
+    "mode": "4",
+    "scenario": "D — Notre camp en enchère forte / intervention adverse",
+    "sequence": "Passe – XX",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Surcontre. La signification conventionnelle précise n’est pas déduite automatiquement ici.",
+      "confidence": "certaine",
+      "kind": "redouble"
+    },
+    "contexts": [
+      {
+        "source_path": "04 - Ouverture forte (SA & 2T)/03 - 2T (FM).docx",
+        "paragraph_index": 131,
+        "section": "Interventions sur l’ouverture de 2♣ : PassConCol",
+        "text": "Sur une intervention par X, le répondant annonce ses CI en Pass/XX/Coll"
+      },
+      {
+        "source_path": "11 - Séq à 4/301a - Défense contre itv sur 2T & BW.docx",
+        "paragraph_index": 5,
+        "section": "Intervention sur l’ouverture de 2♣",
+        "text": "Sur une intervention par X, le répondant annonce ses CI en Pass/XX/Coll"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "065aac4961bf56",
+    "mode": "4",
+    "scenario": "E — Les adversaires ouvrent / notre camp intervient",
+    "sequence": "1♣ – 1♥ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/401a - Ouverture p1 et silence de #3.docx",
+        "paragraph_index": 77,
+        "section": "Réponses à l’itv à la couleur",
+        "text": "1♣ 1♥ P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "4ca271399f8ecd",
+    "mode": "4",
+    "scenario": "E — Les adversaires ouvrent / notre camp intervient",
+    "sequence": "1♣ – 1SA – X",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Contre. La signification conventionnelle précise n’est pas déduite automatiquement ici.",
+      "confidence": "certaine",
+      "kind": "double"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/401a - Ouverture p1 et silence de #3.docx",
+        "paragraph_index": 140,
+        "section": "En cas de contre punitif sur l’itv à 1SA",
+        "text": "1♣ 1SA X ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "0f745e56ca6165",
+    "mode": "4",
+    "scenario": "E — Les adversaires ouvrent / notre camp intervient",
+    "sequence": "1♣ – 2♦ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/401b - MCBSP & Duboin.docx",
+        "paragraph_index": 80,
+        "section": "Duboin sur 2♦",
+        "text": "1♣ 2♦ P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "cdec21371b50dd",
+    "mode": "4",
+    "scenario": "E — Les adversaires ouvrent / notre camp intervient",
+    "sequence": "1♦ – 2♦ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/401b - MCBSP & Duboin.docx",
+        "paragraph_index": 92,
+        "section": "Duboin sur 2♦",
+        "text": "1♦ 2♦ P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "9ffa9eafad9a0a",
+    "mode": "4",
+    "scenario": "E — Les adversaires ouvrent / notre camp intervient",
+    "sequence": "1♥ – 2♥ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/401b - MCBSP & Duboin.docx",
+        "paragraph_index": 110,
+        "section": "Duboin sur 2M",
+        "text": "1♥ 2♥ P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "1a7c3e1653794e",
+    "mode": "4",
+    "scenario": "E — Les adversaires ouvrent / notre camp intervient",
+    "sequence": "1♥ – 3♣ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/401b - MCBSP & Duboin.docx",
+        "paragraph_index": 131,
+        "section": "Duboin sur 3♣",
+        "text": "1♥ 3♣ P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "235f79fcda5a43",
+    "mode": "4",
+    "scenario": "E — Les adversaires ouvrent / notre camp intervient",
+    "sequence": "1♠ – 2♠ – Passe – 2SA – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/401b - MCBSP & Duboin.docx",
+        "paragraph_index": 52,
+        "section": "Réponses au MCB (1e enchère de #4)",
+        "text": "1♠ 2♠ P 2SA / P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "3d993a57cfd3ca",
+    "mode": "4",
+    "scenario": "E — Les adversaires ouvrent / notre camp intervient",
+    "sequence": "1♠ – X – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/401a - Ouverture p1 et silence de #3.docx",
+        "paragraph_index": 31,
+        "section": "1e enchère de #4",
+        "text": "1♠ X P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "d0dd3dd3aa44c4",
+    "mode": "4",
+    "scenario": "F — Défense contre une ouverture adverse",
+    "sequence": "1SA – 2♣ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/403a - Ouverture 1SA (Multi-Landy).docx",
+        "paragraph_index": 31,
+        "section": "Réponses à l’intervention",
+        "text": "1SA 2♣ P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "a672ce786010b9",
+    "mode": "4",
+    "scenario": "F — Défense contre une ouverture adverse",
+    "sequence": "1SA – 2♥ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/403a - Ouverture 1SA (Multi-Landy).docx",
+        "paragraph_index": 50,
+        "section": "Réponses à l’intervention",
+        "text": "1SA 2♥ P ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/407a - Défense - 1SA faible (Kerlero).docx",
+        "paragraph_index": 122,
+        "section": "Le changement de couleur sur le Tx est forcing (valeur d’ouverture) et traduit un misfit",
+        "text": "1SA 2♥ P ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/407a - Défense - 1SA faible (Kerlero).docx",
+        "paragraph_index": 133,
+        "section": "Le changement de couleur sur le Tx est forcing (valeur d’ouverture) et traduit un misfit",
+        "text": "1SA 2♥ P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "46f9816ac7ef0b",
+    "mode": "4",
+    "scenario": "F — Défense contre une ouverture adverse",
+    "sequence": "2♥ – 2♠ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/402c - Défense - 2C BMF.docx",
+        "paragraph_index": 26,
+        "section": "1e enchère du répondant à l’intervenant",
+        "text": "2♥ 2♠ P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "e29e24d58c081c",
+    "mode": "4",
+    "scenario": "F — Défense contre une ouverture adverse",
+    "sequence": "2♥ – 2SA – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/402c - Défense - 2C BMF.docx",
+        "paragraph_index": 34,
+        "section": "1e enchère du répondant à l’intervenant",
+        "text": "2♥ 2SA P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "f6b2695b8f3abe",
+    "mode": "4",
+    "scenario": "F — Défense contre une ouverture adverse",
+    "sequence": "2♥ – Passe – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/402g - Réveil sur barrage.docx",
+        "paragraph_index": 30,
+        "section": "1e enchère de #4, en réveil après ouverture de barrage à 2M",
+        "text": "2♥ P P ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/X d'appel ou punitif - 2SA naturel ou conventionnel.docx",
+        "paragraph_index": 45,
+        "section": null,
+        "text": "1♣ 1♥ 1♠* 2♥ P P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "1ac960aa2db61d",
+    "mode": "4",
+    "scenario": "F — Défense contre une ouverture adverse",
+    "sequence": "2♥ – Passe – Passe – X – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/402g - Réveil sur barrage.docx",
+        "paragraph_index": 56,
+        "section": "2e enchère de #2 après réveil du p par X sur 2M",
+        "text": "2♥ P P X / P ?\t\t\tCETTE PARTIE N’ETAIT PAS COMPLETE AVANT, TOUT VERIF AC JESS"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "83ddbb74d03d7c",
+    "mode": "4",
+    "scenario": "F — Défense contre une ouverture adverse",
+    "sequence": "2♠ – Passe – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/402g - Réveil sur barrage.docx",
+        "paragraph_index": 46,
+        "section": "1e enchère de #4, en réveil après ouverture de barrage à 2M",
+        "text": "2♠ P P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "ac0397da00aab9",
+    "mode": "4",
+    "scenario": "F — Défense contre une ouverture adverse",
+    "sequence": "2♠ – X – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/402a - Défense - 2M faible.docx",
+        "paragraph_index": 93,
+        "section": "1e enchère de #4 en réponse au X sur 2M : 2SA Mini cue-bid\t\t\tValable également sur MDB",
+        "text": "2♠ X P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "7afe7585a52959",
+    "mode": "4",
+    "scenario": "F — Défense contre une ouverture adverse",
+    "sequence": "2♠ – X – Passe – 2SA – Passe – 3♠ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/402a - Défense - 2M faible.docx",
+        "paragraph_index": 141,
+        "section": "Avec un XTD et seulement ♥5, le contreur devra choisir entre 4♥ et le CB au 2e tour, mais surtout pas dire 3♥ !",
+        "text": "2P X P 2SA / P 3P P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "bbe74b1df548e8",
+    "mode": "4",
+    "scenario": "F — Défense contre une ouverture adverse",
+    "sequence": "3♣ – Passe – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/402d - Défense - 3x.docx",
+        "paragraph_index": 31,
+        "section": "La principale différence est donc que l’annonce de 4m en réveil sur 3M est naturelle",
+        "text": "3♣ P P ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Bicolores (intervention).docx",
+        "paragraph_index": 248,
+        "section": "Cas spécifique : réveil sur 3♣",
+        "text": "3♣ P P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "48f00351536efd",
+    "mode": "4",
+    "scenario": "F — Défense contre une ouverture adverse",
+    "sequence": "3♦ – Passe – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/402d - Défense - 3x.docx",
+        "paragraph_index": 35,
+        "section": "La principale différence est donc que l’annonce de 4m en réveil sur 3M est naturelle",
+        "text": "3♦ P P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "6e2af31491423b",
+    "mode": "4",
+    "scenario": "F — Défense contre une ouverture adverse",
+    "sequence": "3SA – 4♣ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/402e - Défense - 3SA Gambling.docx",
+        "paragraph_index": 44,
+        "section": "1e enchère du répondant à l’intervenant, dans le silence de #3, et suite des développements",
+        "text": "3SA 4♣ P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "7f2e62976adf9c",
+    "mode": "4",
+    "scenario": "F — Défense contre une ouverture adverse",
+    "sequence": "3SA – 4♦ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/402e - Défense - 3SA Gambling.docx",
+        "paragraph_index": 4,
+        "section": "Défense contre le 3SA Gambling",
+        "text": "→ Toutes les réponses du partenaire, autres que 4M, le sont également, sauf en cas de manque d’espace (sur 3SA 4♦ P ?)"
+      },
+      {
+        "source_path": "11 - Séq à 4/402e - Défense - 3SA Gambling.docx",
+        "paragraph_index": 50,
+        "section": "1e enchère du répondant à l’intervenant, dans le silence de #3, et suite des développements",
+        "text": "3SA 4♦ P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "44a6cc20b9257c",
+    "mode": "4",
+    "scenario": "F — Défense contre une ouverture adverse",
+    "sequence": "3SA – X – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/402e - Défense - 3SA Gambling.docx",
+        "paragraph_index": 26,
+        "section": "1e enchère du répondant à l’intervenant, dans le silence de #3, et suite des développements",
+        "text": "3SA X P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "6b69224a554306",
+    "mode": "4",
+    "scenario": "F — Défense contre une ouverture adverse",
+    "sequence": "4SA – 5♣",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♣ au palier de 5.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/402e - Défense - 3SA Gambling.docx",
+        "paragraph_index": 66,
+        "section": "1e enchère du répondant à l’intervenant, dans le silence de #3, et suite des développements",
+        "text": "Sinon il faut 4P devienne l’enchère relais demandant la nomination de la mineure, 4SA/5T Tx pour imposer son unicolore, 5K BW pour garder la logique de faire jouer #2 ; inconvénient : le BW est haut et devient une enchère de grand chelem (ou il faut des réponses spés, ce qui n’est pas délirant mais nécessite de ne pas se tromper …)"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "1f63a2271cc3a3",
+    "mode": "4",
+    "scenario": "F — Défense contre une ouverture/intervention adverse",
+    "sequence": "1♣ – 2♦ – 2♥ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/104a - Itv par MCB ou équivalents.docx",
+        "paragraph_index": 98,
+        "section": "Euh, oui ?",
+        "text": "1♣ 2♦ 2♥ P / ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Défense - Interventions bicolores (Landy & Michaëls).docx",
+        "paragraph_index": 46,
+        "section": "Défense contre MCB après ouverture mineure [TRANSFÉRÉ DANS LA FICHE SUR LA DÉFENSE CONTRE LES MCB]",
+        "text": "1♣ 2♦ 2♥ P / ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "afea5cff049f4f",
+    "mode": "4",
+    "scenario": "F — Défense contre une ouverture/intervention adverse",
+    "sequence": "1♣ – 2♦ – 2♥ – Passe – 2♠ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/104a - Itv par MCB ou équivalents.docx",
+        "paragraph_index": 104,
+        "section": "Euh, oui ?",
+        "text": "1♣ 2♦ 2♥ P / 2♠ P ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Défense - Interventions bicolores (Landy & Michaëls).docx",
+        "paragraph_index": 52,
+        "section": "Défense contre MCB après ouverture mineure [TRANSFÉRÉ DANS LA FICHE SUR LA DÉFENSE CONTRE LES MCB]",
+        "text": "1♣ 2♦ 2♥ P / 2♠ P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "d294c4dde88ebf",
+    "mode": "4",
+    "scenario": "G — Les adversaires ouvrent / notre camp intervient à 1SA",
+    "sequence": "1♣ – 1SA – 2♣",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Soutien de la couleur ♣ déjà annoncée par le partenaire, au palier de 2.",
+      "confidence": "certaine",
+      "kind": "support_partner"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/404a - Séq à 4 après itv à 1SA.docx",
+        "paragraph_index": 65,
+        "section": "* Cas spécifique : Landik",
+        "text": "1♣ 1SA 2♣* ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "ada6d8fe2da0e3",
+    "mode": "4",
+    "scenario": "H — Séquence de sandwich / intervention de notre camp",
+    "sequence": "1♣ – Passe – 1♥",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♥ au palier de 1.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/405c - Unicolore fort dans la mineure d'ouverture adverse.docx",
+        "paragraph_index": 2,
+        "section": "Unicolore fort dans la mineure d’ouverture adverse",
+        "text": "1♣ P 1♥ ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Bicolores (intervention).docx",
+        "paragraph_index": 317,
+        "section": "Autres bicolores",
+        "text": "1♣ P 1♥ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "f3dc65fa4560b3",
+    "mode": "4",
+    "scenario": "H — Séquence de sandwich / intervention de notre camp",
+    "sequence": "1♣ – Passe – 1♥ – X – 1SA – Passe – 2♥",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Répétition des ♥ par le même joueur, au palier de 2.",
+      "confidence": "certaine",
+      "kind": "repeat_own_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/405c - Unicolore fort dans la mineure d'ouverture adverse.docx",
+        "paragraph_index": 16,
+        "section": "Unicolore fort dans la mineure d’ouverture adverse",
+        "text": "1♣ P 1♥ X / 1SA P 2♥ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "d84dfb26e0f850",
+    "mode": "4",
+    "scenario": "H — Séquence de sandwich / intervention de notre camp",
+    "sequence": "1♣ – Passe – 1♥ – X – 1SA – Passe – 2♥ – 3♦ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/405c - Unicolore fort dans la mineure d'ouverture adverse.docx",
+        "paragraph_index": 21,
+        "section": "Unicolore fort dans la mineure d’ouverture adverse",
+        "text": "1♣ P 1♥ X / 1SA P 2♥ 3♦ / P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "96cd4acc40ff8f",
+    "mode": "4",
+    "scenario": "H — Séquence de sandwich / intervention de notre camp",
+    "sequence": "1♣ – Passe – 1SA",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Enchère à Sans-Atout au palier de 1SA.",
+      "confidence": "certaine",
+      "kind": "notrump"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/405a - Séquence 1m 1SA adverse (Multi-Landy).docx",
+        "paragraph_index": 7,
+        "section": "1e enchère de #4 en sandwich",
+        "text": "1♣ P 1SA ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "e8d1e864812100",
+    "mode": "4",
+    "scenario": "H — Séquence de sandwich / intervention de notre camp",
+    "sequence": "1♣ – Passe – 1SA – 2♣ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/405a - Séquence 1m 1SA adverse (Multi-Landy).docx",
+        "paragraph_index": 23,
+        "section": "Réponses au 2♣ Landy",
+        "text": "1♣ P 1SA 2♣ / P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "f4fc6a468e6662",
+    "mode": "4",
+    "scenario": "H — Séquence de sandwich / intervention de notre camp",
+    "sequence": "1♣ – Passe – 1SA – 2♦ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/405a - Séquence 1m 1SA adverse (Multi-Landy).docx",
+        "paragraph_index": 37,
+        "section": "Réponses au 2♦ M6",
+        "text": "1♣ P 1SA 2♦ / P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "32aed0ce1a1eff",
+    "mode": "4",
+    "scenario": "H — Séquence de sandwich / intervention de notre camp",
+    "sequence": "1♣ – Passe – 1SA – 2♥ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/405a - Séquence 1m 1SA adverse (Multi-Landy).docx",
+        "paragraph_index": 48,
+        "section": "Réponses au 2M 54+",
+        "text": "1♣ P 1SA 2♥ / P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "9b9960879ea6a1",
+    "mode": "4",
+    "scenario": "H — Séquence de sandwich / intervention de notre camp",
+    "sequence": "1♣ – Passe – 1SA – Passe – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/405a - Séquence 1m 1SA adverse (Multi-Landy).docx",
+        "paragraph_index": 69,
+        "section": "En réveil",
+        "text": "1♣ P 1SA P / P ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/405a - Séquence 1m 1SA adverse (Multi-Landy).docx",
+        "paragraph_index": 86,
+        "section": "En réveil",
+        "text": "1♣ P 1SA P / P ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/Mémo - réveil sur 1x 1SA adverse.docx",
+        "paragraph_index": 0,
+        "section": null,
+        "text": "1♣ P 1SA P / P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "a8fa3111446d3a",
+    "mode": "4",
+    "scenario": "H — Séquence de sandwich / intervention de notre camp",
+    "sequence": "1♦ – Passe – 1SA",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Enchère à Sans-Atout au palier de 1SA.",
+      "confidence": "certaine",
+      "kind": "notrump"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/405a - Séquence 1m 1SA adverse (Multi-Landy).docx",
+        "paragraph_index": 14,
+        "section": "1e enchère de #4 en sandwich",
+        "text": "1♦ P 1SA ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "b56adca5f162b1",
+    "mode": "4",
+    "scenario": "H — Séquence de sandwich / intervention de notre camp",
+    "sequence": "1♦ – Passe – 1SA – Passe – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/405a - Séquence 1m 1SA adverse (Multi-Landy).docx",
+        "paragraph_index": 76,
+        "section": "En réveil",
+        "text": "1♦ P 1SA P / P ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/405a - Séquence 1m 1SA adverse (Multi-Landy).docx",
+        "paragraph_index": 93,
+        "section": "En réveil",
+        "text": "1♦ P 1SA P / P ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/Mémo - réveil sur 1x 1SA adverse.docx",
+        "paragraph_index": 7,
+        "section": null,
+        "text": "1♦ P 1SA P / P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "ca263106c750b6",
+    "mode": "4",
+    "scenario": "H — Séquence de sandwich / intervention de notre camp",
+    "sequence": "1♥ – Passe – 2♥",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Soutien de la couleur ♥ déjà annoncée par le partenaire, au palier de 2.",
+      "confidence": "certaine",
+      "kind": "support_partner"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/405b - Intervention sur séquence de fit majeur adverse.docx",
+        "paragraph_index": 7,
+        "section": "1e enchère de #4 dans une séquence de fit majeur adverse, quand #2 passe",
+        "text": "1♥ P 2♥ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "37930267366ed0",
+    "mode": "4",
+    "scenario": "H — Séquence de sandwich / intervention de notre camp",
+    "sequence": "1♥ – Passe – 2♥ – X – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/405b - Intervention sur séquence de fit majeur adverse.docx",
+        "paragraph_index": 23,
+        "section": "2e enchère de #2 en réponse au X de #4",
+        "text": "1♥ P 2♥ X / P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "187d5aea846137",
+    "mode": "4",
+    "scenario": "H — Séquence de sandwich / intervention de notre camp",
+    "sequence": "1♠ – Passe – 2♠",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Soutien de la couleur ♠ déjà annoncée par le partenaire, au palier de 2.",
+      "confidence": "certaine",
+      "kind": "support_partner"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/405b - Intervention sur séquence de fit majeur adverse.docx",
+        "paragraph_index": 12,
+        "section": "1e enchère de #4 dans une séquence de fit majeur adverse, quand #2 passe",
+        "text": "1♠ P 2♠ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "56fbcaacb9306e",
+    "mode": "4",
+    "scenario": "H — Séquence de sandwich / intervention de notre camp",
+    "sequence": "1♠ – Passe – 2♠ – X – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/405b - Intervention sur séquence de fit majeur adverse.docx",
+        "paragraph_index": 45,
+        "section": "Donc le bid de 3K dénie bien P3, sinon on dirait 2P",
+        "text": "1♠ P 2♠ X / P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "cbc75d43e38066",
+    "mode": "4",
+    "scenario": "I — Réveil de notre camp après ouverture adverse",
+    "sequence": "1♣ – Passe – 1SA – Passe – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/405a - Séquence 1m 1SA adverse (Multi-Landy).docx",
+        "paragraph_index": 69,
+        "section": "En réveil",
+        "text": "1♣ P 1SA P / P ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/405a - Séquence 1m 1SA adverse (Multi-Landy).docx",
+        "paragraph_index": 86,
+        "section": "En réveil",
+        "text": "1♣ P 1SA P / P ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/Mémo - réveil sur 1x 1SA adverse.docx",
+        "paragraph_index": 0,
+        "section": null,
+        "text": "1♣ P 1SA P / P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "0f7ba0b2be2ccb",
+    "mode": "4",
+    "scenario": "I — Réveil de notre camp après ouverture adverse",
+    "sequence": "1♣ – Passe – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/406a - Réveil de #4.docx",
+        "paragraph_index": 17,
+        "section": null,
+        "text": "1♣ P P ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Bicolores (intervention).docx",
+        "paragraph_index": 52,
+        "section": "Cas spécifiques :",
+        "text": "1♣ P P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "6e97974828deb2",
+    "mode": "4",
+    "scenario": "I — Réveil de notre camp après ouverture adverse",
+    "sequence": "1♣ – Passe – Passe – 1SA – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/406b - Réveil à 1SA et espoir de manche.docx",
+        "paragraph_index": 31,
+        "section": "2e enchère de #2 après réveil du partenaire par 1SA",
+        "text": "1♣ P P 1SA / P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "8ae9268ba6eb26",
+    "mode": "4",
+    "scenario": "I — Réveil de notre camp après ouverture adverse",
+    "sequence": "1♣ – Passe – Passe – 1SA – Passe – 2♣ – Passe – 2♥",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♥ au palier de 2.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/406b - Réveil à 1SA et espoir de manche.docx",
+        "paragraph_index": 139,
+        "section": "3e enchère de #2",
+        "text": "1♣ P P 1SA / P 2♣ P 2♥ // ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "08c9b8aad5544f",
+    "mode": "4",
+    "scenario": "I — Réveil de notre camp après ouverture adverse",
+    "sequence": "1♣ – Passe – Passe – X – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/406a - Réveil de #4.docx",
+        "paragraph_index": 60,
+        "section": null,
+        "text": "1♣ P P X / P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "8ebb9dcd853912",
+    "mode": "4",
+    "scenario": "I — Réveil de notre camp après ouverture adverse",
+    "sequence": "1♦ – Passe – 1SA – Passe – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/405a - Séquence 1m 1SA adverse (Multi-Landy).docx",
+        "paragraph_index": 76,
+        "section": "En réveil",
+        "text": "1♦ P 1SA P / P ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/405a - Séquence 1m 1SA adverse (Multi-Landy).docx",
+        "paragraph_index": 93,
+        "section": "En réveil",
+        "text": "1♦ P 1SA P / P ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/Mémo - réveil sur 1x 1SA adverse.docx",
+        "paragraph_index": 7,
+        "section": null,
+        "text": "1♦ P 1SA P / P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "35c0f56acb57e9",
+    "mode": "4",
+    "scenario": "I — Réveil de notre camp après ouverture adverse",
+    "sequence": "1♦ – Passe – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/406a - Réveil de #4.docx",
+        "paragraph_index": 37,
+        "section": null,
+        "text": "1♦ P P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "3b3a17f41db9ce",
+    "mode": "4",
+    "scenario": "I — Réveil de notre camp après ouverture adverse",
+    "sequence": "1♦ – Passe – Passe – 1SA – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/406b - Réveil à 1SA et espoir de manche.docx",
+        "paragraph_index": 56,
+        "section": "2e enchère de #2 après réveil du partenaire par 1SA",
+        "text": "1♦ P P 1SA / P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "736267367f6cf8",
+    "mode": "4",
+    "scenario": "I — Réveil de notre camp après ouverture adverse",
+    "sequence": "1♥ – Passe – 1SA – Passe – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/Mémo - réveil sur 1x 1SA adverse.docx",
+        "paragraph_index": 18,
+        "section": null,
+        "text": "1♥ P 1SA P / P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "addd042b4e6caa",
+    "mode": "4",
+    "scenario": "I — Réveil de notre camp après ouverture adverse",
+    "sequence": "1♥ – Passe – Passe – 1SA – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/406b - Réveil à 1SA et espoir de manche.docx",
+        "paragraph_index": 70,
+        "section": "2e enchère de #2 après réveil du partenaire par 1SA",
+        "text": "1♥ P P 1SA / P ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/406b - Réveil à 1SA et espoir de manche.docx",
+        "paragraph_index": 88,
+        "section": "2e enchère de #2 après réveil du partenaire par 1SA",
+        "text": "1♥ P P 1SA / P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "3ae64c00a056a1",
+    "mode": "4",
+    "scenario": "I — Réveil de notre camp après ouverture adverse",
+    "sequence": "1♥ – Passe – Passe – 1SA – Passe – 2♦ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/406b - Réveil à 1SA et espoir de manche.docx",
+        "paragraph_index": 97,
+        "section": "2e enchère de #2 après réveil du partenaire par 1SA",
+        "text": "1♥ P P 1SA / P 2♦ P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "b5e9c199abe6f6",
+    "mode": "4",
+    "scenario": "I — Réveil de notre camp après ouverture adverse",
+    "sequence": "1♥ – Passe – Passe – 1SA – Passe – 2♦ – Passe – 2♥ – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/406b - Réveil à 1SA et espoir de manche.docx",
+        "paragraph_index": 108,
+        "section": "2e enchère de #2 après réveil du partenaire par 1SA",
+        "text": "1♥ P P 1SA / P 2♦ P 2♥ / P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "ae1cb22aa3a554",
+    "mode": "4",
+    "scenario": "I — Réveil de notre camp après ouverture adverse",
+    "sequence": "1♥ – Passe – Passe – X – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/406a - Réveil de #4.docx",
+        "paragraph_index": 76,
+        "section": null,
+        "text": "1♥ P P X / P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "6745a7f206dc15",
+    "mode": "4",
+    "scenario": "I — Réveil de notre camp après ouverture adverse",
+    "sequence": "1♠ – Passe – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/406a - Réveil de #4.docx",
+        "paragraph_index": 44,
+        "section": null,
+        "text": "1♠ P P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "5e82535c93ee46",
+    "mode": "4",
+    "scenario": "K — Compétitives diverses / perspective mixte",
+    "sequence": "1♣ – Passe – 1♥",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Annonce de la couleur ♥ au palier de 1.",
+      "confidence": "certaine",
+      "kind": "new_suit"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/405c - Unicolore fort dans la mineure d'ouverture adverse.docx",
+        "paragraph_index": 2,
+        "section": "Unicolore fort dans la mineure d’ouverture adverse",
+        "text": "1♣ P 1♥ ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Bicolores (intervention).docx",
+        "paragraph_index": 317,
+        "section": "Autres bicolores",
+        "text": "1♣ P 1♥ ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  },
+  {
+    "id": "06b9724ff319ed",
+    "mode": "4",
+    "scenario": "K — Compétitives diverses / perspective mixte",
+    "sequence": "3♣ – Passe – Passe",
+    "structural": {
+      "label": "Sens structurel certain",
+      "text": "Passe du joueur concerné.",
+      "confidence": "certaine",
+      "kind": "pass"
+    },
+    "contexts": [
+      {
+        "source_path": "11 - Séq à 4/402d - Défense - 3x.docx",
+        "paragraph_index": 31,
+        "section": "La principale différence est donc que l’annonce de 4m en réveil sur 3M est naturelle",
+        "text": "3♣ P P ?"
+      },
+      {
+        "source_path": "11 - Séq à 4/MIXTE (à trier - ou thématisé à part)/Bicolores (intervention).docx",
+        "paragraph_index": 248,
+        "section": "Cas spécifique : réveil sur 3♣",
+        "text": "3♣ P P ?"
+      }
+    ],
+    "notes": [],
+    "facts": []
+  }
+]

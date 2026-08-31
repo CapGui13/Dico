@@ -1,0 +1,51 @@
+AUDIT V91 — REPRODUCTEURS P1
+============================
+
+1) Greffe Chailley après divergence Jess
+----------------------------------------
+Racine : 1♥ – 1SA
+Jess : forcing / semi-forcing selon la fiche active.
+Chailley : NF.
+Le bidding box peut encore proposer des descendants Chailley-only :
+2♥, 2♠, 3♣, 3♦, 3♥, 3♠, 3SA, 4♣, 4♦, 4♥, Passe.
+Le garde V89 ne bloque pas cette racine.
+
+Autres racines représentatives :
+- 1♣ – 2♣ -> external-only 3SA / Passe
+- 1♦ – 2♦ -> external-only 2♥ / 2♠ / 2SA / Passe
+- 2♥ – 2SA -> external-only 3SA / 4♣ / 4♦ / 4♥ / 4♠
+- 2♦ – 3♣ -> external-only 4SA / 5♥ / 5♠ / 5SA / 6SA
+
+2) Bypass V89 en mode 4 silencieux
+-----------------------------------
+Séquence affichée :
+1SA – Passe – 2♥ – Passe – 2♠ – Passe – 2SA – Passe
+
+Equivalent partenariat :
+1SA – 2♥ – 2♠ – 2SA
+
+Cette racine est une barrière V89 en mode 2, mais :
+- chailleyBlockedByJessSemantics(...) => false en mode 4
+- le runtime externe reste autorisé sous la branche.
+
+3) Modèle acteur/parité incompatible avec Drury de main passée
+---------------------------------------------------------------
+Donnée : Passe – 1♥ – 2♣
+Sens : Drury.
+
+Avec dealerCamp='us' et alternance stricte mode 4 :
+- enchère 0 Passe = Nous
+- enchère 1 1♥ = Eux
+- enchère 2 2♣ = Nous
+
+Or la sémantique Drury exige que Passe et 2♣ appartiennent au répondant et 1♥ à son partenaire, pas à l'adversaire. Ce groupe ne peut donc pas être interprété correctement avec ce modèle de sièges sans information structurelle supplémentaire.
+
+4) Undo après changement de mode
+---------------------------------
+- Mode 2 : construire 1SA – 2♣.
+- Passer en mode 4 : seq devient [].
+- La pile undo n'est pas vidée.
+- Undo : seq devient [1SA] tout en restant en mode 4.
+
+Résultat du harness :
+{"afterSwitch":{"mode":"4","seq":[],"undo":2},"afterUndo":{"mode":"4","seq":["1SA"],"selected":0,"undo":1}}

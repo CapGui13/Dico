@@ -1,0 +1,73 @@
+DICTIONNAIRE JESS — RAPPORT V85 — 4e COULEUR APRÈS 3eF
+================================================================
+
+1. PROBLÈME TRAITÉ
+------------------
+Exemple signalé :
+  1♦ – 1♠ – 2♦ – 2♥ – 3♣
+
+V84 affichait seulement :
+  « chère (on dépasse 2♠) »
+
+Cette extraction était fidèle au fragment direct du DOCX, mais insuffisante pour comprendre le rôle de 3♣. Le contexte immédiat de la même fiche précise qu'il s'agit de la 4e couleur de l'ouvreur après la 3e couleur forcing du répondant.
+
+2. SOURCE JESS UTILISÉE
+-----------------------
+02 - Ouverture mineure/07 - 3eF & 4eF.docx
+
+Éléments source exploités sans extrapolation :
+- §64 : la 4e couleur peut être chère ou économique ;
+- §65 / §67 : qualification chère ;
+- §70 : une 4e couleur chère correspond à une main de zone B sans enchère naturelle satisfaisante ;
+- §71 : elle n'est ni forcément affirmative ni interrogative en matière de tenue ;
+- §72 : elle peut être la seule enchère pour montrer une main forte sans autre élément descriptif ;
+- §77 : 3♣ peut être utilisé à défaut d'autre enchère pour montrer un jeu fort autrement indescriptible ;
+- §83–89 : la 4e couleur économique est très ambiguë, peut montrer la couleur ou non, avec une zone large et plusieurs structures possibles.
+
+3. TROIS CAS NORMALISÉS
+-----------------------
+A. 1♣ – 1♥ – 2♣ – 2♦ – 2♠
+   → 4e couleur CHÈRE après la 3e couleur forcing 2♦.
+   → Enchère artificielle de description / surplus, sans meilleure redemande naturelle.
+   → Ne promet pas une vraie longueur à ♠ : la source donne un exemple avec ♠ARx seulement.
+   → Ne promet ni ne dénie à elle seule la tenue dans la 4e couleur.
+
+B. 1♣ – 1♠ – 2♣ – 2♦ – 2♥
+   → 4e couleur ÉCONOMIQUE après la 3e couleur forcing 2♦.
+   → Peut montrer ♥4, mais pas nécessairement.
+   → Zone source très large, environ 11H–16HL.
+   → Peut servir faute de meilleure redemande ; les tenues ne sont pas déductibles automatiquement.
+
+C. 1♦ – 1♠ – 2♦ – 2♥ – 3♣
+   → 4e couleur CHÈRE après la 3e couleur forcing 2♥.
+   → Main de zone B / forte sans redemande naturelle satisfaisante.
+   → « Chère » parce que 3♣ dépasse 2♠, le retour économique dans la majeure du répondant.
+   → 3♣ ne garantit pas une longueur naturelle à ♣ et ne fixe pas à lui seul la tenue ♣.
+
+4. CE QUI N'EST PAS FAIT
+------------------------
+Le cas apparemment symétrique :
+  1♦ – 1♥ – 2♦ – 2♠ – 3♣
+
+n'est pas créé. Il n'existe pas comme définition exacte dans le corpus Jess actif. V85 refuse donc une déduction par pure symétrie.
+
+5. IMPLÉMENTATION
+-----------------
+- Les définitions brutes, notes et preuves V84 restent intactes.
+- jess-runtime.js reçoit uniquement une couche `pedagogy_v85` sur les 3 groupes concernés.
+- app.js donne priorité au résumé pédagogique V85 pour l'affichage.
+- Les puces affichent maintenant : « 3e couleur forcing », « 4e couleur », et « 4e couleur chère/économique ».
+- La carte principale ajoute un bloc « Comment lire cette enchère ».
+- L'historique et les continuations utilisent également le résumé clarifié via `summaryOf()`.
+
+6. INTÉGRITÉ
+------------
+- Nombre de groupes Jess : inchangé (3691).
+- Aucune nouvelle séquence Jess créée.
+- external-runtime.js : bit-identique à V84.
+- 17 arbitrages humains V83 : inchangés.
+- V84 restart/undo : conservé.
+
+7. TESTS
+--------
+Voir tests/V85_TEST_RESULTS.txt.

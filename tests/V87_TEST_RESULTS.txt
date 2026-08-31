@@ -1,0 +1,12 @@
+[OK] Cas utilisateur fusionné en une seule définition
+[OK] Analogue 1♣–1♠ fusionné
+[OK] Analogue 1♦–1♠ fusionné sans perdre les compléments utiles
+[OK] Doublon strict/subsumé fusionné hors famille 3eF
+[OK] Une vraie pluralité sémantique reste séparée
+[OK] Aucun renvoi documentaire ciblé ne survit dans les significations mode 2 affichées
+[OK] Les références parenthétiques cf./voir sont retirées du texte affiché
+[OK] external-runtime.js inchangé depuis V86
+[OK] jess-runtime.js inchangé depuis V86
+[OK] app.js contient la fusion V87 et les sources fusionnées
+[OK] Réduction globale conservatrice mesurable
+[INFO] mode2: 6231 variantes brutes -> 6150 cartes d’affichage ; 80 séquences réduites.

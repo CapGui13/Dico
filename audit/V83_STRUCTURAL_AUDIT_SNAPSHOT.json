@@ -1,0 +1,365 @@
+{
+  "version": "V83",
+  "policy": "Audit exhaustif des structural_v13 restants : promouvoir seulement un sens plus précis explicitement porté par le DOCX/contexte ; quarantiner les structuraux provenant exclusivement de sources MIXTE/rares ou de rattachements manifestement faux ; conserver le fallback structurel lorsqu’aucun sens autonome plus précis n’est sûr.",
+  "structural_groups_seen": 209,
+  "structural_only_before": 203,
+  "precise_promotions_added": 15,
+  "promoted_group_count": 15,
+  "quarantined_structural_group_count": 35,
+  "retained_structural_only_count": 153,
+  "promoted_groups": [
+    {
+      "group_id": "0ee65dbb768913",
+      "mode": "2",
+      "scenario": "A — Notre camp ouvre / silence adverse",
+      "sequence": "1♥ – 2♥ – 3♣",
+      "meaning": "Enchère d’essai naturelle de chelem (Propex), forcing manche. Nouvelle couleur réelle à ♣ et ambition de chelem."
+    },
+    {
+      "group_id": "386550e74274ec",
+      "mode": "2",
+      "scenario": "A — Notre camp ouvre / silence adverse",
+      "sequence": "1♥ – 2♥ – 2♠",
+      "meaning": "Enchère d’essai naturelle de chelem (Propex), forcing manche. Nouvelle couleur réelle à ♠ ; priorité au double fit."
+    },
+    {
+      "group_id": "b3e307fc3fa9b2",
+      "mode": "2",
+      "scenario": "A — Notre camp ouvre / silence adverse",
+      "sequence": "1♦ – 1♠ – 2♣ – 2♥",
+      "meaning": "4e couleur forcing ; forcing au moins un tour, sans être 100 % auto-forcing chez Jess."
+    },
+    {
+      "group_id": "1a8694398923fe",
+      "mode": "2",
+      "scenario": "A — Notre camp ouvre / silence adverse",
+      "sequence": "1♥ – 1♠ – 2♠ – 2SA – 3SA",
+      "meaning": "5422, avec les deux doubletons gardés au moins par l’As ou le Roi."
+    },
+    {
+      "group_id": "4bc9d4d1bf03bb",
+      "mode": "2",
+      "scenario": "A — Notre camp ouvre / silence adverse",
+      "sequence": "1♣ – 1♠ – 3♠ – 3SA – 4♣ – 4♥",
+      "meaning": "Relais : pose le Blackwood avec le contrôle ♦ ; sinon revient à 4♠."
+    },
+    {
+      "group_id": "2d0e580553a782",
+      "mode": "2",
+      "scenario": "A — Notre camp ouvre / silence adverse",
+      "sequence": "1♥ – 2♣ – 3♣ – 3♥",
+      "meaning": "Agrée le double fit ♥/♣ ; le Blackwood ultérieur se joue à 6 clés sur les deux couleurs d’atout."
+    },
+    {
+      "group_id": "e87045684033a4",
+      "mode": "2",
+      "scenario": "A — Notre camp ouvre / silence adverse",
+      "sequence": "1SA – 2♥ – 2♠ – 2SA",
+      "meaning": "2SA forcing manche après le Texas majeur. L’ouvreur non fitté conclut à 3SA s’il le peut ; sinon il nomme une mineure quatrième en Baron."
+    },
+    {
+      "group_id": "97525712691851",
+      "mode": "2",
+      "scenario": "A — Notre camp ouvre / silence adverse",
+      "sequence": "1SA – 2♥ – 2♠ – 2SA – 3♦",
+      "meaning": "♦4 en Baron : l’ouvreur ne conclut pas à 3SA et nomme sa mineure quatrième."
+    },
+    {
+      "group_id": "9bd876685ab5bd",
+      "mode": "2",
+      "scenario": "A — Notre camp ouvre / silence adverse",
+      "sequence": "1SA – 2SA – 3♦",
+      "meaning": "Rectification du Texas ♦."
+    },
+    {
+      "group_id": "314f98592393c7",
+      "mode": "2",
+      "scenario": "A — Notre camp ouvre / silence adverse",
+      "sequence": "2SA – 3♦ – 3♥",
+      "meaning": "Rectification fittée du Texas ♥ ; la rectification garantit le fit."
+    },
+    {
+      "group_id": "0f3401a350d190",
+      "mode": "2",
+      "scenario": "A — Notre camp ouvre / silence adverse",
+      "sequence": "2SA – 3♥ – 3♠",
+      "meaning": "Rectification fittée du Texas ♠ ; la rectification garantit le fit."
+    },
+    {
+      "group_id": "064df6c10f0ee4",
+      "mode": "2",
+      "scenario": "A — Notre camp ouvre / silence adverse",
+      "sequence": "2SA – 3♦ – 3SA",
+      "meaning": "Rectification non fittée du Texas ♥."
+    },
+    {
+      "group_id": "e5322154d00f36",
+      "mode": "2",
+      "scenario": "A — Notre camp ouvre / silence adverse",
+      "sequence": "2SA – 3♦ – 3♥ – 5♥",
+      "meaning": "♥ autonome ; proposition de chelem si le partenaire possède tous les contrôles annexes."
+    },
+    {
+      "group_id": "a492cb14d80bb0",
+      "mode": "4",
+      "scenario": "A — Notre camp ouvre / silence adverse",
+      "sequence": "1♥ – X – 3♣",
+      "meaning": "Enchère de rencontre (ER) après le contre ; avec une main limitée, 2♣ reste disponible."
+    },
+    {
+      "group_id": "165f965e409ba7",
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp intervient",
+      "sequence": "1♣ – 1SA – X – Passe",
+      "meaning": "Pas de couleur cinquième : passe d’attente, en attendant le XX SOS de l’intervenant pour chercher au moins un semi-fit en Baron."
+    }
+  ],
+  "quarantined_groups": [
+    {
+      "group_id": "380c9f1b3333d2",
+      "mode": "2",
+      "scenario": "A — Notre camp ouvre / silence adverse",
+      "sequence": "1♥ – 1♠ – 3♣",
+      "reason": "Contexte compétitif 1♥–(1♠)–3♣ raccourci à tort en séquence à deux."
+    },
+    {
+      "group_id": "688808f61b1eed",
+      "mode": "2",
+      "scenario": "A — Notre camp ouvre / silence adverse",
+      "sequence": "2♣ – 4♣",
+      "reason": "Le DOCX traite une intervention adverse à 4♣ sur l’ouverture de 2♣, pas une réponse du partenaire."
+    },
+    {
+      "group_id": "2924b8e2a82638",
+      "mode": "2",
+      "scenario": "A — Notre camp ouvre / silence adverse",
+      "sequence": "3♣ – 3♦ – 3♥ – 3♠ – 3SA",
+      "reason": "Préfixe tronqué issu du bloc Double Stayman ; ce chemin à deux n’est pas la séquence documentée."
+    },
+    {
+      "group_id": "df61a3ca68c733",
+      "mode": "4",
+      "scenario": "B — Notre camp ouvre / intervention adverse",
+      "sequence": "1♥ – 2♠ – 2SA – Passe – 3♣",
+      "reason": "La source elle-même marque cette séquence comme incomprise/non validée (« séquence de shmeta »)."
+    },
+    {
+      "group_id": "8eaeff38f1c54f",
+      "mode": "4",
+      "scenario": "E — Les adversaires ouvrent / notre camp contre",
+      "sequence": "2♣ – X – Passe – 2♠",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "3745a4b2f54844",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "1SA – 2♠ – Passe",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "d3fe4510be91c1",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "1SA – 2SA – Passe",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "986f48bbd1cfef",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "1SA – Passe – Passe",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "4e0e939f613c90",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "1SA – X – 2♦",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "4ca9dafebf8799",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "1SA – X – 2♥",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "bb5359abf7b0f4",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "1SA – X – 2♠",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "cadb39c4b1982a",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "1SA – X – Passe – 2♣ – Passe – Passe – X",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "62ce8713b41797",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "1SA – X – Passe – 2♣ – X – Passe – Passe",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "bc23a6af6d5d81",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "1SA – X – Passe – Passe – 2♣",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "2f5ec8ec5739cf",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "1SA – X – Passe – Passe – 2♣ – Passe – Passe",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "9abda882360c63",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "1SA – X – Passe – Passe – 2♣ – X – 2♦",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "5fb115b452b9fd",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "1SA – X – Passe – Passe – 2♦",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "264e0a30f0b9a2",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "1SA – X – Passe – Passe – 2♦ – Passe – Passe",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "07666ac4ae1af8",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "1SA – X – Passe – Passe – XX – Passe – 2♦",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "d14532e7f9c3c2",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "2♣ – 3♣ – Passe",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "c110d77490a407",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "2♦ – Passe – 2♥ – 2♠ – Passe",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "4ca167bfd8ca07",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "2♦ – Passe – 2♥ – 2SA – Passe",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "655061f0bc93f2",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "2♦ – X – 2♠",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "8d13b0be3204af",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "2♦ – X – 3♥ – Passe – Passe",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "fa4966676acaea",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "Passe – Passe – Passe – 1SA",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "c0706655b53f1d",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture/intervention adverse",
+      "sequence": "1SA – 2♣ – 2♥ – Passe",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "95724572d4f897",
+      "mode": "4",
+      "scenario": "F — Défense contre une ouverture/intervention adverse",
+      "sequence": "2♥ – Passe – 2♠",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "643e16cd180c11",
+      "mode": "4",
+      "scenario": "J — Système adverse conventionnel / développements compétitifs",
+      "sequence": "1♣ – 1♦ – X",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "321274454cc038",
+      "mode": "4",
+      "scenario": "K — Compétitives diverses / perspective mixte",
+      "sequence": "1♦ – 1♠ – 2♥ – 4♠",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "e838b8e384fc2f",
+      "mode": "4",
+      "scenario": "K — Compétitives diverses / perspective mixte",
+      "sequence": "1♥ – 2♣ – 2♥ – 2♠ – 4♥",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "781cc18707415c",
+      "mode": "4",
+      "scenario": "K — Compétitives diverses / perspective mixte",
+      "sequence": "1♥ – Passe – 1♠ – Passe – 2♥",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "9e45be922cf8c0",
+      "mode": "4",
+      "scenario": "K — Compétitives diverses / perspective mixte",
+      "sequence": "1♥ – Passe – Passe – 1♠ – 2♥",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "4a7299b75cc3ad",
+      "mode": "4",
+      "scenario": "K — Compétitives diverses / perspective mixte",
+      "sequence": "1SA – 2SA – Passe – 3♣",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "eb3e89a69e1592",
+      "mode": "4",
+      "scenario": "K — Compétitives diverses / perspective mixte",
+      "sequence": "4♣ – 4♦ – Passe",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    },
+    {
+      "group_id": "18b2e5bd8e468a",
+      "mode": "4",
+      "scenario": "K — Compétitives diverses / perspective mixte",
+      "sequence": "XX – 1♥ – X – XX",
+      "reason": "Fallback structurel provenant exclusivement d’une source MIXTE, rare-système ou explicitement mise de côté."
+    }
+  ],
+  "scope": "Tous les groupes structural_v13 présents après exécution complète de la V82."
+}

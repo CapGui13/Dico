@@ -1,0 +1,1321 @@
+{
+  "version": "V87",
+  "mode": "2",
+  "raw_total": 6231,
+  "display_total": 6150,
+  "reduced_by": 81,
+  "sequences_reduced": 80,
+  "cases": [
+    {
+      "sequence": "1♣ – 1♦ – 2♣ – 4♦",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "7 beaux ♦ au moins, chelemisant; demande de contrôles.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — 1♣-1♦-2♣-? (SEF)",
+            "Chailley — S-1T-1K-2T-Q.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♦ – 2♣ – 4SA",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Quantitatif (pas de fit exprimé). Voir fiche 1♣-1♦-1SA (développements similaires).",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — 1♣-1♦-2♣-? (SEF)",
+            "Chailley — S-1T-1K-2T-Q.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♦ – 3♦ – 4SA",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Blackwood à l’atout ♦. Exemple: ♠2 ♥RD8 ♦AD9765 ♣A32.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — 1♣-1♦-3♦-? (SEF)",
+            "Chailley — S-1T-1K-3K.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♦ – 1♥ – 1SA – Passe",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "5 à 10HL, pour jouer 1SA, sans intérêt pour 2♦ ou 2♥ (4 cartes à ♥ seulement, car avec 5 cartes à ♥, 2♥ est obligatoire).",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — 1♦-1♥-1SA-? (Roudi SEF)",
+            "Chailley — S-1K-1C-1SA.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♦ – 1♥ – 2♠ – 2SA",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Naturel, minimum (6-7HL), misfitté, arrêt ♣ (sans l’arrêt ♣ → 3♣). Exemple: ♠743 ♥R1096 ♦73 ♣R764. Hors SEF, certains préconisent, du fait du caractère forcing de manche de 2♠, de faire de 2SA une main plus forte que 3SA (2SA = 8-10HL; 3SA = 5-7HL). Pour d’autres: « mini-maxi ».",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — 1♦-1♥-2♠-? (SEF 2024)",
+            "Chailley — S-1K-1C-2P-corr-1.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♦ – 1♥ – 2SA – Passe",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "5 à 6HL, pour jouer 2SA, enchère non forcing (rappel).",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — 1♦-1♥-2SA-? (check-back SEF)",
+            "Chailley — S-1K-1C-2SA-corr-1.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♦ – 1♥ – 2SA – 3♣ – 3♥ – 3♠",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Contrôle ♠. Demande au partenaire d’annoncer son 1er contrôle (écho à 3SA pour contrôle ♠ également).",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — 1♦-1♥-2SA-? (check-back SEF)",
+            "Chailley — S-1K-1C-2SA-corr-1.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♦ – 1♠ – 2♦ – 2♥",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "3e couleur forcing artificielle, 10H+ environ, avec ou sans ♥ ; demande à l’ouvreur de poursuivre sa description. Non autoforcing. Peut signifier plusieurs choses: 5 cartes à ♠ (ou plus, mais on veut être forcing), avec 4 cartes possibles à ♣, fit différé à ♦ chelemisant, orientation vers SA, ou tout simplement 4 cartes à ♥ (bicolore économique en réponse). Les réponses de Nord s’inspirent de la « 4ème forcing », avec priorité au fit ♠ par 3 cartes.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — 1♦-1♠-2♦-? (3e couleur forcing)",
+            "Chailley — S-1K-1P-2K.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♥ – Passe",
+      "raw_count": 3,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "0 à 5HL. Sur une ouverture majeure, il faut 6HL pour dire 1♠ ou 1SA (SEF 2012).",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — 1♥-? (réponses SEF)",
+            "Chailley — S-1C-Q.json",
+            "Chailley — S-1C-Q-corr-1.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♥ – 1♠",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "4+♠, 6HL+; priorité au fit ♥ si déjà connu dans les zones faibles.",
+          "forcing": "F",
+          "merged_sources": []
+        },
+        {
+          "meaning": "4+ cartes à ♠, 6HL (5HL s’il y a un As) et plus. En cas de fit ♥ simultané, priorité au fit ♥. On ne nommera les ♠ qu’à partir de 13HLD (avec 3 cartes à ♥) ou 16HLD (avec 4 cartes à ♥).",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1C-Q.json",
+            "Chailley — S-1C-Q-corr-1.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♥ – 1SA",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "6–10HL, toute main sans 4♠: SA poubelle.",
+          "forcing": "NF",
+          "merged_sources": []
+        },
+        {
+          "meaning": "6-10HL, main quelconque sans 4 cartes à ♠ (« sans-atout poubelle »).",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-1C-Q.json",
+            "Chailley — S-1C-Q-corr-1.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♥ – 2♣",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "11H/12HL+, généralement 5♣ mais parfois moins avec fit ♥ fort différé; forcing et auto-forcing.",
+          "forcing": "F",
+          "merged_sources": []
+        },
+        {
+          "meaning": "11H ou 12HL minimum, le plus souvent 5 cartes, mais parfois 4 ou même 3 (beau fit à ♥ différé, et alors 13HLD minimum). Attention: enchère forcing et auto-forcing.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1C-Q.json",
+            "Chailley — S-1C-Q-corr-1.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♥ – 2♦",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "11H/12HL+, généralement 5♦ mais parfois moins avec fit ♥ fort différé; forcing et auto-forcing.",
+          "forcing": "F",
+          "merged_sources": []
+        },
+        {
+          "meaning": "11H ou 12HL minimum, le plus souvent 5 cartes, mais parfois 4 ou même 3 (beau fit à ♥ différé, et alors 13HLD minimum). Attention: enchère forcing et auto-forcing.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1C-Q.json",
+            "Chailley — S-1C-Q-corr-1.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♥ – 2♥",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "Fit ♥ 3+, 6–10HLD.",
+          "forcing": "NF",
+          "merged_sources": []
+        },
+        {
+          "meaning": "Soutien simple, au moins 3 cartes à ♥, 6 à 10HLD. Ex.: ♠6 ♥10965 ♦A42 ♣107542.",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-1C-Q.json",
+            "Chailley — S-1C-Q-corr-1.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♥ – 2♠",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "Saut fort: 6+♠ solide, 16H+ environ, impose l’atout.",
+          "forcing": "F",
+          "merged_sources": []
+        },
+        {
+          "meaning": "Changement de couleur à saut, fort: au moins 6 cartes, unicolore (dénie 4 cartes à ♣ ou à ♦) à ♠ avec 3 honneurs dont deux gros, ou 7 cartes dont deux gros honneurs, au moins 16H donc 18HL. Impose l’atout. Exemple: ♠ARD1074 ♥75 ♦RV6 ♣A9.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1C-Q.json",
+            "Chailley — S-1C-Q-corr-1.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♥ – 3♣",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "Saut fort: unicolore ♣ solide, 16H+ environ.",
+          "forcing": "F",
+          "merged_sources": []
+        },
+        {
+          "meaning": "Changement de couleur à saut, fort: au moins 6 cartes, unicolore (dénie 4 cartes à ♠ ou à ♦) à ♣ avec 3 honneurs dont deux gros, ou 7 cartes dont deux gros honneurs, au moins 16H donc 18HL.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1C-Q.json",
+            "Chailley — S-1C-Q-corr-1.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♥ – 3♦",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "Saut fort: unicolore ♦ solide, 16H+ environ.",
+          "forcing": "F",
+          "merged_sources": []
+        },
+        {
+          "meaning": "Changement de couleur à saut, fort: au moins 6 cartes unicolore (dénie 4 cartes à ♠ ou à ♣) à ♦ avec 3 honneurs dont deux gros, ou 7 cartes dont deux gros honneurs, au moins 16H donc 18HL.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1C-Q.json",
+            "Chailley — S-1C-Q-corr-1.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♥ – 3♥",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "Fit ♥ exactement 4e, 11–12HLD, propositionnel.",
+          "forcing": "NF",
+          "merged_sources": []
+        },
+        {
+          "meaning": "Soutien à saut, avec exactement 4 cartes et 11-12HLD, corollaire du 2SA fitté. Avec 4 cartes, avec 13 à 15HLD, on dit 3SA avec une main régulière, ou on fait splinter avec une courte.",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-1C-Q.json",
+            "Chailley — S-1C-Q-corr-1.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♥ – 3♠",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "Splinter: courte ♠, 4♥, 13–16HLD.",
+          "forcing": "F",
+          "merged_sources": []
+        },
+        {
+          "meaning": "Splinter court à ♠, fit à ♥ par 4 cartes, main 4441 ou 5431, main de manche avec 13 à 16HLD maximum (au-dessus, chelem possible). Exemple: ♠7 ♥RD84 ♦AD105 ♣9862.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1C-Q.json",
+            "Chailley — S-1C-Q-corr-1.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♥ – 3SA",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "Fit ♥ 4e, main régulière/semi-régulière, 13–14HLD.",
+          "forcing": "F",
+          "merged_sources": []
+        },
+        {
+          "meaning": "Sorte de « super 2SA fitté », avec 4 cartes à ♥ dans une main régulière ou semi- régulière, avec 13-14HLD. Enchère conventionnelle et alertée, adoptée par le SEF (2012, p. 15).",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1C-Q.json",
+            "Chailley — S-1C-Q-corr-1.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♥ – 4♣",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "Splinter: courte ♣, 4♥, 13–16HLD.",
+          "forcing": "F",
+          "merged_sources": []
+        },
+        {
+          "meaning": "Splinter court à ♣, fit à ♥ par 4 cartes, main 4441 ou 5431, main de manche avec 13 à 16HLD maximum (au-dessus, chelem possible, faire une enchère forcing moins haute).",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1C-Q.json",
+            "Chailley — S-1C-Q-corr-1.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♥ – 4♦",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "Splinter: courte ♦, 4♥, 13–16HLD.",
+          "forcing": "F",
+          "merged_sources": []
+        },
+        {
+          "meaning": "Splinter court à ♦, fit à ♥ par 4 cartes, main 4441 ou 5431, main de manche avec 13 à 16HLD maximum (au-dessus, chelem possible, faire une enchère forcing moins haute).",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1C-Q.json",
+            "Chailley — S-1C-Q-corr-1.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♥ – 4♥",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "Fit ♥ 5e, maximum 13HLD, tendance barrage/conclusion.",
+          "forcing": "NF",
+          "merged_sources": []
+        },
+        {
+          "meaning": "5 cartes, maximum 13HLD, donc 10H, dénie 2 As, pas d’intérêt pour le chelem. Tendance barrage. Exemples: ♠5 ♥DV875 ♦AD94 ♣862 (main maximale) ou ♠3 ♥D10954 ♦D8732 ♣104 (12HLD tout de même !).",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-1C-Q.json",
+            "Chailley — S-1C-Q-corr-1.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♥ – 4♠",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "Misfit ♥, 8♠, pour jouer.",
+          "forcing": "NF",
+          "merged_sources": []
+        },
+        {
+          "meaning": "Misfitté, 8 cartes à ♠, pour les jouer. Dénie 2 As, maximum 9H. ère ème",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-1C-Q.json",
+            "Chailley — S-1C-Q-corr-1.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♥ – 1♠ – 2SA – Passe",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "5 à 6HL, pour jouer 2SA, enchère non forcing (rappel).",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — 1♥-1♠-2SA-? (SEF)",
+            "Chailley — S-1C-1P-2SA.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♠ – Passe",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "0 à 5HL. A partir de 6HL, on parle, quelle que soit la main. En règle générale, avec 5HL,, si on peut répondre en 1 sur 1, on le fait. Ici, 1 sur 1 est par construction impossible • on passe.",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — 1♠-? (SEF)",
+            "Chailley — S-1P-Q-corr-4.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2♦ – 2♥ – 2SA – 3♥",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Texas ♠, à partir de 0HL. Exemple*: ♠987432 ♥8 ♦7642 ♣73. Trois catégories de réponses possibles (rectification fittée)",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — 2♦-2♥-2SA-? (développements type 2SA)",
+            "Chailley — S-2K-2C-2SA.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2♦ – 2♥ – 2SA – 3♣ – 3♦",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Pas de majeure 4ème. Sud continue",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — 2♦-2♥-2SA-? (développements type 2SA)",
+            "Chailley — S-2K-2C-2SA.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♣",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "Maximum, force ♣ (au moins Roi).",
+          "forcing": "F",
+          "merged_sources": []
+        },
+        {
+          "meaning": "A partir de 11HLD, indique une force (au moins le Roi). Un singleton sera nommé plus tard, au niveau de 4 (sur la redemande du répondant à 3SA).",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-2P-2SA-Q-corr-1.json",
+            "Chailley — S-2P-2SA-Q.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♦",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "Maximum, force ♦.",
+          "forcing": "F",
+          "merged_sources": []
+        },
+        {
+          "meaning": "A partir de 11HLD, indique une force (au moins le Roi). Un singleton sera nommé plus tard, au niveau de 4 (sur la redemande du répondant à 3SA).",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-2P-2SA-Q-corr-1.json",
+            "Chailley — S-2P-2SA-Q.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♥",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "Maximum, force ♥ / contrôle.",
+          "forcing": "F",
+          "merged_sources": []
+        },
+        {
+          "meaning": "A partir de 11HLD, indique une force (au moins le Roi). Un singleton sera nommé plus tard, au niveau de 4 (sur la redemande du répondant à 3SA). Exemple: ♠AD8764 ♥R7 ♦8764 ♣9.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-2P-2SA-Q-corr-1.json",
+            "Chailley — S-2P-2SA-Q.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♠",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "Minimum / pas de force annexe intéressante; frein.",
+          "forcing": "NF",
+          "merged_sources": []
+        },
+        {
+          "meaning": "Réponse obligatoire dans la zone la plus faible: 7-10HLD.",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-2P-2SA-Q-corr-1.json",
+            "Chailley — S-2P-2SA-Q.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2SA – 4♣",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Texas ♦. 2 sortes de mains: 1°) les mains très faibles (3-5HL) unicolores de 7+ cartes à ♦, avec lesquelles il n’est pas question de jouer 3SA. Exemple: ♠2 ♥1062 ♦V1087654 ♣94; 2°) Une main limite de chelem, avec 6 cartes dans la mineure (exemple: ♠V ♥R104 ♦RV9876 ♣V102), mais aussi les mains avec chelem certain et grand chelem possible en cas de fit. Nord fitté: 4♦ ou un contrôle, non fitté: 4SA.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — ouverture 2SA, SEF",
+            "Chailley — S-2SA-Q-corr-2.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2SA – 3♣ – 3♦",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Pas de majeure 4ème. Exemple: ♠R9 ♥AV4 ♦AR862 ♣RD7.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — 2SA-3♣ Stayman",
+            "Chailley — S-2SA-3T-Q.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♣ – 2♦",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "3e couleur forcing artificielle, 10H+ environ, avec ou sans ♦ ; demande à l’ouvreur de poursuivre sa description. Non autoforcing.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — 1♣-1♥-2♣-? (SEF 2024)",
+            "Chailley — S-1T-1C-2T-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♠",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "Fit ♠ 4e, forcing, chelem possible.",
+          "forcing": "F",
+          "merged_sources": []
+        },
+        {
+          "meaning": "Fitté ♠, par 4 cartes, non minimum, à partir de 9-10HLD, sans limite supérieure, aussi bien avec *♠V1062 ♥D973 ♦R4 ♣1052 qu’avec *♠AD74 ♥ARV64 ♦V5 ♣104.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 4♣",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "Fit ♣ fort, chelemisant.",
+          "forcing": "F",
+          "merged_sources": []
+        },
+        {
+          "meaning": "Beau fit ♣ (4+ cartes), chelemisant à ♣, avec 4♥, et 10HLD et plus.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 4♠",
+      "raw_count": 3,
+      "display_count": 2,
+      "display": [
+        {
+          "meaning": "Fit ♠ de manche.",
+          "forcing": "NF",
+          "merged_sources": []
+        },
+        {
+          "meaning": "4 cartes à ♠, main minimum, 6-8HLD, avec 4 ou 5 cartes à ♥. En fait, on ne devrait jamais sauter à 4♠ (la manche sera de toute façon atteinte).",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2SA – Passe",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "5 à 6HL, pour jouer 2SA, enchère non forcing (rappel).",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — 1♣-1♥-2SA-? (check-back)",
+            "Chailley — S-1T-1C-2SA.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♠ – 2♣ – 2♦",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "3e couleur forcing artificielle, 10H+ environ, avec ou sans ♦ ; demande à l’ouvreur de poursuivre sa description. Non autoforcing.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — 1♣-1♠-2♣-? (SEF 2024)",
+            "Chailley — S-1T-1P-2T-corr-4.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♠ – 2SA – Passe",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "5 à 6HL, pour jouer 2SA, enchère non forcing (rappel).",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — 1♣-1♠-2SA-? (check-back)",
+            "Chailley — S-1T-1P-2SA.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♣ – 3♦ – 3♥",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Enchère « poubelle » faible avec 4 (ou 5) ♥, pas d’arrêt ♦, ni 3 cartes à ♠.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♣ – 3♦ – 3♠",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "3 cartes à ♠ donc main 4333 avec 4 cartes à ♥.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♣ – 3♦ – 3SA",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Main faible (5-7HL) avec demi-arrêt ♦ au moins.",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♣ – 3♥",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Soutien différé avec 3 cartes à ♥ (4 cartes déjà déniées), donc main 4-3-1-5, proposition de SA, 4♥, 4♠ ou 5♣.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♣ – 3♥ – 3♠",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "3 cartes à ♠ donc main 4333 avec 4 cartes à ♥ seulement, pas d’arrêt ♦. Nord conclut à une manche majeure à 7 atouts ou à 5♣.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♣ – 3♥ – 3SA",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "4 ♥ seulement, arrêt ♦ assez solide. Exemple: ♠83 ♥D832 ♦AD10 ♣10953.",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♣ – 3♥ – 4♣",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "4 cartes à ♥ seulement, avec au moins 4 cartes à ♣, maximum demi-arrêt ♦. Nord choisit sa manche, entre 4♥ à 7 atouts et 5♣ à 9 atouts.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♣ – 3♥ – 4♥",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "5 cartes à ♥, pour les jouer, jeu plutôt faible, misfitté ♠ et ♣. • La suite page suivante • TSVP • Suite de la page précédente",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♣ – 3♠",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "5 cartes à ♠ donc un 5-5 ou un 6-5 (6 ♣-5 ♠) fort.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♣ – 3♠ – 4♣",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Fitté à ♣ (3 ou 4 cartes), misfitté à ♠ (singleton).",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♣ – 3♠ – 4♥",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "6 cartes à ♥, singleton ♠, fit ♣. Nord choisit: passe ou 5♣.",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♣ – 3♠ – 4♥ – Passe – Passe",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "passe ou 5♣.",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♣ – 3♠ – 4♠",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "OK, j’ai 3 cartes à ♠.",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♣ – 3SA",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Pour les jouer, avec un bon arrêt ♦ (singleton ♥ probable).",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♦ – 3♥",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "3 cartes à ♥, donc main 4-3-1-5. Nie 5 cartes à ♠.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♦ – 3♥ – 3♠",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Couleur ♥ agréée (5 cartes), contrôle ♠ (A ou R second). Nord poursuit",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♦ – 3♥ – 3♠ – 3SA",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Contrôle ♠ également (écho), demande son contrôle suivant à Sud.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♦ – 3♥ – 3♠ – 4♣",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Contrôle ♣ sans contrôle ♠. Exemple: ♠DV109 ♥ARD ♦7 ♣ARV104.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♦ – 3♥ – 3SA",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Main forte après 4ème forcing: 10-11HL, régulière, avec très bon arrêt ♦.",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♦ – 3♠",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Bicolore au moins 5-5 ♠-♣, éventuellement 6 ♣-5 ♠.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♦ – 3SA",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Oui, arrêt ♦, 20-21HL, donc Nord est souvent 4-1-3-5. Exemple*: ♠RDV2 ♥7 ♦AV4 ♣AR1062 → 3SA.",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♦ – 4♣",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Pas d’arrêt ♦, au plus 2 ♥, plutôt 6 cartes à ♣ et 4 à ♠, ou enchère « poubelle »avec seulement 5 ♣ et 4♠. Exemple: ♠ARD5 ♥D6 ♦V10 ♣ARD98.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♦ – 4♣ – 4♥",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "6 cartes à ♥, 10-11HL après 4ème forcing. Nord peut passer ou poursuivre.",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 3♦ – 4♣ – 4♠",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Fit différé par 4ème couleur, 10-11HLD. Nord passe ou poursuit.",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♠ – 4♦",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Splinter, court à ♦, agréant les ♠. Chelemisant. Ex.: ♠D1076 ♥DV1065 ♦3 ♣R96.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-1T-1C-2P-corr-1.json",
+            "Chailley — S-1T-1C-2P-corr-3.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♣ – 3♦",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Enchère de chelem à ♠, demande de contrôle (singleton ou chicane ♥ ?).",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-2P-2SA-Q-corr-1.json",
+            "Chailley — S-2P-2SA-Q.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♣ – 3♥",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Enchère rare, car inutile: contrôle ♥, chelemisant.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-2P-2SA-Q-corr-1.json",
+            "Chailley — S-2P-2SA-Q.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♣ – 3SA",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Nouveau relais, demande de singleton, chelemisant (certains annoncent ce 3SA pour les jouer; c’est alors un arrêt absolu)",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-2P-2SA-Q-corr-1.json",
+            "Chailley — S-2P-2SA-Q.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♣ – 3SA – 4♣",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Singleton ♣.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-2P-2SA-Q-corr-1.json",
+            "Chailley — S-2P-2SA-Q.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♣ – 3SA – 4♦",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Singleton ♦.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-2P-2SA-Q-corr-1.json",
+            "Chailley — S-2P-2SA-Q.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♣ – 3SA – 4♥",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Singleton ♥.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-2P-2SA-Q-corr-1.json",
+            "Chailley — S-2P-2SA-Q.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♣ – 3SA – 4♠",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Pas de singleton. → 4SA de Nord est maintenant un Blackwood.",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-2P-2SA-Q-corr-1.json",
+            "Chailley — S-2P-2SA-Q.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♠ – Passe",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Plus rien à dire, pas de manche.",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-2P-2SA-Q-corr-1.json",
+            "Chailley — S-2P-2SA-Q.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♠ – 3SA",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Pour les jouer, même fitté (une levée de moins).",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-2P-2SA-Q-corr-1.json",
+            "Chailley — S-2P-2SA-Q.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♠ – 4♣",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Cue-bid de contrôle, demande de singleton.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-2P-2SA-Q-corr-1.json",
+            "Chailley — S-2P-2SA-Q.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♠ – 4♦",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Cue-bid de contrôle, demande de singleton.",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-2P-2SA-Q-corr-1.json",
+            "Chailley — S-2P-2SA-Q.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♠ – 4♥",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Cue-bid de contrôle. Inutile ?",
+          "forcing": "F",
+          "merged_sources": [
+            "Chailley — S-2P-2SA-Q-corr-1.json",
+            "Chailley — S-2P-2SA-Q.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♠ – 4♠",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Pour les jouer tout de même, malgré ouverture minimale. ◦ 4SA Blackwood à l’atout ♠.",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-2P-2SA-Q-corr-1.json",
+            "Chailley — S-2P-2SA-Q.json"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": "2♠ – 2SA – 3SA – 4♠",
+      "raw_count": 2,
+      "display_count": 1,
+      "display": [
+        {
+          "meaning": "Pour les jouer.",
+          "forcing": "NF",
+          "merged_sources": [
+            "Chailley — S-2P-2SA-Q-corr-1.json",
+            "Chailley — S-2P-2SA-Q.json"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[OK] V91 métier conservé : 3742 groupes après closures V90+V91
+[OK] Couche de provenance V92 chargée
+[OK] 27 conflits F/NF audités couverts sauf faux positif 1SA–4SA
+[OK] Garde mixte généralisé : 1♥–1SA est bloqué, 1SA–4SA ne l’est pas
+[OK] Mode Chailley seul reste hors garde
+[OK] Le garde survit à la réduction silence adverse en Séq à 4
+[OK] Drury est typé partenariat et reconstruit sur quatre sièges
+[OK] Une vraie intervention reste une route de table
+[OK] Toutes les routes V92 significatives rendues finissent sur notre camp
+[OK] Les 5 routes adverses mono-carton incomplètes sont mises en quarantaine, pas mal attribuées
+[OK] Drury devient atteignable avec les Passe de sièges réels
+[OK] Chemin Jess sur un tour adverse garde une information après clic
+[OK] Route table compressée : le sens final Jess est rendu au bon siège
+[OK] Donneur adverse : la provenance E conserve notre continuation au bon siège
+[OK] Ordre de chargement runtime < V90 < V91 < V92 < hints < app
+[OK] Gros runtimes métier restent bit-identiques à V91

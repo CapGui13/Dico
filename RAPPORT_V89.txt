@@ -1,0 +1,60 @@
+DICTIONNAIRE JESS — V89 SEMANTIC PATH GUARD
+===========================================
+
+BASE
+- V88 PERFORMANCE + SOURCE LIGHTING.
+- jess-runtime.js, external-runtime.js et external-hints.js restent bit-identiques à V88.
+
+1. ANOMALIE FERMÉE
+Cas utilisateur :
+  1SA – 2♥ – 2♠ – 2SA – 3♣
+
+En V88, la couche secondaire Chailley pouvait afficher :
+  « 1SA max, 17–18HL, 2 petits ♠, 5–6♣ ; forcing. »
+
+Le problème n'est PAS l'ouverture de 1SA : elle est bien 15–17 dans Jess.
+La collision se situe au 2SA précédent :
+- Jess rattache ce 2SA à un chemin où le répondant qui transite par 2SA a nécessairement un singleton
+  hors espoir de chelem, puis l'ouvreur poursuit en Baron / conclut à 3SA selon ses tenues ;
+- Chailley définit ici 2SA comme une proposition non forcing avec exactement 5♠ et sans singleton.
+
+La chaîne de cartons est identique, mais le sens du chemin est incompatible. La continuation Chailley ne doit
+pas être greffée à la séquence Jess en mode mixte.
+
+2. CORRECTION V89
+Ajout dans app.js d'un garde de compatibilité sémantique Jess -> Chailley, appliqué :
+- aux significations Chailley affichées ;
+- aux index légers de coloration (external-hints.js consommé sans être modifié) ;
+- aux continuations du runtime externe complet ;
+- aux règles Chailley latentes ;
+- aux labels de branche externe.
+
+Le garde est volontairement conservateur et source-fermé. Deux racines symétriques sont protégées :
+- 1SA – 2♦ – 2♥ – 2SA
+  Jess : relais forcing de manche ; Chailley : proposition NF avec exactement 5♥.
+- 1SA – 2♥ – 2♠ – 2SA
+  Jess : chemin avec singleton / Baron-3SA ; Chailley : proposition avec exactement 5♠ sans singleton.
+
+3. COMPORTEMENT CONSERVÉ
+- En mode « Chailley uniquement », aucune barrière n'est appliquée : la convention Chailley reste consultable pour elle-même.
+- Les références FFB/ClaireBridge ne sont pas supprimées par ce garde Chailley.
+- Le comportement validé juste avant V89 est conservé : après
+    1♣ – 1♦ – 1SA – 2♣
+  les cartons 2♥ / 2♠ peuvent rester éclairés s'ils sont prévus par une branche Jess générique, même si leur sens autonome
+  n'est pas suffisamment documenté à ce palier.
+
+4. RUNTIMES MÉTIER
+Inchangés :
+- jess-runtime.js
+- external-runtime.js
+- external-hints.js
+
+Seuls app.js, index.html, la documentation et les tests V89 changent.
+
+5. TESTS
+- V89 semantic path guard : PASS.
+- V88 source lighting / performance : PASS.
+- V87 semantic merge : PASS.
+- V86 3e couleur forcing : PASS.
+- V84 restart / undo : 10/10.
+- Syntaxe JS : app.js, jess-runtime.js, external-runtime.js, external-hints.js = OK.

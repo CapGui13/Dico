@@ -1,0 +1,589 @@
+{
+  "version": "V87",
+  "mode": "2",
+  "entries_with_document_navigation": 97,
+  "entries": [
+    {
+      "sequence": "1♣ – 1♦ – 2SA – 3♥",
+      "source": "Chailley — S-1T-1K-2SA-corr-2.json",
+      "raw_meaning": "3ème couleur affirmative, avec 4 cartes, enchère naturelle (un fit majeur est possible, mais rarement : voir introduction…). Problème à ♠. Pour la suite, voir les développements après 3♥ de Nord annoncés sur l’enchère de 3♦ de Sud.",
+      "display_meaning": "3ème couleur affirmative, avec 4 cartes, enchère naturelle (un fit majeur est possible, mais rarement: voir introduction…). Problème à ♠."
+    },
+    {
+      "sequence": "1♣ – 1♦ – 3♣ – 3♦",
+      "source": "Chailley — S-1T-1K-3T.json",
+      "raw_meaning": "Enchère forcing (voir introduction). Confirme les beaux ♦ (producteurs de levées). A priori, pas de force en majeure. Au moins 2 cartes à ♣. Exemple : ♠1032 ♥V7 ♦ARV83 ♣107. Nord poursuit :",
+      "display_meaning": "Enchère forcing. Confirme les beaux ♦ (producteurs de levées). A priori, pas de force en majeure. Au moins 2 cartes à ♣. Exemple: ♠1032 ♥V7 ♦ARV83 ♣107. Nord poursuit"
+    },
+    {
+      "sequence": "1♦ – 1♥ – 2♠",
+      "source": "Chailley — S-1K-1C-Q.json",
+      "raw_meaning": "Bicolore économique à saut, 5+♦ et 4 ou 5♠ (mais dans ce cas, 6 cartes à ♦), 20-23HL. Parfois, 3 cartes à ♠, voire 2, sans meilleure enchère, notamment pour précéder un fit à ♥ trop fort (voir introduction). Exemple : ♠A5 ♥ARV5 ♦ARV97 ♣74 → 2♠, forcing, suivi du fit ♥.",
+      "display_meaning": "Bicolore économique à saut, 5+♦ et 4 ou 5♠ (mais dans ce cas, 6 cartes à ♦), 20-23HL. Parfois, 3 cartes à ♠, voire 2, sans meilleure enchère, notamment pour précéder un fit à ♥ trop fort. Exemple: ♠A5 ♥ARV5 ♦ARV97 ♣74 → 2♠, forcing, suivi du fit ♥."
+    },
+    {
+      "sequence": "1♦ – 1♥ – 2♣ – 2♦",
+      "source": "Chailley — S-1K-1C-2T-corr-1.json",
+      "raw_meaning": "Attention : préférence ou vrai fit (voir introduction), avec en général 3+ cartes à ♦, (on vient d’apprendre que l’ouvreur a 5 cartes à ♦) et 6 à 12HLD. Exemples : ♠RV85 ♥D1062 ♦V108 ♣V5 (9HLD) ; ♠A1052 ♥V843 ♦R1052 ♣5 (12HLD)  2♦ seulement (3♦ serait forcing de manche). Attention : ♠A104 ♥D9752 ♦V108 ♣D5  2♦ également (on ne peut répéter ses ♥ avec 5 cartes seulement).",
+      "display_meaning": "Attention: préférence ou vrai fit, avec en général 3+ cartes à ♦, (on vient d’apprendre que l’ouvreur a 5 cartes à ♦) et 6 à 12HLD. Exemples: ♠RV85 ♥D1062 ♦V108 ♣V5 (9HLD); ♠A1052 ♥V843 ♦R1052 ♣5 (12HLD)  2♦ seulement (3♦ serait forcing de manche). Attention: ♠A104 ♥D9752 ♦V108 ♣D5  2♦ également (on ne peut répéter ses ♥ avec 5 cartes seulement)."
+    },
+    {
+      "sequence": "1♦ – 1♥ – 3♦ – 3♥",
+      "source": "Chailley — S-1K-1C-3K.json",
+      "raw_meaning": "Enchère forcing (voir introduction), au moins 7-8HL, avec 6 cartes à ♥. Parfois, 5 cartes très belles suffisent (pour ne pas rater une manche majeure). Parfois même, 4 cartes seulement, avec un problème à ♠ pour jouer SA (attention !). C’est donc une enchère bivalente. Ex. : ♠82 ♥RDV92 ♦D6 ♣V942. Nord poursuit :",
+      "display_meaning": "Enchère forcing, au moins 7-8HL, avec 6 cartes à ♥. Parfois, 5 cartes très belles suffisent (pour ne pas rater une manche majeure). Parfois même, 4 cartes seulement, avec un problème à ♠ pour jouer SA (attention !). C’est donc une enchère bivalente. Ex.: ♠82 ♥RDV92 ♦D6 ♣V942. Nord poursuit"
+    },
+    {
+      "sequence": "1♦ – 1♠ – 3♥",
+      "source": "Chailley — S-1K-1P-Q.json",
+      "raw_meaning": "Super-forcing (= bicolore cher à saut), fitté par 4 cartes à ♠. Indique un résidu à ♥, donc singleton ou chicane ♣, 21+HLD, chelem possible (cf. introduction). Plus fort qu’un splinter (voir plus bas).",
+      "display_meaning": "Super-forcing (= bicolore cher à saut), fitté par 4 cartes à ♠. Indique un résidu à ♥, donc singleton ou chicane ♣, 21+HLD, chelem possible. Plus fort qu’un splinter."
+    },
+    {
+      "sequence": "1♦ – 1♠ – 3SA",
+      "source": "Chailley — S-1K-1P-Q.json",
+      "raw_meaning": "18-19H (19-20HLD), main régulière, fittée par 4 cartes à ♠, vilains ♣ (cf. note d’introduction).",
+      "display_meaning": "18-19H (19-20HLD), main régulière, fittée par 4 cartes à ♠, vilains ♣."
+    },
+    {
+      "sequence": "1♦ – 1♠ – 4♠",
+      "source": "Chailley — S-1K-1P-Q.json",
+      "raw_meaning": "19-21HLD, main sans singleton, mineure d’ouverture exploitable (cf. introduction).",
+      "display_meaning": "19-21HLD, main sans singleton, mineure d’ouverture exploitable."
+    },
+    {
+      "sequence": "1♦ – 1♠ – 1SA – 2♦",
+      "source": "Chailley — S-1K-1P-1SA.json",
+      "raw_meaning": "6 à 10HLD, 4 ou 5 cartes à ♦, exceptionnellement 3. On avait annoncé 1♠ par priorité à la majeure (voir introduction), avec un jeu faible (5 à 10HL). Nord doit passer.",
+      "display_meaning": "6 à 10HLD, 4 ou 5 cartes à ♦, exceptionnellement 3. On avait annoncé 1♠ par priorité à la majeure, avec un jeu faible (5 à 10HL). Nord doit passer."
+    },
+    {
+      "sequence": "1♦ – 1♠ – 1SA – 2♣ – 2♦ – 2SA",
+      "source": "Chailley — S-1K-1P-1SA.json",
+      "raw_meaning": "Le plus souvent 5 cartes à ♠ (voir note de bas de page), honneurs dispersés dans une main 5332, proposition de jouer 3SA si Nord maximum.",
+      "display_meaning": "Le plus souvent 5 cartes à ♠, honneurs dispersés dans une main 5332, proposition de jouer 3SA si Nord maximum."
+    },
+    {
+      "sequence": "1♦ – 1♠ – 2♣ – 2♥ – 2♠ – 3♦",
+      "source": "Chailley — S-1K-1P-2T-corr-1.json",
+      "raw_meaning": "Fit ♦, différé par la 4ème forcing, exprimant donc un désir de chelem, comme 1♦-1♠-2♣-3♦ direct (voir plus bas), mais plus fort, 18+HLD. Ex. : ♠AD94 ♥R8 ♦A954 ♣A95. On part en contrôles.",
+      "display_meaning": "Fit ♦, différé par la 4ème forcing, exprimant donc un désir de chelem, comme 1♦-1♠-2♣-3♦ direct, mais plus fort, 18+HLD. Ex.: ♠AD94 ♥R8 ♦A954 ♣A95. On part en contrôles."
+    },
+    {
+      "sequence": "1♥ – 1♠ – 2♦ – 2SA",
+      "source": "Chailley — S-1C-1P-2K-corr-1.docx.json",
+      "raw_meaning": "(Voir les Cahiers de l’Université du Bridge CUB#02, p 33 et suivantes) : 11-12HL, main régulière, souvent seulement 4 ♠. Bonne tenue ♣ obligatoire (le partenaire est court, et il y aura l’entame à ♣. Dénie 3 cartes à ♥, mais on a le plus souvent 2 cartes. Exemple : ♠RV962 ♥103 ♦D64 ♣AV7  2SA malgré 5 cartes à ♠, non répétables après bicolore économique (il faudrait 6 cartes à ♠). Nord poursuit :",
+      "display_meaning": ": 11-12HL, main régulière, souvent seulement 4 ♠. Bonne tenue ♣ obligatoire (le partenaire est court, et il y aura l’entame à ♣. Dénie 3 cartes à ♥, mais on a le plus souvent 2 cartes. Exemple: ♠RV962 ♥103 ♦D64 ♣AV7  2SA malgré 5 cartes à ♠, non répétables après bicolore économique (il faudrait 6 cartes à ♠). Nord poursuit"
+    },
+    {
+      "sequence": "1♥ – 1♠ – 3♦ – 3♥",
+      "source": "Chailley — S-1C-1P-3K.json",
+      "raw_meaning": "Enchère ambiguë (voir l’introduction) : 1°) 4ème forcing indisponible. Demande au partenaire de nommer les SA avec l’arrêt à ♣, acception prioritaire. Exemple* : ♠RV94 ♥73 ♦R85 ♣8742. 2°) Fit différé par l’enchère d’1♠, donc 12HLD et plus (voir l’introduction). Espoir de chelem. Exemple : ♠D863 ♥AR54 ♦A85 ♣96. 3°) Recherche de fit 5-3 à ♠ (comme toute « 4ème forcing »). Nord poursuit :",
+      "display_meaning": "Enchère ambiguë: 1°) 4ème forcing indisponible. Demande au partenaire de nommer les SA avec l’arrêt à ♣, acception prioritaire. Exemple*: ♠RV94 ♥73 ♦R85 ♣8742. 2°) Fit différé par l’enchère d’1♠, donc 12HLD et plus. Espoir de chelem. Exemple: ♠D863 ♥AR54 ♦A85 ♣96. 3°) Recherche de fit 5-3 à ♠ (comme toute « 4ème forcing »). Nord poursuit"
+    },
+    {
+      "sequence": "1♥ – 1♠ – 3♦ – 4♥",
+      "source": "Chailley — S-1C-1P-3K.json",
+      "raw_meaning": "Normalement, ne peut pas exister, car c’est une enchère faible, et avec un fit ♥ inférieur ou égal à 11HLD, on n’aurait pas dit 1♠ (voir introduction).",
+      "display_meaning": "Normalement, ne peut pas exister, car c’est une enchère faible, et avec un fit ♥ inférieur ou égal à 11HLD, on n’aurait pas dit 1♠."
+    },
+    {
+      "sequence": "1♥ – 1SA – 2♦ – 2♥",
+      "source": "Chailley — S-1C-1SA-2K.json",
+      "raw_meaning": "Main faible avec 2 cartes à ♥, sans fit ♦, maximum 10HL. Décourageant. Exemple : ♠1097 ♥D5 ♦AV ♣D97632 • 2♥ malgré les 6 cartes à ♣, pas assez belles (cf. 3♣).",
+      "display_meaning": "Main faible avec 2 cartes à ♥, sans fit ♦, maximum 10HL. Décourageant. Exemple: ♠1097 ♥D5 ♦AV ♣D97632 • 2♥ malgré les 6 cartes à ♣, pas assez belles."
+    },
+    {
+      "sequence": "1♥ – 2♣ – 3♦",
+      "source": "Chailley — S-1C-2T-Q-corr-1.json",
+      "raw_meaning": "Bicolore économique, à saut malgré le 2 sur 1 (voir plus haut 2♦). Promet 5 cartes à ♦, et peut se faire à partir de 15H (17HL) si les honneurs sont concentrés. Exemple : ♠R6 ♥RDV98 ♦ARD64 ♣8 (on ferait la même enchère de 3♦ avec le ♠R en moins).",
+      "display_meaning": "Bicolore économique, à saut malgré le 2 sur 1. Promet 5 cartes à ♦, et peut se faire à partir de 15H (17HL) si les honneurs sont concentrés. Exemple: ♠R6 ♥RDV98 ♦ARD64 ♣8 (on ferait la même enchère de 3♦ avec le ♠R en moins)."
+    },
+    {
+      "sequence": "1♠ – 2SA",
+      "source": "Chailley — S-1P-Q-corr-4.json",
+      "raw_meaning": "Conventionnel, alerté (voir 2SA fitté) : fitté par 3 cartes exactement (SEF 2012, p. 15), avec 11 ou 12HLD exactement, répartition quelconque, mais plutôt régulière. Ex. : ♠V65 ♥V87 ♦AV643 ♣R4 (12HLD). Avec 3 cartes exactement et 13+HLD, commencer par un fit différé par 2♣/♦. ATTENTION : Le 2SA fitté n’existe pas après une ouverture en 3ème position : voir Drury et inférences.",
+      "display_meaning": "Conventionnel, alerté: fitté par 3 cartes exactement (SEF 2012, p. 15), avec 11 ou 12HLD exactement, répartition quelconque, mais plutôt régulière. Ex.: ♠V65 ♥V87 ♦AV643 ♣R4 (12HLD). Avec 3 cartes exactement et 13+HLD, commencer par un fit différé par 2♣/♦. ATTENTION: Le 2SA fitté n’existe pas après une ouverture en 3ème position: voir Drury et inférences."
+    },
+    {
+      "sequence": "1♠ – 2♣ – 2♥",
+      "source": "Chailley — S-1P-2T-Q-corr-1.json",
+      "raw_meaning": "Bicolore économique illimité (voir redemande à 2♦). Ex : ♠RDV95 ♥AD103 ♦A84 ♣2.",
+      "display_meaning": "Bicolore économique illimité. Ex: ♠RDV95 ♥AD103 ♦A84 ♣2."
+    },
+    {
+      "sequence": "1♠ – 2♣ – 2SA",
+      "source": "Chailley — S-1P-2T-Q-corr-1.json",
+      "raw_meaning": "Classiquement, 15-17 réguliers, avec des arrêts collatéraux (Standard Français) : les développements sont présentés plus loin dans le Dictionnaire. On peut aussi jouer une version non standard (voir notes préliminaires) : mini-maxi, qui implique bien entendu également des arrêts dans les couleurs non nommées (niveau compétition) : ◦ 1°) Soit 15-17H avec 2+ cartes dans la couleur de réponse. ◦ 2°) soit 18-19H avec 3 cartes (avec 2 cartes : 3SA direct) dans la mineure répondue. ◦ 3°) soit 17-20HLD avec un fit 4ème dans la mineure répondue et un jeu semi-régulier 5-4-2-2. ◦ Distinction entre mini et maxi : l’ouvreur en « remet une couche » avec une main maxi. Ex : ♠RV985 ♥R74 ♦AD4 ♣R2 (15-17 avec 2 cartes à ♣), après 3SA du répondant : passe. ♠ADV52 ♥RD ♦RD2 ♣V104 (18-19H, 3 ♣). Dans ce dernier exemple, après la redemande à 2SA et la conclusion à 3SA du répondant : 4SA (on en « remet une couche » avec une main maxi). Avec fit 4ème, ♠RDV85 ♥R7 ♦A4 ♣AD52, après 3SA du répondant : 4♣1.",
+      "display_meaning": "Classiquement, 15-17 réguliers, avec des arrêts collatéraux (Standard Français): les développements sont présentés plus loin dans le Dictionnaire. On peut aussi jouer une version non standard: mini-maxi, qui implique bien entendu également des arrêts dans les couleurs non nommées (niveau compétition): ◦ 1°) Soit 15-17H avec 2+ cartes dans la couleur de réponse. ◦ 2°) soit 18-19H avec 3 cartes (avec 2 cartes: 3SA direct) dans la mineure répondue. ◦ 3°) soit 17-20HLD avec un fit 4ème dans la mineure répondue et un jeu semi-régulier 5-4-2-2. ◦ Distinction entre mini et maxi: l’ouvreur en « remet une couche » avec une main maxi. Ex: ♠RV985 ♥R74 ♦AD4 ♣R2 (15-17 avec 2 cartes à ♣), après 3SA du répondant: passe. ♠ADV52 ♥RD ♦RD2 ♣V104 (18-19H, 3 ♣). Dans ce dernier exemple, après la redemande à 2SA et la conclusion à 3SA du répondant: 4SA (on en « remet une couche » avec une main maxi). Avec fit 4ème, ♠RDV85 ♥R7 ♦A4 ♣AD52, après 3SA du répondant: 4♣1."
+    },
+    {
+      "sequence": "1♠ – 2♦ – 2SA",
+      "source": "Chailley — S-1P-2K-Q.json",
+      "raw_meaning": "Classiquement, 15-17 réguliers, avec des arrêts collatéraux (Standard Français). On peut aussi jouer une version non standard (voir notes préliminaires) : mini-maxi, qui implique bien entendu également des arrêts dans les couleurs non nommées (niveau compétition) : ➢ 1°) Soit 15-17H avec 2+ cartes dans la couleur de réponse (mini), ici ♦. ➢ 2°) soit 18-19H avec 3 cartes (avec 2 cartes : 3SA direct) dans la mineure répondue (♦). ➢ 3°) soit 17-20HLD avec un fit 4ème à ♦ et un jeu semi-régulier 5-4-2-2. ➢ Distinction entre mini et maxi : l’ouvreur en « remet une couche » avec une main maxi. Exemple : ♠RV985 ♥R74 ♦R2 ♣AD4 (15-17 avec 2 cartes à ♦, mini), après 3SA du répondant : passe. Main maxi : ♠ADV52 ♥RD ♦V104 ♣RD2 (18-19H, 3 cartes à ♦). Dans ce dernier exemple, après la redemande à 2SA et la conclusion à 3SA du répondant : 4SA (on en « remet une couche », non forcing, avec une main maxi). Avec fit 4ème, ♠RDV85 ♥R7 ♦AD52 ♣A4, après 3SA du répondant : 4♦1.",
+      "display_meaning": "Classiquement, 15-17 réguliers, avec des arrêts collatéraux (Standard Français). On peut aussi jouer une version non standard: mini-maxi, qui implique bien entendu également des arrêts dans les couleurs non nommées (niveau compétition): ➢ 1°) Soit 15-17H avec 2+ cartes dans la couleur de réponse (mini), ici ♦. ➢ 2°) soit 18-19H avec 3 cartes (avec 2 cartes: 3SA direct) dans la mineure répondue (♦). ➢ 3°) soit 17-20HLD avec un fit 4ème à ♦ et un jeu semi-régulier 5-4-2-2. ➢ Distinction entre mini et maxi: l’ouvreur en « remet une couche » avec une main maxi. Exemple: ♠RV985 ♥R74 ♦R2 ♣AD4 (15-17 avec 2 cartes à ♦, mini), après 3SA du répondant: passe. Main maxi: ♠ADV52 ♥RD ♦V104 ♣RD2 (18-19H, 3 cartes à ♦). Dans ce dernier exemple, après la redemande à 2SA et la conclusion à 3SA du répondant: 4SA (on en « remet une couche », non forcing, avec une main maxi). Avec fit 4ème, ♠RDV85 ♥R7 ♦AD52 ♣A4, après 3SA du répondant: 4♦1."
+    },
+    {
+      "sequence": "1♠ – 2♥ – 2SA",
+      "source": "Chailley — S-1P-2C-Q.json",
+      "raw_meaning": "Classiquement, 15-17 réguliers (5332), avec des arrêts collatéraux (Standard Français). On peut aussi jouer une version non standard (voir notes préliminaires) : mini-maxi (15-17H ou 18-19H : alerter), qui implique bien entendu également des arrêts dans les couleurs non nommées (niveau compétition). Dans tous les cas, on possède 2 cartes à ♥, et 3 cartes dans chaque mineure (avec arrêts). Si l’on est maximum (18-19H) on en « remettra une couche ». Remarque : avec 18-19H, le SEF (2012, p.21) annonce directement 3SA.",
+      "display_meaning": "Classiquement, 15-17 réguliers (5332), avec des arrêts collatéraux (Standard Français). On peut aussi jouer une version non standard: mini-maxi (15-17H ou 18-19H: alerter), qui implique bien entendu également des arrêts dans les couleurs non nommées (niveau compétition). Dans tous les cas, on possède 2 cartes à ♥, et 3 cartes dans chaque mineure (avec arrêts). Si l’on est maximum (18-19H) on en « remettra une couche ». Remarque: avec 18-19H, le SEF (2012, p.21) annonce directement 3SA."
+    },
+    {
+      "sequence": "1SA – 2♣",
+      "source": "Chailley — S-1SA-Q-corr-1.json",
+      "raw_meaning": "Stayman (voir introduction) : 1°) Avec une (ou deux) majeures 4ème exactement, main quelconque par ailleurs, 8HL et plus. Exemple : ♠A932 ♥RD74 ♦52 ♣874. 2°) Avec une majeure 5ème et 7- 8HL et une main irrégulière (avec 0 à 6HL ou 9HL et plus : Texas). Ex. : ♠9 ♥DV864 ♦A32 ♣9543 • 2♣.",
+      "display_meaning": "Stayman: 1°) Avec une (ou deux) majeures 4ème exactement, main quelconque par ailleurs, 8HL et plus. Exemple: ♠A932 ♥RD74 ♦52 ♣874. 2°) Avec une majeure 5ème et 7- 8HL et une main irrégulière (avec 0 à 6HL ou 9HL et plus: Texas). Ex.: ♠9 ♥DV864 ♦A32 ♣9543 • 2♣."
+    },
+    {
+      "sequence": "1SA – 3♣",
+      "source": "Chailley — S-1SA-Q-corr-1.json",
+      "raw_meaning": "Texas ♦. 3 mains possibles (voir : 2♠).",
+      "display_meaning": "Texas ♦. 3 mains possibles."
+    },
+    {
+      "sequence": "1SA – 2♣ – 2♦ – Passe",
+      "source": "Chailley — S-1SA-2T-2K.json",
+      "raw_meaning": "En principe, n’existe pas. Cependant (voir Bridgerama n°414, novembre 2015, Courrier des lecteurs, p. 19), il peut parfois être habile de faire un Stayman avec une main très faible courte à ♣, du genre ♠752 ♥V1075 ♦109542 ♣8, avec l’intention de passer sur la réponse de 2♦, 2♥ ou 2♠. (on prend le risque d’une réponse malheureuse à 2SA…). Le contrat sera sûrement meilleur que 1SA.",
+      "display_meaning": "En principe, n’existe pas. Cependant, il peut parfois être habile de faire un Stayman avec une main très faible courte à ♣, du genre ♠752 ♥V1075 ♦109542 ♣8, avec l’intention de passer sur la réponse de 2♦, 2♥ ou 2♠. (on prend le risque d’une réponse malheureuse à 2SA…). Le contrat sera sûrement meilleur que 1SA."
+    },
+    {
+      "sequence": "1SA – 2♣ – 2♥ – 3♣",
+      "source": "Chailley — S-1SA-2T-2C-corr-1.json",
+      "raw_meaning": "9HL et plus, 5 cartes à ♣, et 4 ♠. Pas 4 cartes à ♥ (voir remarque en introduction). Singleton fréquent. Exemple : ♠R985 ♥R32 ♦9 ♣R10965. Nord tient compte d’un singleton probable :",
+      "display_meaning": "9HL et plus, 5 cartes à ♣, et 4 ♠. Pas 4 cartes à ♥. Singleton fréquent. Exemple: ♠R985 ♥R32 ♦9 ♣R10965. Nord tient compte d’un singleton probable"
+    },
+    {
+      "sequence": "1SA – 2♣ – 2♥ – 3♦",
+      "source": "Chailley — S-1SA-2T-2C-corr-1.json",
+      "raw_meaning": "9HL et plus, 5 cartes à ♦, et 4 ♠. Pas 4 cartes à ♥ (voir remarque en introduction). Singleton fréquent. Exemple : ♠R985 ♥R32 ♦R10965 ♣9. Nord tient compte d’un singleton probable :",
+      "display_meaning": "9HL et plus, 5 cartes à ♦, et 4 ♠. Pas 4 cartes à ♥. Singleton fréquent. Exemple: ♠R985 ♥R32 ♦R10965 ♣9. Nord tient compte d’un singleton probable"
+    },
+    {
+      "sequence": "1SA – 2♣ – 2♥ – 4♠",
+      "source": "Chailley — S-1SA-2T-2C-corr-1.json",
+      "raw_meaning": "Dans le même esprit, splinter approuvant les ♥ (fit 4ème), dans une main de chelem (17+HLD). Ici, plutôt enchère de rencontre avec 5 ♠ (voire seulement 4), et 4 ♥ (voir avec partenaire).",
+      "display_meaning": "Dans le même esprit, splinter approuvant les ♥ (fit 4ème), dans une main de chelem (17+HLD). Ici, plutôt enchère de rencontre avec 5 ♠ (voire seulement 4), et 4 ♥."
+    },
+    {
+      "sequence": "1SA – 2♣ – 2♠ – 3♣",
+      "source": "Chailley — S-1SA-2T-2P.json",
+      "raw_meaning": "9HL et plus, 5 cartes à ♣, et 4 ♥. Pas 4 cartes à ♠ (voir remarque en introduction). Singleton fréquent. Exemple : ♠R32 ♥R985 ♦9 ♣R10965. Nord tient compte d’un singleton probable :",
+      "display_meaning": "9HL et plus, 5 cartes à ♣, et 4 ♥. Pas 4 cartes à ♠. Singleton fréquent. Exemple: ♠R32 ♥R985 ♦9 ♣R10965. Nord tient compte d’un singleton probable"
+    },
+    {
+      "sequence": "1SA – 2♣ – 2♠ – 3♦",
+      "source": "Chailley — S-1SA-2T-2P.json",
+      "raw_meaning": "9HL et plus, 5 cartes à ♦, et 4 ♥. Pas 4 cartes à ♠ (voir remarque en introduction). Singleton fréquent. Exemple : ♠R32 ♥R985 ♦R10965 ♣9. Nord tient compte d’un singleton probable :",
+      "display_meaning": "9HL et plus, 5 cartes à ♦, et 4 ♥. Pas 4 cartes à ♠. Singleton fréquent. Exemple: ♠R32 ♥R985 ♦R10965 ♣9. Nord tient compte d’un singleton probable"
+    },
+    {
+      "sequence": "1SA – 2♣ – 2♠ – 4♥",
+      "source": "Chailley — S-1SA-2T-2P.json",
+      "raw_meaning": "Dans le même esprit, splinter approuvant les ♠ (fit 4ème), dans une main de chelem (17+HLD). Ici, plutôt enchère de rencontre avec 5 ♥ (voire seulement 4), et 4 ♠ (voir avec partenaire).",
+      "display_meaning": "Dans le même esprit, splinter approuvant les ♠ (fit 4ème), dans une main de chelem (17+HLD). Ici, plutôt enchère de rencontre avec 5 ♥ (voire seulement 4), et 4 ♠."
+    },
+    {
+      "sequence": "1SA – 2♦ – 2♥ – 2♠",
+      "source": "Chailley — S-1SA-2K-2C-corr-4.json",
+      "raw_meaning": "Exactement 6-7H, 10-11HLD (voir introduction), espoir de manche, avec classiquement un bicolore 5+♥-5+♠. Exemple (M. Lebel, La nouvelle super Majeure 5ème) : ♠DV873 ♥R9852 ♦104 ♣3. Aujourd’hui, convention A. Lévy 2023 : bicolore 5+♥-5+x (♣/♦/♠). Enchère forcing. Nord poursuit :",
+      "display_meaning": "Exactement 6-7H, 10-11HLD, espoir de manche, avec classiquement un bicolore 5+♥-5+♠. Exemple (M. Lebel, La nouvelle super Majeure 5ème): ♠DV873 ♥R9852 ♦104 ♣3. Aujourd’hui, convention A. Lévy 2023: bicolore 5+♥-5+x (♣/♦/♠). Enchère forcing. Nord poursuit"
+    },
+    {
+      "sequence": "1SA – 2♥ – 2♠ – 3♥",
+      "source": "Chailley — S-1SA-2C-2P-corr-1.json",
+      "raw_meaning": "Bicolore fort 5-5 majeur (voir introduction), avec 13+H (18+HLD), espoir de chelem.",
+      "display_meaning": "Bicolore fort 5-5 majeur, avec 13+H (18+HLD), espoir de chelem."
+    },
+    {
+      "sequence": "2♣ – 2♦ – 2SA",
+      "source": "Chailley — S-2T-2K-Q-corr-1.json",
+      "raw_meaning": "Super ouverture de 2SA, avec 22-23HL, main régulière (ou semi-régulière), avec parfois une majeure 5ème (mais insuffisamment belle pour 2♥/♠). Exemple : ♠R10962 ♥AR3 ♦AD5 ♣AV. Mineure 6ème possible également. Exemple (M. Bessis) : ♠A2 ♥RD5 ♦AV9765 ♣AD. Exceptionnellement, un honneur sec (voir introduction).",
+      "display_meaning": "Super ouverture de 2SA, avec 22-23HL, main régulière (ou semi-régulière), avec parfois une majeure 5ème (mais insuffisamment belle pour 2♥/♠). Exemple: ♠R10962 ♥AR3 ♦AD5 ♣AV. Mineure 6ème possible également. Exemple (M. Bessis): ♠A2 ♥RD5 ♦AV9765 ♣AD. Exceptionnellement, un honneur sec."
+    },
+    {
+      "sequence": "2♦ – 2SA – 3SA",
+      "source": "Chailley — S-2K-2SA-Q.json",
+      "raw_meaning": "Enchère naturelle, 24-25 points HL dans un jeu régulier ou semi-régulier (cf. cours Ouverture de 2♦ FM, fin). L’ouvreur peut être obligé ici de redemander 3SA avec des mains irrégulières, notamment 4441 ou certaines mains 5431. Attention : cette enchère est FORCING jusqu’à 4SA. 4♣ = Stayman, Texas. Les enchères sont les mêmes que sur l'ouverture de 2SA, décalées d'un niveau. Exemple : ♠AD8 ♥ARDV ♦R108 ♣AV8 • 3SA.",
+      "display_meaning": "Enchère naturelle, 24-25 points HL dans un jeu régulier ou semi-régulier. L’ouvreur peut être obligé ici de redemander 3SA avec des mains irrégulières, notamment 4441 ou certaines mains 5431. Attention: cette enchère est FORCING jusqu’à 4SA. 4♣ = Stayman, Texas. Les enchères sont les mêmes que sur l'ouverture de 2SA, décalées d'un niveau. Exemple: ♠AD8 ♥ARDV ♦R108 ♣AV8 • 3SA."
+    },
+    {
+      "sequence": "2♦ – 3♣ – 3SA",
+      "source": "Chailley — S-2K-3T-Q.json",
+      "raw_meaning": "Enchère naturelle, 24-25 points HL dans un jeu régulier ou semi-régulier (cf. cours Ouverture de 2♦ FM, fin). Nord-capitaine peut passer avec l'♣A blanc et une main sans aucune plus-value ou une moins-value (4333 : cf. 4SA). 4♣ est un Stayman, et on joue Texas. Les enchères sont les mêmes que sur l'ouverture de 2SA, mais décalées d'un niveau.",
+      "display_meaning": "Enchère naturelle, 24-25 points HL dans un jeu régulier ou semi-régulier. Nord-capitaine peut passer avec l'♣A blanc et une main sans aucune plus-value ou une moins-value (4333: cf. 4SA). 4♣ est un Stayman, et on joue Texas. Les enchères sont les mêmes que sur l'ouverture de 2SA, mais décalées d'un niveau."
+    },
+    {
+      "sequence": "2♦ – 3♣ – 5SA",
+      "source": "Chailley — S-2K-3T-Q.json",
+      "raw_meaning": "Enchère naturelle, 28-29 points HL dans un jeu régulier ou semi-régulier. Enchère quasiment forcing de chelem (cf. cours Ouverture de 2♦ FM, fin). Nord-capitaine additionne, pourrait passer avec l'♣A blanc et une main sans aucune plus-value ou une moins-value (4333 : cf. 4SA). En fait, 6SA ou 7SA (ou couleur).",
+      "display_meaning": "Enchère naturelle, 28-29 points HL dans un jeu régulier ou semi-régulier. Enchère quasiment forcing de chelem. Nord-capitaine additionne, pourrait passer avec l'♣A blanc et une main sans aucune plus-value ou une moins-value (4333: cf. 4SA). En fait, 6SA ou 7SA (ou couleur)."
+    },
+    {
+      "sequence": "2♦ – 3♦ – 3SA",
+      "source": "Chailley — S-2K-3K-Q.json",
+      "raw_meaning": "Enchère naturelle, 24-25 points HL dans un jeu régulier ou semi-régulier (cf. cours Ouverture de 2 ♦ FM, fin). Nord-capitaine peut passer avec l'♦A blanc et une main sans aucune plus-value ou une moins-value (4333 : cf. 4SA). 4♣ est un Stayman, et on joue Texas. Les enchères sont les mêmes que sur l'ouverture de 2SA, mais décalées d'un niveau.",
+      "display_meaning": "Enchère naturelle, 24-25 points HL dans un jeu régulier ou semi-régulier. Nord-capitaine peut passer avec l'♦A blanc et une main sans aucune plus-value ou une moins-value (4333: cf. 4SA). 4♣ est un Stayman, et on joue Texas. Les enchères sont les mêmes que sur l'ouverture de 2SA, mais décalées d'un niveau."
+    },
+    {
+      "sequence": "2♦ – 3♦ – 5SA",
+      "source": "Chailley — S-2K-3K-Q.json",
+      "raw_meaning": "Enchère naturelle, 28-29 points HL dans un jeu régulier ou semi-régulier. Enchère quasiment forcing de chelem (cf. cours Ouverture de 2 ♦ FM, fin). Nord-capitaine additionne, pourrait passer avec l'♦A blanc et une main sans aucune plus-value ou une moins-value (4333 : cf. 4SA). En fait, 6SA ou 7SA (ou couleur).",
+      "display_meaning": "Enchère naturelle, 28-29 points HL dans un jeu régulier ou semi-régulier. Enchère quasiment forcing de chelem. Nord-capitaine additionne, pourrait passer avec l'♦A blanc et une main sans aucune plus-value ou une moins-value (4333: cf. 4SA). En fait, 6SA ou 7SA (ou couleur)."
+    },
+    {
+      "sequence": "2♥ – 2♠",
+      "source": "Chailley — S-2C-Q-corr-3.json",
+      "raw_meaning": "Couleur très solide, 5ème au moins, recherche de fit 5-3 (l’ouvreur peut avoir 3 cartes à ♠). Avec un misfit ♥ (une seule carte ou chicane), exige 17HL ou plus. Avec 2 cartes à ♥, 15HL suffisent. • 2SA*1 F Attention : convention, demandant renseignements supplémentaires, « 2SA relais », toujours fitté (2 ou 3+ cartes). Aucun renseignement sur la distribution, qui est quelconque, avec 15HLD et plus (SEF). On peut aussi utiliser ce 2SA-relais pour exprimer des mains limites 14 à 16HLD exactement (attention, convention hors SEF), à titre d’exploration pour la manche ou le chelem (voir fiche 2♥-2SA-?). 2 cas : o 3 atouts, de 14 beaux HLD (donc 12H), à 16 vilains HLD (donc 14H). o 2 atouts, de 14 beaux HLD (donc 14H), à 16 vilains HLD (donc 16H).",
+      "display_meaning": "Couleur très solide, 5ème au moins, recherche de fit 5-3 (l’ouvreur peut avoir 3 cartes à ♠). Avec un misfit ♥ (une seule carte ou chicane), exige 17HL ou plus. Avec 2 cartes à ♥, 15HL suffisent. • 2SA*1 F Attention: convention, demandant renseignements supplémentaires, « 2SA relais », toujours fitté (2 ou 3+ cartes). Aucun renseignement sur la distribution, qui est quelconque, avec 15HLD et plus (SEF). On peut aussi utiliser ce 2SA-relais pour exprimer des mains limites 14 à 16HLD exactement (attention, convention hors SEF), à titre d’exploration pour la manche ou le chelem. 2 cas: o 3 atouts, de 14 beaux HLD (donc 12H), à 16 vilains HLD (donc 14H). o 2 atouts, de 14 beaux HLD (donc 14H), à 16 vilains HLD (donc 16H)."
+    },
+    {
+      "sequence": "2♥ – 2SA – 3♦",
+      "source": "Chailley — S-2C-2SA-Q.json",
+      "raw_meaning": "A partir de 11HLD, indique une Force (au moins le Roi). Un singleton sera nommé plus tard, au niveau de 4 (sur la redemande du répondant à 3SA). Pour la suite, voir ci-dessus 3♣.",
+      "display_meaning": "A partir de 11HLD, indique une Force (au moins le Roi). Un singleton sera nommé plus tard, au niveau de 4 (sur la redemande du répondant à 3SA)."
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♦",
+      "source": "Chailley — S-2P-2SA-Q-corr-1.json",
+      "raw_meaning": "A partir de 11HLD, indique une force (au moins le Roi). Un singleton sera nommé plus tard, au niveau de 4 (sur la redemande du répondant à 3SA). Pour la suite, voir ci-dessus 3♣.",
+      "display_meaning": "A partir de 11HLD, indique une force (au moins le Roi). Un singleton sera nommé plus tard, au niveau de 4 (sur la redemande du répondant à 3SA)."
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♦",
+      "source": "Chailley — S-2P-2SA-Q.json",
+      "raw_meaning": "A partir de 11HLD, indique une force (au moins le Roi). Un singleton sera nommé plus tard, au niveau de 4 (sur la redemande du répondant à 3SA). Pour la suite, voir ci-dessus 3♣.",
+      "display_meaning": "A partir de 11HLD, indique une force (au moins le Roi). Un singleton sera nommé plus tard, au niveau de 4 (sur la redemande du répondant à 3SA)."
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♥",
+      "source": "Chailley — S-2P-2SA-Q-corr-1.json",
+      "raw_meaning": "A partir de 11HLD, indique une force (au moins le Roi). Un singleton sera nommé plus tard, au niveau de 4 (sur la redemande du répondant à 3SA). Exemple : ♠AD8764 ♥R7 ♦8764 ♣9. Pour la suite, cf. 3♣.",
+      "display_meaning": "A partir de 11HLD, indique une force (au moins le Roi). Un singleton sera nommé plus tard, au niveau de 4 (sur la redemande du répondant à 3SA). Exemple: ♠AD8764 ♥R7 ♦8764 ♣9."
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♥",
+      "source": "Chailley — S-2P-2SA-Q.json",
+      "raw_meaning": "A partir de 11HLD, indique une force (au moins le Roi). Un singleton sera nommé plus tard, au niveau de 4 (sur la redemande du répondant à 3SA). Pour la suite, voir ci-dessus 3♣.",
+      "display_meaning": "A partir de 11HLD, indique une force (au moins le Roi). Un singleton sera nommé plus tard, au niveau de 4 (sur la redemande du répondant à 3SA)."
+    },
+    {
+      "sequence": "2SA – Passe",
+      "source": "Chailley — S-2SA-Q-corr-2.json",
+      "raw_meaning": "0-4HL, pas de majeure 5ème, ni mineure 7ème. Majeure 5ème possible en cas de « Texas modulé », main trop faible, exemple* : ♠D8762 ♥987 ♦V943 ♣5. Voir plus bas, et les fiches correspondantes.",
+      "display_meaning": "0-4HL, pas de majeure 5ème, ni mineure 7ème. Majeure 5ème possible en cas de « Texas modulé », main trop faible, exemple*: ♠D8762 ♥987 ♦V943 ♣5."
+    },
+    {
+      "sequence": "2SA – 3♣",
+      "source": "Chailley — S-2SA-Q-corr-2.json",
+      "raw_meaning": "Stayman (voir introduction). Majeure exactement 4ème, 4HL minimum.",
+      "display_meaning": "Stayman. Majeure exactement 4ème, 4HL minimum."
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♣ – 2♦",
+      "source": "Chailley — S-1T-1C-2T-corr-3.json",
+      "raw_meaning": "Conventionnel : 3ème couleur forcing, avec ou sans ♦, avec 10H minimum. N’est pas autoforcing. Voir les développements page suivante : 1♣-1♥-2♣-2♦-?.",
+      "display_meaning": "Conventionnel: 3ème couleur forcing, avec ou sans ♦, avec 10H minimum. N’est pas autoforcing."
+    },
+    {
+      "sequence": "1♣ – 1♥ – 2♦ – 2♠",
+      "source": "Chailley — S-1T-1C-2K-corr-1.json",
+      "raw_meaning": "4ème couleur, forcing mais modérateur (voir introduction). Remplace le 2SA « coup de frein » (cf. introduction). 6 ou 7HL. Main faible, demande à l’ouvreur de revenir à ♣. Ou bien main cherchant à jouer SA. Dans ce dernier cas, on reparlera sur 3♣ ou 2SA (non forcing jusqu’à 3♥). Nord :",
+      "display_meaning": "4ème couleur, forcing mais modérateur. Remplace le 2SA « coup de frein ». 6 ou 7HL. Main faible, demande à l’ouvreur de revenir à ♣. Ou bien main cherchant à jouer SA. Dans ce dernier cas, on reparlera sur 3♣ ou 2SA (non forcing jusqu’à 3♥)."
+    },
+    {
+      "sequence": "1♣ – 1♥ – 3♣ – 3♦",
+      "source": "Chailley — S-1T-1C-3T.json",
+      "raw_meaning": "Enchère forcing (voir introduction). Force à ♦, avec 3 ou 4 cartes, cherche à s’orienter vers 3SA. Problème à ♠ possible. Au moins 2 cartes à ♣. Exemple : ♠1032 ♥V1097 ♦AR83 ♣107. Nord poursuit :",
+      "display_meaning": "Enchère forcing. Force à ♦, avec 3 ou 4 cartes, cherche à s’orienter vers 3SA. Problème à ♠ possible. Au moins 2 cartes à ♣. Exemple: ♠1032 ♥V1097 ♦AR83 ♣107. Nord poursuit"
+    },
+    {
+      "sequence": "1♣ – 1♥ – 3♣ – 3♥",
+      "source": "Chailley — S-1T-1C-3T.json",
+      "raw_meaning": "Enchère forcing (voir introduction), au moins 7-8HL, avec 6 cartes à ♥. Nord poursuit :",
+      "display_meaning": "Enchère forcing, au moins 7-8HL, avec 6 cartes à ♥. Nord poursuit"
+    },
+    {
+      "sequence": "1♣ – 1♠ – 3♣",
+      "source": "Chailley — S-1T-1P-Q.json",
+      "raw_meaning": "17-19HLD, 6 cartes au moins à ♣, de très bonne qualité. • 3♦* FM Super-forcing (= bicolore cher à saut), fitté par 4 cartes à ♠. Indique un résidu à ♦, donc singleton ou chicane ♥, 21+HLD, chelem possible (cf. introduction). • 3♥* FM Super-forcing (= bicolore cher à saut), fitté par 4 cartes à ♠. Indique un résidu à ♥, donc singleton ou chicane ♦, 21+HLD, chelem possible (cf. introduction).",
+      "display_meaning": "17-19HLD, 6 cartes au moins à ♣, de très bonne qualité. • 3♦* FM Super-forcing (= bicolore cher à saut), fitté par 4 cartes à ♠. Indique un résidu à ♦, donc singleton ou chicane ♥, 21+HLD, chelem possible. • 3♥* FM Super-forcing (= bicolore cher à saut), fitté par 4 cartes à ♠. Indique un résidu à ♥, donc singleton ou chicane ♦, 21+HLD, chelem possible."
+    },
+    {
+      "sequence": "1♣ – 1♠ – 3SA",
+      "source": "Chailley — S-1T-1P-Q.json",
+      "raw_meaning": "18-19H, main régulière, fittée par 4 cartes à ♠, vilains ♣ (cf. note d’introduction). • 4♣* FM Rencontre, fitté par 4 cartes au moins à ♠, confirme la couleur longue et utilisable à ♣ (5 très belles cartes ou 6 belles), 18 à 23HLD (5-5 possible, avec ouverture d’1♣ classique sur jeu fort)2. • 4♦* FM Splinter, avec courte à ♦ et fit au moins 4ème à ♠. Main de manche, 18 à 20HLD max. • 4♥* FM Splinter, avec courte à ♥ et fit au moins 4ème à ♠. Main de manche, 18 à 20HLD max.",
+      "display_meaning": "18-19H, main régulière, fittée par 4 cartes à ♠, vilains ♣. • 4♣* FM Rencontre, fitté par 4 cartes au moins à ♠, confirme la couleur longue et utilisable à ♣ (5 très belles cartes ou 6 belles), 18 à 23HLD (5-5 possible, avec ouverture d’1♣ classique sur jeu fort)2. • 4♦* FM Splinter, avec courte à ♦ et fit au moins 4ème à ♠. Main de manche, 18 à 20HLD max. • 4♥* FM Splinter, avec courte à ♥ et fit au moins 4ème à ♠. Main de manche, 18 à 20HLD max."
+    },
+    {
+      "sequence": "1♣ – 1♠ – 4♠",
+      "source": "Chailley — S-1T-1P-Q.json",
+      "raw_meaning": "19-21HLD, main sans singleton, mineure d’ouverture exploitable (cf. introduction).",
+      "display_meaning": "19-21HLD, main sans singleton, mineure d’ouverture exploitable."
+    },
+    {
+      "sequence": "1♣ – 1♠ – 2♣ – 2♦",
+      "source": "Chailley — S-1T-1P-2T-corr-4.json",
+      "raw_meaning": "Conventionnel : 3ème couleur forcing, avec ou sans ♦, avec 10H minimum. N’est pas autoforcing. Voir les développements page suivante : 1♣-1♠-2♣-2♦-?.",
+      "display_meaning": "Conventionnel: 3ème couleur forcing, avec ou sans ♦, avec 10H minimum. N’est pas autoforcing."
+    },
+    {
+      "sequence": "1♣ – 1♠ – 3♣ – 3♦",
+      "source": "Chailley — S-1T-1P-3T.json",
+      "raw_meaning": "Enchère forcing (voir introduction). 3ème couleur affirmative. Force à ♦, avec 3 ou 4 cartes, cherche à s’orienter vers 3SA. Problème à ♥ possible. Peut être aussi une recherche de fit à ♠. Au moins 2 cartes à ♣. Exemple : ♠AD54 ♥V74 ♦AV10 ♣853. Nord poursuit :",
+      "display_meaning": "Enchère forcing. 3ème couleur affirmative. Force à ♦, avec 3 ou 4 cartes, cherche à s’orienter vers 3SA. Problème à ♥ possible. Peut être aussi une recherche de fit à ♠. Au moins 2 cartes à ♣. Exemple: ♠AD54 ♥V74 ♦AV10 ♣853. Nord poursuit"
+    },
+    {
+      "sequence": "1♣ – 1♠ – 3♣ – 3♠",
+      "source": "Chailley — S-1T-1P-3T.json",
+      "raw_meaning": "Enchère forcing (voir introduction), au moins 7-8HL, avec 6 cartes (ou 5 belles) à ♠. Nord poursuit les enchères :",
+      "display_meaning": "Enchère forcing, au moins 7-8HL, avec 6 cartes (ou 5 belles) à ♠. Nord poursuit les enchères"
+    },
+    {
+      "sequence": "1♦ – 1SA – 2♠",
+      "source": "Chailley — S-1K-1SA-Q-corr-1.json",
+      "raw_meaning": "18HL et plus (bicolore cher), 4 cartes à ♠ ou faux bicolore (voir 2♥). Forcing un tour.",
+      "display_meaning": "18HL et plus (bicolore cher), 4 cartes à ♠ ou faux bicolore. Forcing un tour."
+    },
+    {
+      "sequence": "1♦ – 1SA – 3SA",
+      "source": "Chailley — S-1K-1SA-Q-corr-1.json",
+      "raw_meaning": "Main régulière ou irrégulière avec courte à ♣ (cf. 2SA), 18-19H.",
+      "display_meaning": "Main régulière ou irrégulière avec courte à ♣, 18-19H."
+    },
+    {
+      "sequence": "1♦ – 2♣ – 2SA",
+      "source": "Chailley — S-1K-2T-Q-corr-3.json",
+      "raw_meaning": "Variante 1: 1ère version : 12-14H. Attention : FM. Donc, les deux majeures sont tenues (voir introduction). Avec Valet 2nd, enchère interdite. Avec V 3ème et bonne tenue dans l’autre majeure, à la rigueur. Avec 5 cartes à ♦, préférer 2♦. Autorisé avec 4-4-4-1 de 12 à 15H. | Variante 2: 2ème version : mini-maxi, soit 12-14, soit 18-19H. Avec 18-19H, l’ouvreur reprend la main sur toute autre enchère que 3SA. Si le partenaire dit 3SA : ◦ 4SA sans honneur 3ème à ♣. ◦ 4♣ avec honneur 3ème à ♣, suggérant recherche de chelem à ♣.",
+      "display_meaning": "Variante 1: 1ère version: 12-14H. Attention: FM. Donc, les deux majeures sont tenues. Avec Valet 2nd, enchère interdite. Avec V 3ème et bonne tenue dans l’autre majeure, à la rigueur. Avec 5 cartes à ♦, préférer 2♦. Autorisé avec 4-4-4-1 de 12 à 15H. | Variante 2: 2ème version: mini-maxi, soit 12-14, soit 18-19H. Avec 18-19H, l’ouvreur reprend la main sur toute autre enchère que 3SA. Si le partenaire dit 3SA: ◦ 4SA sans honneur 3ème à ♣. ◦ 4♣ avec honneur 3ème à ♣, suggérant recherche de chelem à ♣."
+    },
+    {
+      "sequence": "1♦ – 1♥ – 2♣ – 2♠ – 2SA – 3♦",
+      "source": "Chailley — S-1K-1C-2T-corr-1.json",
+      "raw_meaning": "Fit ♦, différé par 4ème forcing, exprimant donc un désir de chelem, comme 1♦- 1♥-2♣-3♦ direct (voir plus bas), mais avec une main plus régulière, 18+HLD. Exemple : ♠A5 ♥AD94 ♦R862 ♣R95. On part en contrôles.",
+      "display_meaning": "Fit ♦, différé par 4ème forcing, exprimant donc un désir de chelem, comme 1♦- 1♥-2♣-3♦ direct, mais avec une main plus régulière, 18+HLD. Exemple: ♠A5 ♥AD94 ♦R862 ♣R95. On part en contrôles."
+    },
+    {
+      "sequence": "1♦ – 1♥ – 2♣ – 2♠ – 3♣ – 3♦",
+      "source": "Chailley — S-1K-1C-2T-corr-1.json",
+      "raw_meaning": "Fit ♦, différé par 4ème forcing, exprimant donc un désir de chelem, comme 1♦- 1♥-2♣-3♦ direct (voir plus bas), mais plus régulier, 18+HLD. Ex. : ♠A5 ♥AD94 ♦R862 ♣R95. On part en contrôles.",
+      "display_meaning": "Fit ♦, différé par 4ème forcing, exprimant donc un désir de chelem, comme 1♦- 1♥-2♣-3♦ direct, mais plus régulier, 18+HLD. Ex.: ♠A5 ♥AD94 ♦R862 ♣R95. On part en contrôles."
+    },
+    {
+      "sequence": "1♠ – 2SA – 3♥ – 4♣",
+      "source": "Chailley — S-1P-2SA-Q.json",
+      "raw_meaning": "Contrôle ♣ par un honneur, très rarement par un singleton (voir introduction). Maximum 3 cartes à ♥.",
+      "display_meaning": "Contrôle ♣ par un honneur, très rarement par un singleton. Maximum 3 cartes à ♥."
+    },
+    {
+      "sequence": "1♠ – 4♠ – 4SA",
+      "source": "Chailley — S-1P-4P-Q.json",
+      "raw_meaning": "Blackwood ordinaire (voir introduction). Exemple : ♠RV1064 ♥ARD72 ♦A2 ♣8.",
+      "display_meaning": "Blackwood ordinaire. Exemple: ♠RV1064 ♥ARD72 ♦A2 ♣8."
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♣ – 3SA – 4♠",
+      "source": "Chailley — S-2P-2SA-Q-corr-1.json",
+      "raw_meaning": "Pas de singleton. → 4SA de Nord est maintenant un Blackwood (voir les réponses dans la fiche 2♥- ?).",
+      "display_meaning": "Pas de singleton. → 4SA de Nord est maintenant un Blackwood."
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♣ – 3SA – 4♠",
+      "source": "Chailley — S-2P-2SA-Q.json",
+      "raw_meaning": "Pas de singleton. • 4SA de Nord est maintenant un Blackwood (voir les réponses dans la fiche 2♥- ?).",
+      "display_meaning": "Pas de singleton. • 4SA de Nord est maintenant un Blackwood."
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♠ – 4♠",
+      "source": "Chailley — S-2P-2SA-Q-corr-1.json",
+      "raw_meaning": "Pour les jouer tout de même, malgré ouverture minimale. ◦ 4SA Blackwood à l’atout ♠ (voir les réponses dans la fiche 2♥- ?).",
+      "display_meaning": "Pour les jouer tout de même, malgré ouverture minimale. ◦ 4SA Blackwood à l’atout ♠."
+    },
+    {
+      "sequence": "2♠ – 2SA – 3♠ – 4♠",
+      "source": "Chailley — S-2P-2SA-Q.json",
+      "raw_meaning": "Pour les jouer tout de même, malgré ouverture minimale. ◦ 4SA Blackwood à l’atout ♠ (voir les réponses dans la fiche 2♥- ?).",
+      "display_meaning": "Pour les jouer tout de même, malgré ouverture minimale. ◦ 4SA Blackwood à l’atout ♠."
+    },
+    {
+      "sequence": "2♣ – 2♦ – 2SA – 3♣",
+      "source": "Chailley — S-2T-2K-2SA.json",
+      "raw_meaning": "Stayman (voir introduction). Majeure exactement 4ème, 2 beaux points (avec un singleton ou une main 5-4) sont un minimum. Exemple : ♠8652 ♥7 ♦D1084 ♣10963.",
+      "display_meaning": "Stayman. Majeure exactement 4ème, 2 beaux points (avec un singleton ou une main 5-4) sont un minimum. Exemple: ♠8652 ♥7 ♦D1084 ♣10963."
+    },
+    {
+      "sequence": "1SA – 2♣ – 2♥ – 4♣",
+      "source": "Chailley — S-1SA-2T-2C-corr-1.json",
+      "raw_meaning": "Classiquement, splinter approuvant les ♥ (fit 4ème), dans une main de chelem (17+HLD), ou enchère de rencontre avec 5 ♣ et 4 ♥ (voir avec partenaire). En réalité, enchère peu utile, la enchères déjà vues suffisent amplement.",
+      "display_meaning": "Classiquement, splinter approuvant les ♥ (fit 4ème), dans une main de chelem (17+HLD), ou enchère de rencontre avec 5 ♣ et 4 ♥. En réalité, enchère peu utile, la enchères déjà vues suffisent amplement."
+    },
+    {
+      "sequence": "1SA – 2♣ – 2♥ – 4♦",
+      "source": "Chailley — S-1SA-2T-2C-corr-1.json",
+      "raw_meaning": "Classiquement, splinter approuvant les ♥ (fit 4ème), dans une main de chelem (17+HLD), ou enchère de rencontre avec 5 ♦ et 4 ♥ (voir avec partenaire). En réalité, enchère peu utile, la enchères déjà vues suffisent amplement.",
+      "display_meaning": "Classiquement, splinter approuvant les ♥ (fit 4ème), dans une main de chelem (17+HLD), ou enchère de rencontre avec 5 ♦ et 4 ♥. En réalité, enchère peu utile, la enchères déjà vues suffisent amplement."
+    },
+    {
+      "sequence": "1♥ – 1♠ – 2♣ – 2♦ – 2♥ – 3♥",
+      "source": "Chailley — S-1C-1P-2T-corr-3.json",
+      "raw_meaning": "Fit ♥, différé par la 4ème forcing, exprimant donc un désir de chelem, comme 1♥-1♠-2♣-3♥ direct (voir plus bas), mais plus fort, 19+HLD. Ex. : ♠AD942 ♥R86 ♦A5 ♣R95. On part en contrôles.",
+      "display_meaning": "Fit ♥, différé par la 4ème forcing, exprimant donc un désir de chelem, comme 1♥-1♠-2♣-3♥ direct, mais plus fort, 19+HLD. Ex.: ♠AD942 ♥R86 ♦A5 ♣R95. On part en contrôles."
+    },
+    {
+      "sequence": "1♥ – 1♠ – 2♣ – 2♦ – 2♠ – 3♥",
+      "source": "Chailley — S-1C-1P-2T-corr-3.json",
+      "raw_meaning": "Fit ♥, différé par la 4ème forcing, exprimant donc un désir de chelem, comme 1♥-1♠-2♣-3♥ direct (voir plus bas), mais plus fort, 18+HLD. Ex. : ♠AD942 ♥R86 ♦A5 ♣A95. On part en contrôles.",
+      "display_meaning": "Fit ♥, différé par la 4ème forcing, exprimant donc un désir de chelem, comme 1♥-1♠-2♣-3♥ direct, mais plus fort, 18+HLD. Ex.: ♠AD942 ♥R86 ♦A5 ♣A95. On part en contrôles."
+    },
+    {
+      "sequence": "1♥ – 1♠ – 2♣ – 2♦ – 2SA – 3♥",
+      "source": "Chailley — S-1C-1P-2T-corr-3.json",
+      "raw_meaning": "Fit ♥, différé par la 4ème forcing, exprimant donc un désir de chelem, comme 1♥-1♠-2♣-3♥ direct (voir plus bas), mais plus fort, 18+HLD. Ex. : ♠AD942 ♥R86 ♦A5 ♣R95. On part en contrôles.",
+      "display_meaning": "Fit ♥, différé par la 4ème forcing, exprimant donc un désir de chelem, comme 1♥-1♠-2♣-3♥ direct, mais plus fort, 18+HLD. Ex.: ♠AD942 ♥R86 ♦A5 ♣R95. On part en contrôles."
+    },
+    {
+      "sequence": "1♥ – 1♠ – 2♣ – 2♦ – 3♣ – 3♥",
+      "source": "Chailley — S-1C-1P-2T-corr-3.json",
+      "raw_meaning": "Fit ♥, différé par la 4ème forcing, exprimant donc un désir de chelem, comme 1♥-1♠-2♣-3♥ direct (voir plus bas), mais plus fort, 18+HLD. Ex. : ♠AD942 ♥R86 ♦A5 ♣R95. On part en contrôles.",
+      "display_meaning": "Fit ♥, différé par la 4ème forcing, exprimant donc un désir de chelem, comme 1♥-1♠-2♣-3♥ direct, mais plus fort, 18+HLD. Ex.: ♠AD942 ♥R86 ♦A5 ♣R95. On part en contrôles."
+    },
+    {
+      "sequence": "1♥ – 1♠ – 2♣ – 3♣ – 3♠ – 4♠",
+      "source": "Chailley — S-1C-1P-2T-corr-3.json",
+      "raw_meaning": "5 cartes à ♠, finalement (cf. 3♣ ci-dessus, ♠AD1084 ♥5 ♦D94 ♣V106).",
+      "display_meaning": "5 cartes à ♠, finalement."
+    },
+    {
+      "sequence": "1♣ – 1♦ – 1♥ – 4♣",
+      "source": "Chailley — S-1T-1K-1C-corr-5.json",
+      "raw_meaning": "Attention (voir la réponse forte de 3♣) : fitté à ♥. Au moins 18HLD, promet au minimum 5 cartes à ♦ et annonce le résidu, donc une pièce à ♣. Exemple : ♠84 ♥AR97 ♦AV1076 ♣R8  4♣ (main minimale pour cette enchère)",
+      "display_meaning": "Attention: fitté à ♥. Au moins 18HLD, promet au minimum 5 cartes à ♦ et annonce le résidu, donc une pièce à ♣. Exemple: ♠84 ♥AR97 ♦AV1076 ♣R8  4♣ (main minimale pour cette enchère)"
+    },
+    {
+      "sequence": "1♦ – 1♠ – 3♦ – 3♥",
+      "source": "Chailley — S-1K-1P-3K.json",
+      "raw_meaning": "Enchère forcing (voir introduction). 3ème couleur affirmative. Force à ♥, avec 3 ou 4 cartes, cherche à s’orienter vers 3SA. Problème à ♣ possible. Peut être aussi une recherche de fit à ♠. Au moins 2 cartes à ♦. 8+HL. Exemple : ♠A1093 ♥RD5 ♦963 ♣752.",
+      "display_meaning": "Enchère forcing. 3ème couleur affirmative. Force à ♥, avec 3 ou 4 cartes, cherche à s’orienter vers 3SA. Problème à ♣ possible. Peut être aussi une recherche de fit à ♠. Au moins 2 cartes à ♦. 8+HL. Exemple: ♠A1093 ♥RD5 ♦963 ♣752."
+    },
+    {
+      "sequence": "1♦ – 1♥ – 3♦ – 3♠ – 4♦",
+      "source": "Chailley — S-1K-1C-3K.json",
+      "raw_meaning": "Forcing (voir introduction), sans arrêt ♣, maximum 2 cartes à ♥.",
+      "display_meaning": "Forcing, sans arrêt ♣, maximum 2 cartes à ♥."
+    },
+    {
+      "sequence": "1♣ – 1♦ – 1SA – 3♥",
+      "source": "Chailley — S-1T-1K-1SA-Q-corr-1.json",
+      "raw_meaning": "15HL et plus, violent bicolore avec 6 ♦ et 5 ♥. Recherche de chelem. Attention : plus fort que l’enchère de 4♥, qui s’annonce avec une main de manche sans chelem (13-14HL), voir plus bas.",
+      "display_meaning": "15HL et plus, violent bicolore avec 6 ♦ et 5 ♥. Recherche de chelem. Attention: plus fort que l’enchère de 4♥, qui s’annonce avec une main de manche sans chelem (13-14HL)"
+    },
+    {
+      "sequence": "1SA – 2♣ – 2♠ – 4♣",
+      "source": "Chailley — S-1SA-2T-2P.json",
+      "raw_meaning": "Classiquement, splinter approuvant les ♠ (fit 4ème), dans une main de chelem (17+HLD), ou enchère de rencontre avec 5 ♣ et 4 ♠ (voir avec partenaire). En réalité, enchère peu utile, la enchères déjà vues suffisent amplement.",
+      "display_meaning": "Classiquement, splinter approuvant les ♠ (fit 4ème), dans une main de chelem (17+HLD), ou enchère de rencontre avec 5 ♣ et 4 ♠. En réalité, enchère peu utile, la enchères déjà vues suffisent amplement."
+    },
+    {
+      "sequence": "1SA – 2♣ – 2♠ – 4♦",
+      "source": "Chailley — S-1SA-2T-2P.json",
+      "raw_meaning": "Classiquement, splinter approuvant les ♠ (fit 4ème), dans une main de chelem (17+HLD), ou enchère de rencontre avec 5 ♦ et 4 ♠ (voir avec partenaire). En réalité, enchère peu utile, la enchères déjà vues suffisent amplement.",
+      "display_meaning": "Classiquement, splinter approuvant les ♠ (fit 4ème), dans une main de chelem (17+HLD), ou enchère de rencontre avec 5 ♦ et 4 ♠. En réalité, enchère peu utile, la enchères déjà vues suffisent amplement."
+    },
+    {
+      "sequence": "1♠ – 2♠ – 3♣ – 4♠",
+      "source": "Chailley — S-1P-2P-3T.json",
+      "raw_meaning": "Bon complément à ♣ (cf. introduction). Exemples : ♠1094 ♥9652 ♦V83 ♣AD4 → 4♠, ou ♠R762 ♥V52 ♦V6532 ♣4 → 4♠ (compléments idéaux) ; ♠D95 ♥A104 ♦D10642 ♣V2 → 4♠ (complément moyen mais soutien maximal).",
+      "display_meaning": "Bon complément à ♣. Exemples: ♠1094 ♥9652 ♦V83 ♣AD4 → 4♠, ou ♠R762 ♥V52 ♦V6532 ♣4 → 4♠ (compléments idéaux); ♠D95 ♥A104 ♦D10642 ♣V2 → 4♠ (complément moyen mais soutien maximal)."
+    },
+    {
+      "sequence": "2♥ – 2SA – 3♣ – 3SA – 4♠",
+      "source": "Chailley — S-2C-2SA-Q.json",
+      "raw_meaning": "Singleton ♠ (en effet, 5♥ n’est pas en danger). → 4SA de Nord est maintenant un Blackwood (voir les réponses dans la fiche 2♥- ?).",
+      "display_meaning": "Singleton ♠ (en effet, 5♥ n’est pas en danger). → 4SA de Nord est maintenant un Blackwood."
+    },
+    {
+      "sequence": "2♥ – 2SA – 3♥ – 4♥",
+      "source": "Chailley — S-2C-2SA-Q.json",
+      "raw_meaning": "Pour les jouer tout de même, malgré ouverture minimale.  4SA Blackwood à l’atout ♥ (voir les réponses dans la fiche 2♥- ?).",
+      "display_meaning": "Pour les jouer tout de même, malgré ouverture minimale.  4SA Blackwood à l’atout ♥."
+    },
+    {
+      "sequence": "1♣ – 1♦ – 1♠ – 4♣",
+      "source": "Chailley — S-1T-1K-1P-corr-1.json",
+      "raw_meaning": "Attention (voir la réponse forte de 3♣) : fitté à ♠, par 4 cartes. A ♣, singleton (Splinter dans la couleur du partenaire, CUB »03, p 98) ou gros honneur à ♣. Main forte, avec espoir de chelem.",
+      "display_meaning": "Attention: fitté à ♠, par 4 cartes. A ♣, singleton (Splinter dans la couleur du partenaire, CUB »03, p 98) ou gros honneur à ♣. Main forte, avec espoir de chelem."
+    },
+    {
+      "sequence": "1♥ – 2SA – 3♠ – 4♣",
+      "source": "Chailley — S-1C-2SA-Q.json",
+      "raw_meaning": "Contrôle ♣ par un honneur, très rarement par un singleton (voir introduction).",
+      "display_meaning": "Contrôle ♣ par un honneur, très rarement par un singleton."
+    },
+    {
+      "sequence": "1♥ – 2SA – 3♠ – 4♦",
+      "source": "Chailley — S-1C-2SA-Q.json",
+      "raw_meaning": "Contrôle ♦ par un honneur, très rarement par un singleton (voir introduction).",
+      "display_meaning": "Contrôle ♦ par un honneur, très rarement par un singleton."
+    },
+    {
+      "sequence": "1♦ – 1♠ – 2♣ – 2♥ – 2SA – 3♦",
+      "source": "Chailley — S-1K-1P-2T-corr-1.json",
+      "raw_meaning": "Fit ♦, différé par la 4ème forcing, exprimant donc un désir de chelem, comme 1♦-1♠-2♣-3♦ direct (voir plus bas), mais plus fort, 18+HLD. Ex. : ♠AD94 ♥A5 ♦R862 ♣R95. On part en contrôles.",
+      "display_meaning": "Fit ♦, différé par la 4ème forcing, exprimant donc un désir de chelem, comme 1♦-1♠-2♣-3♦ direct, mais plus fort, 18+HLD. Ex.: ♠AD94 ♥A5 ♦R862 ♣R95. On part en contrôles."
+    },
+    {
+      "sequence": "1♦ – 1♠ – 2♣ – 2♥ – 3♣ – 3♦",
+      "source": "Chailley — S-1K-1P-2T-corr-1.json",
+      "raw_meaning": "Fit ♦, différé par la 4ème forcing, exprimant donc un désir de chelem, comme 1♦-1♠-2♣-3♦ direct (voir plus bas), mais plus fort, 18+HLD. Ex. : ♠AD94 ♥A5 ♦R862 ♣R95. On part en contrôles.",
+      "display_meaning": "Fit ♦, différé par la 4ème forcing, exprimant donc un désir de chelem, comme 1♦-1♠-2♣-3♦ direct, mais plus fort, 18+HLD. Ex.: ♠AD94 ♥A5 ♦R862 ♣R95. On part en contrôles."
+    },
+    {
+      "sequence": "1♣ – 1♥ – 3♣ – 3♠ – 4♣",
+      "source": "Chailley — S-1T-1C-3T.json",
+      "raw_meaning": "Forcing (voir introduction), sans arrêt ♦, maximum 2 cartes à ♥.",
+      "display_meaning": "Forcing, sans arrêt ♦, maximum 2 cartes à ♥."
+    },
+    {
+      "sequence": "1♣ – 1♠ – 3♣ – 3♠ – 4♣",
+      "source": "Chailley — S-1T-1P-3T.json",
+      "raw_meaning": "Forcing (voir introduction), maximum 2 cartes à ♠.",
+      "display_meaning": "Forcing, maximum 2 cartes à ♠."
+    },
+    {
+      "sequence": "1♦ – 2♣ – 2SA – Passe",
+      "source": "Chailley — S-1K-2T-2SA.json",
+      "raw_meaning": "Impossible ! 2♣ est auto-forcing (c’est pourquoi il faut 12HL pour dire 2♣) et 2SA est forcing de manche (voir ci-dessus).",
+      "display_meaning": "Impossible ! 2♣ est auto-forcing (c’est pourquoi il faut 12HL pour dire 2♣) et 2SA est forcing de manche."
+    },
+    {
+      "sequence": "1♥ – 1♠ – 2♦ – 3♣ – 3♦ – 3♥",
+      "source": "Chailley — S-1C-1P-2K-corr-1.docx.json",
+      "raw_meaning": "Fit ♥, différé par la 4ème forcing, exprimant donc un désir de chelem, comme 1♥-1♠-2♦-3♥ direct (voir plus bas), mais plus fort, 18+HLD. Ex. : ♠AD942 ♥R86 ♦A5 ♣R95. On part en contrôles.",
+      "display_meaning": "Fit ♥, différé par la 4ème forcing, exprimant donc un désir de chelem, comme 1♥-1♠-2♦-3♥ direct, mais plus fort, 18+HLD. Ex.: ♠AD942 ♥R86 ♦A5 ♣R95. On part en contrôles."
+    },
+    {
+      "sequence": "1♥ – 1♠ – 2♦ – 3♣ – 3♥ – 4♥",
+      "source": "Chailley — S-1C-1P-2K-corr-1.docx.json",
+      "raw_meaning": "Fit ♥, différé par la 4ème forcing, exprimant donc un désir de chelem, comme 1♥-1♠-2♦-3♥ direct (voir plus bas), mais plus fort, 19+HLD. Ex. : ♠AD942 ♥R86 ♦A5 ♣R95. Nord ne peut pas s’arrêter avant 5 ♥ : contrôles ou Blackwood.",
+      "display_meaning": "Fit ♥, différé par la 4ème forcing, exprimant donc un désir de chelem, comme 1♥-1♠-2♦-3♥ direct, mais plus fort, 19+HLD. Ex.: ♠AD942 ♥R86 ♦A5 ♣R95. Nord ne peut pas s’arrêter avant 5 ♥: contrôles ou Blackwood."
+    },
+    {
+      "sequence": "Passe – 1♣ – 3♣",
+      "source": "Chailley — S-P-1T-Q-corr-2.json",
+      "raw_meaning": "Fit 5ème, 11-12HLD, sans majeure. Avec davantage, commencer par 1♦ (voir réponse d’1♦).",
+      "display_meaning": "Fit 5ème, 11-12HLD, sans majeure. Avec davantage, commencer par 1♦."
+    },
+    {
+      "sequence": "2SA – 3♣ – 3♥ – 4♣",
+      "source": "Chailley — S-2SA-3T-3C-corr-3.json",
+      "raw_meaning": "Variante 1: Autrefois pouvait être fitté, aujourd’hui toujours naturel et misfitté, 5 ou 6 cartes à ♣, 4 cartes à ♠, forcing de manche, chelemisant. Proposition de chelem à ♣. Nord (voir page suivante) : T.S.V.P 1 L’idée qui sous-tend cette « exception » est qu’un Roi singleton sera presque aussi efficace qu’un Roi second, car à SA, on entame souvent sous un As, lorsqu’on ne possède pas le Roi. | Variante 2: Autrefois pouvait être fitté, aujourd’hui toujours naturel et misfitté, 5 ou 6 cartes à ♣, 4 cartes à ♠, forcing de manche, chelemisant. Proposition de chelem à ♣. Nord :",
+      "display_meaning": "Variante 1: Autrefois pouvait être fitté, aujourd’hui toujours naturel et misfitté, 5 ou 6 cartes à ♣, 4 cartes à ♠, forcing de manche, chelemisant. Proposition de chelem à ♣. Nord: T.S.V.P 1 L’idée qui sous-tend cette « exception » est qu’un Roi singleton sera presque aussi efficace qu’un Roi second, car à SA, on entame souvent sous un As, lorsqu’on ne possède pas le Roi. | Variante 2: Autrefois pouvait être fitté, aujourd’hui toujours naturel et misfitté, 5 ou 6 cartes à ♣, 4 cartes à ♠, forcing de manche, chelemisant. Proposition de chelem à ♣."
+    },
+    {
+      "sequence": "1♥ – 4♥ – 4SA",
+      "source": "Chailley — S-1C-4C-Q-corr-1.json",
+      "raw_meaning": "Blackwood ordinaire (voir introduction). Exemple : ♠ARD72 ♥RV1064 ♦A2 ♣8.",
+      "display_meaning": "Blackwood ordinaire. Exemple: ♠ARD72 ♥RV1064 ♦A2 ♣8."
+    }
+  ]
+}

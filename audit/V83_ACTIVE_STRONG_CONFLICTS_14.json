@@ -1,0 +1,473 @@
+[
+  {
+    "id": "d79fcfd07a801f",
+    "mode": "2",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "1♣ – 1♦ – 1♥ – 1♠ – 3♠",
+    "defs": [
+      {
+        "definition": "4414 ou 5440 Z2\t\t\tMême si 1♠ dénie ♠4\tA REVOIR",
+        "path": "02 - Ouverture mineure/04 - Séquence 1T 1K (dont Walsh).docx",
+        "pi": 165,
+        "conditions": []
+      }
+    ],
+    "audit48": {
+      "hard_legality": "pass",
+      "extended_warnings": [],
+      "source_definition_count": 1,
+      "direct_definition_count": 1,
+      "status": "human_arbitration",
+      "arbitration_reasons": [
+        "explicit_unresolved_selected_note",
+        "explicit_unresolved_source_note"
+      ]
+    }
+  },
+  {
+    "id": "ab624a31b9985f",
+    "mode": "2",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "1♥ – 1SA – 2♣ – 4♣",
+    "defs": [
+      {
+        "definition": "EI : Splinter ♦\t\tEnchère NF. Tous les Splinters permettent de s’arrêter avant la manche",
+        "path": "03 - Ouverture majeure/02 - 2 sur 1 FM (Larry Cohen).docx",
+        "pi": 99,
+        "conditions": []
+      },
+      {
+        "definition": "N’existe pas\t\tPourrait être un Splinter ♦ mais très improbable après réponse d’1SA",
+        "path": "03 - Ouverture majeure/06 - Les enchères impossibles.docx",
+        "pi": 25,
+        "conditions": []
+      }
+    ],
+    "audit48": {
+      "hard_legality": "pass",
+      "extended_warnings": [],
+      "source_definition_count": 2,
+      "direct_definition_count": 2,
+      "status": "human_arbitration",
+      "arbitration_reasons": [
+        "direct_availability_conflict"
+      ]
+    }
+  },
+  {
+    "id": "0dbb5918e052f7",
+    "mode": "2",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "2♥",
+    "defs": [
+      {
+        "definition": "*\t6-10H\t♥5m4+\t\tMDB 54+\t\t\t\t\t#4 : 6 cartes & 10-13H",
+        "path": "01 - Tableau des ouvertures/Tableau des ouvertures.docx",
+        "pi": 19,
+        "conditions": [
+          {
+            "type": "position",
+            "label": "En 4e position"
+          }
+        ]
+      },
+      {
+        "definition": "♥5m4+ & 6-10H\t\tForce selon vulné & pos, à revoir",
+        "path": "05 - Ouverture barrage/02 - 2M Muiderberg.docx",
+        "pi": 2,
+        "conditions": [
+          {
+            "type": "vulnerability",
+            "label": "Vulnérabilité mentionnée dans la source"
+          }
+        ]
+      }
+    ],
+    "audit48": {
+      "hard_legality": "pass",
+      "extended_warnings": [],
+      "source_definition_count": 2,
+      "direct_definition_count": 2,
+      "status": "human_arbitration",
+      "arbitration_reasons": [
+        "explicit_unresolved_selected_note",
+        "explicit_unresolved_source_note"
+      ]
+    }
+  },
+  {
+    "id": "3f49abcd87cefb",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 1♦ – 2♦ – Passe – 3♦",
+    "defs": [
+      {
+        "definition": "CB\t\tCB : vérification de l’arrêt ♦ (non garanti par l’enchère de 2SA)",
+        "path": "11 - Séq à 4/102b - Cachalot.docx",
+        "pi": 189,
+        "conditions": []
+      },
+      {
+        "definition": "♠6♥4\t\tTexas pour la 2e couleur au p3 : 64",
+        "path": "11 - Séq à 4/102b - Cachalot.docx",
+        "pi": 222,
+        "conditions": []
+      },
+      {
+        "definition": "64, 4K 65 (les K sont Tx pour C)",
+        "path": "11 - Séq à 4/102b - Cachalot.docx",
+        "pi": 250,
+        "conditions": []
+      },
+      {
+        "definition": "pour allonger les C (7+), 3C pour montrer 64, 4K pour montrer 65",
+        "path": "11 - Séq à 4/102b - Cachalot.docx",
+        "pi": 253,
+        "conditions": []
+      }
+    ],
+    "audit48": {
+      "hard_legality": "pass",
+      "extended_warnings": [],
+      "source_definition_count": 4,
+      "direct_definition_count": 4,
+      "status": "human_arbitration",
+      "arbitration_reasons": [
+        "direct_artificial_method_conflict"
+      ]
+    }
+  },
+  {
+    "id": "84e72f8be87cee",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♣ – 1♦ – X – Passe – 1SA – Passe – 2♣",
+    "defs": [
+      {
+        "definition": "Canapé, remplace le Roudi\tA débattre car ça pue l’erreur à venir",
+        "path": "11 - Séq à 4/102d - Roudi en séquence à 4.docx",
+        "pi": 37,
+        "conditions": []
+      }
+    ],
+    "audit48": {
+      "hard_legality": "pass",
+      "extended_warnings": [],
+      "source_definition_count": 1,
+      "direct_definition_count": 1,
+      "status": "human_arbitration",
+      "arbitration_reasons": [
+        "explicit_unresolved_selected_note",
+        "explicit_unresolved_source_note"
+      ]
+    }
+  },
+  {
+    "id": "6237b62c7e6d87",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♦ – 1♥ – 1♠ – 2♥ – 3♣",
+    "defs": [
+      {
+        "definition": "♦5♣4+ & Z2\t\tPeu clair si c’est Z2 ou 3, je me suis basé sur un truc qui parle d’un 55 de 18H (cf page suivante), à voir",
+        "path": "11 - Séq à 4/102aD 2SA Good-Bad.docx",
+        "pi": 35,
+        "conditions": []
+      }
+    ],
+    "audit48": {
+      "hard_legality": "pass",
+      "extended_warnings": [],
+      "source_definition_count": 1,
+      "direct_definition_count": 1,
+      "status": "human_arbitration",
+      "arbitration_reasons": [
+        "explicit_unresolved_selected_note",
+        "explicit_unresolved_source_note"
+      ]
+    }
+  },
+  {
+    "id": "0655044a3e8f00",
+    "mode": "4",
+    "scenario": "B — Notre camp ouvre / intervention adverse",
+    "sequence": "1♥ – X – 1♠",
+    "defs": [
+      {
+        "definition": "Texas pour 1SA (illimité)",
+        "path": "11 - Séq à 4/101a - Séquence 1M X.docx",
+        "pi": 53,
+        "conditions": []
+      },
+      {
+        "definition": "Naturel, ♠4+",
+        "path": "11 - Séq à 4/101a - Séquence 1M X.docx",
+        "pi": 22,
+        "conditions": []
+      }
+    ],
+    "audit48": {
+      "hard_legality": "pass",
+      "extended_warnings": [],
+      "source_definition_count": 3,
+      "direct_definition_count": 3,
+      "status": "human_arbitration",
+      "arbitration_reasons": [
+        "direct_natural_artificial_conflict"
+      ]
+    }
+  },
+  {
+    "id": "e6bc66a93b15cd",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – 2♦ – 3♠",
+    "defs": [
+      {
+        "definition": "N’existe pas",
+        "path": "11 - Séq à 4/201a - Défense contre itv sur 1SA (Rubensohl).docx",
+        "pi": 113,
+        "conditions": []
+      },
+      {
+        "definition": "♠5, exactement 8H",
+        "path": "11 - Séq à 4/201a - Défense contre itv sur 1SA (Rubensohl).docx",
+        "pi": 121,
+        "conditions": []
+      },
+      {
+        "definition": "Demande d’arrêt\t\t\t3♠ est une enchère conventionnelle, montrant la volonté de jouer 3SA",
+        "path": "11 - Séq à 4/201a - Défense contre itv sur 1SA (Rubensohl).docx",
+        "pi": 192,
+        "conditions": []
+      }
+    ],
+    "audit48": {
+      "hard_legality": "pass",
+      "extended_warnings": [],
+      "source_definition_count": 3,
+      "direct_definition_count": 3,
+      "status": "human_arbitration",
+      "arbitration_reasons": [
+        "direct_availability_conflict"
+      ]
+    }
+  },
+  {
+    "id": "4404149038e14f",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – Passe – 2♣ – X – Passe – Passe – 3♣",
+    "defs": [
+      {
+        "definition": "N’existe pas",
+        "path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas V2.docx",
+        "pi": 100,
+        "conditions": [
+          {
+            "type": "passed_hand",
+            "label": "Après passe / main passée"
+          }
+        ]
+      },
+      {
+        "definition": "N’existe pas CB, 9H+, demande d’arrêt (par inférence avec M4 car avec 9H+ sans M4 on aurait répondu directement 3SA) Le passe de l’ouvreur a dénié une M4 mais pas l’arrêt",
+        "path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas.docx",
+        "pi": 85,
+        "conditions": [
+          {
+            "type": "passed_hand",
+            "label": "Après passe / main passée"
+          }
+        ]
+      },
+      {
+        "definition": "109H+ sans arrêt ♣\t\t\tL’ouvreur peut avoir arrêt ♣ mais être mini",
+        "path": "11 - Séq à 4/202b - LA BONNE MANIERE DE SE DEFENDRE CONTRE LES ITV SUR SM-TX (LEVY).docx",
+        "pi": 61,
+        "conditions": [
+          {
+            "type": "hand_condition",
+            "label": "Main minimum"
+          }
+        ]
+      }
+    ],
+    "audit48": {
+      "hard_legality": "pass",
+      "extended_warnings": [],
+      "source_definition_count": 3,
+      "direct_definition_count": 3,
+      "status": "human_arbitration",
+      "arbitration_reasons": [
+        "direct_availability_conflict"
+      ]
+    }
+  },
+  {
+    "id": "c6706e895fb1ad",
+    "mode": "4",
+    "scenario": "C — Notre camp ouvre 1SA / intervention adverse",
+    "sequence": "1SA – Passe – 2♦ – 2♠ – 2SA",
+    "defs": [
+      {
+        "definition": "N’existe pas\t\t\talors que le répondant peut avoir 0H",
+        "path": "11 - Séq à 4/202a - Défense - Contre ou intervention sur Stayman et Texas V2.docx",
+        "pi": 243,
+        "conditions": []
+      },
+      {
+        "definition": "Ultra maxi avec double arrêt P, mais bof car le partenaire peut avoir 0 Exact pour le bof. Plutôt n’existe pas.",
+        "path": "11 - Séq à 4/202b - LA BONNE MANIERE DE SE DEFENDRE CONTRE LES ITV SUR SM-TX (LEVY).docx",
+        "pi": 204,
+        "conditions": [
+          {
+            "type": "hand_condition",
+            "label": "Main maximum"
+          }
+        ]
+      }
+    ],
+    "audit48": {
+      "hard_legality": "pass",
+      "extended_warnings": [],
+      "source_definition_count": 2,
+      "direct_definition_count": 2,
+      "status": "human_arbitration",
+      "arbitration_reasons": [
+        "direct_availability_conflict"
+      ]
+    }
+  },
+  {
+    "id": "23035715102d4e",
+    "mode": "4",
+    "scenario": "E — Les adversaires ouvrent / notre camp intervient",
+    "sequence": "1♣ – 1♥ – Passe – 1♠ – Passe – 1SA",
+    "defs": [
+      {
+        "definition": "Enchère poubelle de Z1*, ne promet pas l’arrêt (à vérifier pour jouer 3SA)",
+        "path": "11 - Séq à 4/401a2 - a mettre dedans --- Réponse d'1M à l'intervention à 1x.docx",
+        "pi": 3,
+        "conditions": []
+      }
+    ],
+    "audit48": {
+      "hard_legality": "pass",
+      "extended_warnings": [],
+      "source_definition_count": 1,
+      "direct_definition_count": 1,
+      "status": "human_arbitration",
+      "arbitration_reasons": [
+        "explicit_unresolved_selected_note",
+        "explicit_unresolved_source_note"
+      ]
+    }
+  },
+  {
+    "id": "08bd3e0933eade",
+    "mode": "4",
+    "scenario": "F — Défense contre une ouverture adverse",
+    "sequence": "3♠ – 4♣",
+    "defs": [
+      {
+        "definition": "Misfit total à C, du T, 8-10H – forcing passe (avec 11H+, CB obligatoire même avec longueur m). Me connaissant je risque fort de prendre ça pour un ctrl agréant le fit à la table tho donc risque d’accident (:",
+        "path": "11 - Séq à 4/402a - Défense - 2M faible.docx",
+        "pi": 192,
+        "conditions": [
+          {
+            "type": "position",
+            "label": "En 4e position"
+          }
+        ]
+      },
+      {
+        "definition": "A voir Ne peut être que chelemisant à T (sinon, aucune raison de dépasser sauvagement 3SA). Permet de clarifier immédiatement la situation car le CB suivi de 4T n’est pas toujours chelemisant en cas de problème d’arrêt.",
+        "path": "11 - Séq à 4/402g - Réveil sur barrage.docx",
+        "pi": 63,
+        "conditions": [
+          {
+            "type": "position",
+            "label": "En 2e position"
+          }
+        ]
+      }
+    ],
+    "audit48": {
+      "hard_legality": "pass",
+      "extended_warnings": [],
+      "source_definition_count": 3,
+      "direct_definition_count": 3,
+      "status": "human_arbitration",
+      "arbitration_reasons": [
+        "explicit_unresolved_selected_note",
+        "explicit_unresolved_source_note"
+      ]
+    }
+  },
+  {
+    "id": "49ca7b0dccc5f0",
+    "mode": "4",
+    "scenario": "I — Réveil de notre camp après ouverture adverse",
+    "sequence": "1♥ – Passe – Passe – 1SA – Passe – 3♥",
+    "defs": [
+      {
+        "definition": "CB : vérification de l’arrêt",
+        "path": "11 - Séq à 4/406b - Réveil à 1SA et espoir de manche.docx",
+        "pi": 79,
+        "conditions": [
+          {
+            "type": "position",
+            "label": "En 2e position"
+          }
+        ]
+      },
+      {
+        "definition": "Texas ♠, avec PDM\tL’ouvreur choisit entre 3SA et 4♠",
+        "path": "11 - Séq à 4/406b - Réveil à 1SA et espoir de manche.docx",
+        "pi": 92,
+        "conditions": [
+          {
+            "type": "position",
+            "label": "En 2e position"
+          }
+        ]
+      }
+    ],
+    "audit48": {
+      "hard_legality": "pass",
+      "extended_warnings": [],
+      "source_definition_count": 2,
+      "direct_definition_count": 2,
+      "status": "human_arbitration",
+      "arbitration_reasons": [
+        "direct_artificial_method_conflict"
+      ]
+    }
+  },
+  {
+    "id": "71678bb6a89e2d",
+    "mode": "2",
+    "scenario": "A — Notre camp ouvre / silence adverse",
+    "sequence": "1♣ – 2♣ – 2♥ – 3♣",
+    "defs": [
+      {
+        "definition": "sert donc conventionnellement à orienter l’entame\t\tA REVOIR",
+        "path": "02 - Ouverture mineure/08 - SMI.docx",
+        "pi": 120,
+        "conditions": []
+      }
+    ],
+    "audit48": {
+      "hard_legality": "pass",
+      "extended_warnings": [],
+      "source_definition_count": 1,
+      "direct_definition_count": 1,
+      "status": "human_arbitration",
+      "arbitration_reasons": [
+        "explicit_unresolved_selected_note",
+        "explicit_unresolved_source_note"
+      ]
+    }
+  }
+]

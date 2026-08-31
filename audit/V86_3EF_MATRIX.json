@@ -1,0 +1,646 @@
+{
+  "version": "V86",
+  "source": "02 - Ouverture mineure/07 - 3eF & 4eF.docx",
+  "policy": "Aucune symétrie inventée : seules les applications univoques de la hiérarchie et des zones explicitement écrites dans le DOCX sont matérialisées.",
+  "created_group_count": 15,
+  "pedagogy_group_count": 42,
+  "families": [
+    {
+      "root": "1♣ – 1♥ – 2♣ – 2♦",
+      "root_summary": "3e couleur forcing à 2♦ : relais de poursuite artificiel/collant ; l’ouvreur doit reparler et donner le plein de sa main.",
+      "nodes": [
+        {
+          "sequence": "1♣ – 1♥ – 2♣ – 2♦ – 2♥",
+          "depth": 1,
+          "path": [
+            "2♥"
+          ],
+          "bid": "2♥",
+          "summary": "Réponse prioritaire de zone A : soutien ♥ sans saut, normalement 3 cartes (parfois 2 faute de meilleure enchère) ; 11–13H, non forcing.",
+          "created_v86": false,
+          "badges": [
+            "Réponse à la 3eF",
+            "Zone A",
+            "Fit ♥",
+            "NF"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♥ – 2♣ – 2♦ – 2♠",
+          "depth": 1,
+          "path": [
+            "2♠"
+          ],
+          "bid": "2♠",
+          "summary": "4e couleur chère de zone B : pas de redemande naturelle satisfaisante ; forcing manche, sans promesse ni déni automatique de tenue ♠.",
+          "created_v86": false,
+          "badges": [
+            "Réponse à la 3eF",
+            "Zone B",
+            "4e couleur chère",
+            "FM"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♥ – 2♣ – 2♦ – 2SA",
+          "depth": 1,
+          "path": [
+            "2SA"
+          ],
+          "bid": "2SA",
+          "summary": "Zone A : 2SA, 11–13H, non forcing ; pas de fit ♥ de 3 cartes et arrêts dans les deux couleurs restantes.",
+          "created_v86": true,
+          "badges": [
+            "Réponse à la 3eF",
+            "Zone A",
+            "2SA",
+            "NF"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♥ – 2♣ – 2♦ – 3♣",
+          "depth": 1,
+          "path": [
+            "3♣"
+          ],
+          "bid": "3♣",
+          "summary": "Zone A : 6+♣ corrects, répétition naturelle faute de meilleure information ; 11–13H, non forcing.",
+          "created_v86": true,
+          "badges": [
+            "Réponse à la 3eF",
+            "Zone A",
+            "♣6+",
+            "NF"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♥ – 2♣ – 2♦ – 3♦",
+          "depth": 1,
+          "path": [
+            "3♦"
+          ],
+          "bid": "3♦",
+          "summary": "Zone B : 4 cartes à ♦, pas de fit ♥ de 3 cartes ; souvent 6-4 ou 5-4-3-1 ♣/♦ ; forcing manche.",
+          "created_v86": true,
+          "badges": [
+            "Réponse à la 3eF",
+            "Zone B",
+            "♦4",
+            "FM"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♥ – 2♣ – 2♦ – 3♥",
+          "depth": 1,
+          "path": [
+            "3♥"
+          ],
+          "bid": "3♥",
+          "summary": "Zone B : soutien à saut, garantit 3 cartes à ♥ ; 13H–16HL, forcing manche.",
+          "created_v86": true,
+          "badges": [
+            "Réponse à la 3eF",
+            "Zone B",
+            "Fit ♥",
+            "FM"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♥ – 2♣ – 2♦ – 3SA",
+          "depth": 1,
+          "path": [
+            "3SA"
+          ],
+          "bid": "3SA",
+          "summary": "Zone B : 3SA avec les arrêts dans les deux couleurs restantes ; la manche est atteinte.",
+          "created_v86": true,
+          "badges": [
+            "Réponse à la 3eF",
+            "Zone B",
+            "3SA",
+            "Manche"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♥ – 2♣ – 2♦ – 2♥ – 2SA",
+          "depth": 2,
+          "path": [
+            "2♥",
+            "2SA"
+          ],
+          "bid": "2SA",
+          "summary": "Enchère d’essai à 2SA après le fit ♥ : forcing jusqu’à 3♥ ; elle suppose ici au moins 5 cartes à ♥.",
+          "created_v86": false,
+          "badges": [
+            "Après 3eF",
+            "Fit ♥",
+            "Enchère d’essai",
+            "Forcing jusqu’à 3♥"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♥ – 2♣ – 2♦ – 2♥ – 3♥",
+          "depth": 2,
+          "path": [
+            "2♥",
+            "3♥"
+          ],
+          "bid": "3♥",
+          "summary": "3♥ = Propex Jess : après le fit et la zone minimum de l’ouvreur, le répondant garde une ambition de chelem.",
+          "created_v86": false,
+          "badges": [
+            "Après 3eF",
+            "Fit ♥",
+            "Propex",
+            "Chelem"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♥ – 2♣ – 2♦ – 2♥ – 4♥",
+          "depth": 2,
+          "path": [
+            "2♥",
+            "4♥"
+          ],
+          "bid": "4♥",
+          "summary": "4♥ pour jouer : conclusion à la manche après le fit, sans poursuite d’exploration.",
+          "created_v86": false,
+          "badges": [
+            "Après 3eF",
+            "Fit ♥",
+            "Pour jouer"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♥ – 2♣ – 2♦ – 2♥ – 2SA – 3♣",
+          "depth": 3,
+          "path": [
+            "2♥",
+            "2SA",
+            "3♣"
+          ],
+          "bid": "3♣",
+          "summary": "Réponse à l’enchère d’essai : seulement ♥2 et 6♣ médiocres ; l’ouvreur n’a pas de meilleure description.",
+          "created_v86": false,
+          "badges": [
+            "Réponse à l’enchère d’essai",
+            "♥2",
+            "♣6"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♥ – 2♣ – 2♦ – 2♥ – 2SA – 3♦",
+          "depth": 3,
+          "path": [
+            "2♥",
+            "2SA",
+            "3♦"
+          ],
+          "bid": "3♦",
+          "summary": "Réponse à l’enchère d’essai : ouvreur maximum, seulement ♥2, avec un problème à ♠.",
+          "created_v86": false,
+          "badges": [
+            "Réponse à l’enchère d’essai",
+            "Maxi",
+            "♥2",
+            "Problème ♠"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♥ – 2♣ – 2♦ – 2♥ – 2SA – 3♥",
+          "depth": 3,
+          "path": [
+            "2♥",
+            "2SA",
+            "3♥"
+          ],
+          "bid": "3♥",
+          "summary": "Réponse à l’enchère d’essai : ouvreur fitté ♥ et minimum ; le répondant minimum peut passer.",
+          "created_v86": false,
+          "badges": [
+            "Réponse à l’enchère d’essai",
+            "Fit ♥",
+            "Mini"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♥ – 2♣ – 2♦ – 2♥ – 2SA – 3♠",
+          "depth": 3,
+          "path": [
+            "2♥",
+            "2SA",
+            "3♠"
+          ],
+          "bid": "3♠",
+          "summary": "Réponse à l’enchère d’essai : ouvreur maximum, seulement ♥2, avec un problème à ♦.",
+          "created_v86": false,
+          "badges": [
+            "Réponse à l’enchère d’essai",
+            "Maxi",
+            "♥2",
+            "Problème ♦"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♥ – 2♣ – 2♦ – 2♥ – 2SA – 3SA",
+          "depth": 3,
+          "path": [
+            "2♥",
+            "2SA",
+            "3SA"
+          ],
+          "bid": "3SA",
+          "summary": "Réponse à l’enchère d’essai : seulement ♥2, ouvreur maximum et arrêts nécessaires pour jouer 3SA.",
+          "created_v86": false,
+          "badges": [
+            "Réponse à l’enchère d’essai",
+            "Maxi",
+            "♥2",
+            "3SA"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♥ – 2♣ – 2♦ – 2♥ – 2SA – 4♥",
+          "depth": 3,
+          "path": [
+            "2♥",
+            "2SA",
+            "4♥"
+          ],
+          "bid": "4♥",
+          "summary": "Réponse à l’enchère d’essai : ouvreur fitté ♥ et maximum ; conclusion à 4♥.",
+          "created_v86": false,
+          "badges": [
+            "Réponse à l’enchère d’essai",
+            "Fit ♥",
+            "Maxi",
+            "4♥"
+          ]
+        }
+      ]
+    },
+    {
+      "root": "1♣ – 1♠ – 2♣ – 2♦",
+      "root_summary": "3e couleur forcing collante à 2♦ : artificielle, dénie ♥4 et sert à poursuivre la description, notamment quand le répondant veut rallonger ses ♠.",
+      "nodes": [
+        {
+          "sequence": "1♣ – 1♠ – 2♣ – 2♦ – 2♥",
+          "depth": 1,
+          "path": [
+            "2♥"
+          ],
+          "bid": "2♥",
+          "summary": "4e couleur économique : réponse très ambiguë à la 3eF ; peut montrer ♥4 ou non et couvre les deux zones.",
+          "created_v86": false,
+          "badges": [
+            "Réponse à la 3eF",
+            "4e couleur économique"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♠ – 2♣ – 2♦ – 2♠",
+          "depth": 1,
+          "path": [
+            "2♠"
+          ],
+          "bid": "2♠",
+          "summary": "Zone A : soutien ♠ sans saut, normalement 3 cartes (parfois 2 faute de meilleure enchère) ; 11–13H, non forcing.",
+          "created_v86": true,
+          "badges": [
+            "Réponse à la 3eF",
+            "Zone A",
+            "Fit ♠",
+            "NF"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♠ – 2♣ – 2♦ – 2SA",
+          "depth": 1,
+          "path": [
+            "2SA"
+          ],
+          "bid": "2SA",
+          "summary": "Zone A : 2SA, 11–13H, non forcing ; pas de fit ♠ de 3 cartes et arrêts dans ♦ et ♥.",
+          "created_v86": true,
+          "badges": [
+            "Réponse à la 3eF",
+            "Zone A",
+            "2SA",
+            "NF"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♠ – 2♣ – 2♦ – 3♣",
+          "depth": 1,
+          "path": [
+            "3♣"
+          ],
+          "bid": "3♣",
+          "summary": "Zone A : 6+♣ corrects, répétition naturelle faute de meilleure information ; 11–13H, non forcing.",
+          "created_v86": true,
+          "badges": [
+            "Réponse à la 3eF",
+            "Zone A",
+            "♣6+",
+            "NF"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♠ – 2♣ – 2♦ – 3♦",
+          "depth": 1,
+          "path": [
+            "3♦"
+          ],
+          "bid": "3♦",
+          "summary": "Zone B : 4 cartes à ♦, pas de fit ♠ de 3 cartes ; souvent 6-4 ou 5-4-3-1 ♣/♦ ; forcing manche.",
+          "created_v86": true,
+          "badges": [
+            "Réponse à la 3eF",
+            "Zone B",
+            "♦4",
+            "FM"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♠ – 2♣ – 2♦ – 3♠",
+          "depth": 1,
+          "path": [
+            "3♠"
+          ],
+          "bid": "3♠",
+          "summary": "Zone B : soutien à saut, garantit 3 cartes à ♠ ; 13H–16HL, forcing manche.",
+          "created_v86": true,
+          "badges": [
+            "Réponse à la 3eF",
+            "Zone B",
+            "Fit ♠",
+            "FM"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♠ – 2♣ – 2♦ – 3SA",
+          "depth": 1,
+          "path": [
+            "3SA"
+          ],
+          "bid": "3SA",
+          "summary": "Zone B : 3SA avec les arrêts dans ♦ et ♥ ; la manche est atteinte.",
+          "created_v86": true,
+          "badges": [
+            "Réponse à la 3eF",
+            "Zone B",
+            "3SA",
+            "Manche"
+          ]
+        }
+      ]
+    },
+    {
+      "root": "1♦ – 1♠ – 2♦ – 2♥",
+      "root_summary": "3e couleur forcing à 2♥ : semi-naturelle, 10H+, forcing un tour mais pas forcing manche ; elle peut être faite avec ou sans ♥4.",
+      "nodes": [
+        {
+          "sequence": "1♦ – 1♠ – 2♦ – 2♥ – 2♠",
+          "depth": 1,
+          "path": [
+            "2♠"
+          ],
+          "bid": "2♠",
+          "summary": "Fit ♠ prioritaire : 3 cartes à ♠ ; montrer ce fit passe avant l’annonce de ♥4.",
+          "created_v86": false,
+          "badges": [
+            "Réponse à la 3eF",
+            "Priorité fit ♠"
+          ]
+        },
+        {
+          "sequence": "1♦ – 1♠ – 2♦ – 2♥ – 2SA",
+          "depth": 1,
+          "path": [
+            "2SA"
+          ],
+          "bid": "2SA",
+          "summary": "Zone A : 2SA, 11–13H, non forcing ; pas de ♠3 ni ♥4, avec arrêts à ♣ et ♥.",
+          "created_v86": true,
+          "badges": [
+            "Réponse à la 3eF",
+            "Zone A",
+            "2SA",
+            "NF"
+          ]
+        },
+        {
+          "sequence": "1♦ – 1♠ – 2♦ – 2♥ – 3♣",
+          "depth": 1,
+          "path": [
+            "3♣"
+          ],
+          "bid": "3♣",
+          "summary": "4e couleur chère de zone B : main forte sans redemande naturelle satisfaisante ; forcing manche.",
+          "created_v86": false,
+          "badges": [
+            "Réponse à la 3eF",
+            "Zone B",
+            "4e couleur chère",
+            "FM"
+          ]
+        },
+        {
+          "sequence": "1♦ – 1♠ – 2♦ – 2♥ – 3♦",
+          "depth": 1,
+          "path": [
+            "3♦"
+          ],
+          "bid": "3♦",
+          "summary": "Zone A : 6+♦ corrects, répétition naturelle faute de meilleure information ; 11–13H, non forcing.",
+          "created_v86": true,
+          "badges": [
+            "Réponse à la 3eF",
+            "Zone A",
+            "♦6+",
+            "NF"
+          ]
+        },
+        {
+          "sequence": "1♦ – 1♠ – 2♦ – 2♥ – 3♥",
+          "depth": 1,
+          "path": [
+            "3♥"
+          ],
+          "bid": "3♥",
+          "summary": "♥4 sans ♠3 : annonce obligatoire pour retrouver le fit 4/4, même avec une main minimum ; la zone n’est donc pas distinguée par cette enchère.",
+          "created_v86": false,
+          "badges": [
+            "Réponse à la 3eF",
+            "♥4",
+            "Exception de zone"
+          ]
+        },
+        {
+          "sequence": "1♦ – 1♠ – 2♦ – 2♥ – 3♠",
+          "depth": 1,
+          "path": [
+            "3♠"
+          ],
+          "bid": "3♠",
+          "summary": "Zone B : soutien à saut, garantit 3 cartes à ♠ ; 13H–16HL, forcing manche.",
+          "created_v86": true,
+          "badges": [
+            "Réponse à la 3eF",
+            "Zone B",
+            "Fit ♠",
+            "FM"
+          ]
+        },
+        {
+          "sequence": "1♦ – 1♠ – 2♦ – 2♥ – 3SA",
+          "depth": 1,
+          "path": [
+            "3SA"
+          ],
+          "bid": "3SA",
+          "summary": "Zone B : 3SA avec arrêts à ♣ et ♥ ; la manche est atteinte.",
+          "created_v86": true,
+          "badges": [
+            "Réponse à la 3eF",
+            "Zone B",
+            "3SA",
+            "Manche"
+          ]
+        },
+        {
+          "sequence": "1♦ – 1♠ – 2♦ – 2♥ – 4♣",
+          "depth": 1,
+          "path": [
+            "4♣"
+          ],
+          "bid": "4♣",
+          "summary": "Traitement Jess : enchère inexistante dans cette structure ; le Splinter 3451 de Lévy n’est pas joué.",
+          "created_v86": false,
+          "badges": [
+            "Réponse à la 3eF",
+            "N’existe pas"
+          ]
+        },
+        {
+          "sequence": "1♦ – 1♠ – 2♦ – 2♥ – 2♠ – 3♥",
+          "depth": 2,
+          "path": [
+            "2♠",
+            "3♥"
+          ],
+          "bid": "3♥",
+          "summary": "Après le fit ♠ : 3♥ montre une force à ♥ et un problème à ♣ ; la séquence reste une recherche de tenues.",
+          "created_v86": false,
+          "badges": [
+            "Après 3eF",
+            "Fit ♠",
+            "Force ♥",
+            "Problème ♣"
+          ]
+        },
+        {
+          "sequence": "1♦ – 1♠ – 2♦ – 2♥ – 2SA – 3♥",
+          "depth": 2,
+          "path": [
+            "2SA",
+            "3♥"
+          ],
+          "bid": "3♥",
+          "summary": "Répétition naturelle des ♥ après 2SA : 5-5 ♠/♥ encourageant mais non forcing ; l’arrêt ♥ a déjà été promis par 2SA.",
+          "created_v86": false,
+          "badges": [
+            "Après 3eF",
+            "5-5 majeur",
+            "Naturel",
+            "NF"
+          ]
+        }
+      ]
+    },
+    {
+      "root": "1♣ – 1♠ – 2♣ – 2♥",
+      "root_summary": "3e couleur forcing naturelle à 2♥ : ♠5♥4+, 10H+, forcing un tour mais pas forcing manche.",
+      "nodes": [
+        {
+          "sequence": "1♣ – 1♠ – 2♣ – 2♥ – 2♠",
+          "depth": 1,
+          "path": [
+            "2♠"
+          ],
+          "bid": "2♠",
+          "summary": "Préférence à ♠ : peut n’être faite qu’avec 2 cartes ; ne garantit donc pas un fit 5/3.",
+          "created_v86": false,
+          "badges": [
+            "Après 3eF naturelle",
+            "Préférence ♠"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♠ – 2♣ – 2♥ – 2♠ – 2SA",
+          "depth": 2,
+          "path": [
+            "2♠",
+            "2SA"
+          ],
+          "bid": "2SA",
+          "summary": "11H avec tenue ♦ : proposition de manche à SA ; montre la garde dans la 4e couleur.",
+          "created_v86": false,
+          "badges": [
+            "Après 3eF naturelle",
+            "Invitation SA",
+            "Tenue ♦"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♠ – 2♣ – 2♥ – 2♠ – 3♥",
+          "depth": 2,
+          "path": [
+            "2♠",
+            "3♥"
+          ],
+          "bid": "3♥",
+          "summary": "5-5 ♠/♥ autour de 10H : la manche est acquise ; 3♥ devient une exploration de chelem (Propex), pas une simple invitation de manche.",
+          "created_v86": false,
+          "badges": [
+            "Après 3eF naturelle",
+            "5-5 majeur",
+            "Propex"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♠ – 2♣ – 2♥ – 2♠ – 3♠",
+          "depth": 2,
+          "path": [
+            "2♠",
+            "3♠"
+          ],
+          "bid": "3♠",
+          "summary": "♠6, main limite ; avec un véritable espoir de chelem, Jess passe par la 4e couleur forcing.",
+          "created_v86": false,
+          "badges": [
+            "Après 3eF naturelle",
+            "♠6",
+            "Limite"
+          ]
+        },
+        {
+          "sequence": "1♣ – 1♠ – 2♣ – 2♥ – 2♠ – 4♥",
+          "depth": 2,
+          "path": [
+            "2♠",
+            "4♥"
+          ],
+          "bid": "4♥",
+          "summary": "5-5 ♠/♥, Passe ou Corrige : l’ouvreur peut jouer 4♥ ou corriger à 4♠ selon sa préférence.",
+          "created_v86": false,
+          "badges": [
+            "Après 3eF naturelle",
+            "5-5 majeur",
+            "Passe ou Corrige"
+          ]
+        }
+      ]
+    }
+  ]
+}

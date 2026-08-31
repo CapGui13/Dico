@@ -1,0 +1,88 @@
+{
+  "version": "V93_P2_UX_BROWSER_GATE",
+  "baseline": "V92_P1_HARDENING",
+  "p2": {
+    "pass_first_mode4": {
+      "source_groups": 89,
+      "status": "CLOSED_ALREADY_BY_V92_AND_CERTIFIED_V93",
+      "dealer_us_lit": true,
+      "dealer_them_lit": true
+    },
+    "undo_context": {
+      "status": "CLOSED",
+      "dimensions": [
+        "mode",
+        "dealerCamp",
+        "sourceMode",
+        "scenario",
+        "opponentProfile"
+      ]
+    },
+    "manual_parser": {
+      "status": "CLOSED",
+      "policy": "reject entire manual sequence if any fragment is unrecognized"
+    },
+    "source_modes": {
+      "status": "RESTORED_VISIBLE",
+      "modes": [
+        "mixed",
+        "jess",
+        "chailley",
+        "refs"
+      ],
+      "default": "mixed"
+    },
+    "mobile_layout": {
+      "status": "CLOSED_AFTER_BROWSER_GATE_DISCOVERY",
+      "before_scroll_width": 416,
+      "viewport_width": 390,
+      "after_scroll_width": 375,
+      "four_columns_fully_visible": true
+    }
+  },
+  "browser_gate": {
+    "status": "PASS",
+    "passed": 27,
+    "total": 27,
+    "engine": "Chromium headless via Playwright; local source files injected into an in-memory document because direct file:// navigation is blocked by the execution policy"
+  },
+  "business_runtime_unchanged": {
+    "jess-runtime.js": {
+      "v92": "8eb940d155d63e267593c29f5b82f3395a5470b73c9980bfcf93018d3209e395",
+      "v93": "8eb940d155d63e267593c29f5b82f3395a5470b73c9980bfcf93018d3209e395",
+      "same": true
+    },
+    "external-runtime.js": {
+      "v92": "bd5f116a9951434f39e5774274854dc5ab69425841759df1455672c71edd10a6",
+      "v93": "bd5f116a9951434f39e5774274854dc5ab69425841759df1455672c71edd10a6",
+      "same": true
+    },
+    "external-hints.js": {
+      "v92": "75cf23b3aa589e7dc1fa69f451356170dd3f536a69a016c5063d53a209d8bdcb",
+      "v93": "75cf23b3aa589e7dc1fa69f451356170dd3f536a69a016c5063d53a209d8bdcb",
+      "same": true
+    },
+    "jess-source-closure-v90.js": {
+      "v92": "6de4ffff90a503505609ab417deddb5da3d26df1c2e78dcb73dcf60b83c5e076",
+      "v93": "6de4ffff90a503505609ab417deddb5da3d26df1c2e78dcb73dcf60b83c5e076",
+      "same": true
+    },
+    "jess-source-closure-v91.js": {
+      "v92": "745d6fb5cd101a04f22dc9ff9ada4451d95c243e24c1103a960928b104fcf6a1",
+      "v93": "745d6fb5cd101a04f22dc9ff9ada4451d95c243e24c1103a960928b104fcf6a1",
+      "same": true
+    },
+    "jess-route-provenance-v92.js": {
+      "v92": "43483c2d0416a28930452cd8c7522f6ab28c7720ec03ca2bf5141071edf82922",
+      "v93": "43483c2d0416a28930452cd8c7522f6ab28c7720ec03ca2bf5141071edf82922",
+      "same": true
+    }
+  },
+  "modified_product_files": [
+    "app.js",
+    "index.html",
+    "VERSION.txt",
+    "README.txt"
+  ],
+  "business_meaning_changes": 0
+}

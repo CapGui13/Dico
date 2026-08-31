@@ -1,0 +1,64 @@
+DICTIONNAIRE JESS — V88 PERFORMANCE + SOURCE LIGHTING
+=====================================================
+
+BASE
+- V87 SEMANTIC MERGE + DISPLAY CLEANUP.
+- Les runtimes métier jess-runtime.js et external-runtime.js restent bit-identiques à V87/V86.
+
+1. RÉGRESSION VISUELLE CORRIGÉE
+La bidding box retrouve les trois niveaux voulus en mode mixte :
+- Jess documenté : enchère claire / couleur normale ;
+- Chailley ou référence externe seulement : enchère semi-éclairée (classe externalNext) ;
+- aucune source : enchère sombre (hardDimmed).
+
+Cause trouvée : une optimisation héritée de V81 supprimait complètement le calcul externe dès qu'au moins
+une continuation Jess existait. V86 ayant créé 15 continuations Jess supplémentaires, davantage de positions
+entraient dans cette branche et les propositions Chailley devenaient visuellement indiscernables des inconnues.
+V88 supprime cette exclusivité visuelle : Jess reste prioritaire pour le contenu, mais Chailley reste visible en
+couche secondaire.
+
+2. INDEX LÉGER POUR LA COLORATION CHAILLEY
+- Nouveau fichier external-hints.js : ~342 Ko non compressés.
+- Il contient uniquement les index de continuations nécessaires à la coloration de la bidding box.
+- Le gros external-runtime.js (~12 Mo) n'est donc plus chargé uniquement pour savoir quelles cases semi-éclairer.
+- Le runtime externe complet reste paresseux et n'est chargé que lorsqu'une définition externe est réellement nécessaire.
+- Le selftest reconstruit l'index depuis external-runtime.js et vérifie l'identité de l'index Chailley utilisable.
+
+3. LATENCE / RECHERCHES JESS
+Plusieurs chemins chauds rescannaient les 3 706 groupes Jess plusieurs fois pendant un même rendu :
+- allMatches / allMatchesMode2 ;
+- jessContinuationBidSet ;
+- jessPathMatches ;
+- recherches de séquence exacte ;
+- fusion répétée des mêmes variantes externes V87.
+
+V88 ajoute :
+- cache contextuel des correspondances Jess ;
+- cache des continuations Jess ;
+- cache des continuations externes ;
+- cache des variantes externes fusionnées ;
+- index direct sequence -> groupes pour les recherches exactes.
+
+Micro-benchmark Node fourni dans tests/V88_PERF_BENCH.txt : les recherches exactes répétées passent de rescans
+linéaires de tout le corpus à une consultation d'index. Cette mesure n'est pas un benchmark de l'interface Chrome,
+mais elle confirme la suppression d'un coût algorithmique inutile important.
+
+4. SÉMANTIQUE
+- Aucun changement de règle Jess.
+- Aucun changement de règle Chailley / références.
+- La fusion sémantique et le nettoyage des renvois documentaires de V87 sont conservés.
+- La famille 3e couleur forcing V86 est conservée.
+- Les 17 arbitrages humains restent inchangés.
+
+5. TESTS
+- V88 selftest : PASS.
+- V87 semantic merge : PASS.
+- V86 famille 3eF : PASS.
+- V84 restart / undo : 10/10.
+- app.js : syntaxe OK.
+- external-hints.js : syntaxe OK.
+
+Fichiers de contrôle :
+- tests/V88_TEST_RESULTS.txt
+- tests/V88_PERF_BENCH.txt
+- tests/v88_selftest.js

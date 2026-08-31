@@ -1,0 +1,54 @@
+{
+  "version": "V90",
+  "base_group_count": 3706,
+  "base_generic_rule_count": 252,
+  "definition_role_counts": {
+    "None": 3750,
+    "continuation_rule": 59,
+    "embedded_continuation_v80": 68
+  },
+  "deterministic_routes_detected": 24,
+  "deterministic_routes_already_indexed": 13,
+  "missing_routes_detected_by_strict_scanner": 11,
+  "materialized_routes": 10,
+  "quarantined_routes": 2,
+  "materialized_sequences": [
+    "1♣ – 1♠ – 1SA – 2♣ – 2♦ – 2♠",
+    "1♣ – 1♠ – 1SA – 2♣ – 2♦ – 2SA",
+    "1♠ – 1SA – 2SA – 3♦ – 3♥ – 3SA – 4♥",
+    "1SA – 2♦ – 2♥ – 2SA – 3♣",
+    "1SA – 2♦ – 2♥ – 2SA – 3♦",
+    "1SA – 2♦ – 2♥ – 2SA – 3♥",
+    "1SA – 2♥ – 2♠ – 2SA – 3♣",
+    "1SA – 2♥ – 2♠ – 2SA – 3SA",
+    "2♣ – 2♦ – 3♣ – 3♦ – 3♥",
+    "2♣ – 2♦ – 3♣ – 3♦ – 3♠"
+  ],
+  "quarantined": [
+    {
+      "sequence": "1♣ – 1♦ – 2SA – 3♣ – 3♦ – 3♥",
+      "parent": "1♣ – 1♦ – 2SA – 3♣ – 3♦",
+      "bid": "3♥",
+      "reason": "major4_family",
+      "verb": "annonce",
+      "expected_actor": "répondant",
+      "text": "M44\t\tSur quoi le répondant annonce sa M4 en croisé (cf infra)",
+      "source_path": "02 - Ouverture mineure/03 - Check-back Stayman.docx",
+      "paragraph_index": 56,
+      "already_exists": false
+    },
+    {
+      "sequence": "1♣ – 1♦ – 2SA – 3♣ – 3♦ – 3♠",
+      "parent": "1♣ – 1♦ – 2SA – 3♣ – 3♦",
+      "bid": "3♠",
+      "reason": "major4_family",
+      "verb": "annonce",
+      "expected_actor": "répondant",
+      "text": "M44\t\tSur quoi le répondant annonce sa M4 en croisé (cf infra)",
+      "source_path": "02 - Ouverture mineure/03 - Check-back Stayman.docx",
+      "paragraph_index": 56,
+      "already_exists": false
+    }
+  ],
+  "note": "Le scanner strict exige que le sujet de l’action corresponde au prochain joueur. Les 2 branches Check-back « M44 ... annonce sa M4 en croisé » sont conservées en quarantaine car le sens croisé exact n’est pas suffisamment isolé par cette seule phrase. La branche fit ♥ après Texas est ajoutée par résolution contextuelle univoque de « annonce son fit »."
+}

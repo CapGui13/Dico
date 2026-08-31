@@ -1,0 +1,8 @@
+[OK] Collision cœur attestée : Jess FM vs Chailley NF
+[OK] Collision pique attestée : singleton Jess vs sans singleton Chailley
+[OK] Le cas utilisateur 3♣ est bien une fiche Chailley sous la barrière
+[OK] La branche cœur symétrique est également protégée
+[OK] Mode Chailley exclusif reste consultable
+[OK] Séquences Jess prévues sans sens autonome restent hors du garde V89
+[OK] Le garde est branché sur affichage + hints + index complet + labels
+[OK] Runtimes métier inchangés depuis V88

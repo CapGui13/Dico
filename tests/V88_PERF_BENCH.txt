@@ -1,0 +1,4 @@
+1000 exact lookups: scan=49.62 ms index=0.15 ms ratio=326.2x checksum=OK
+5000 exact lookups: scan=244.35 ms index=0.24 ms ratio=1035.8x checksum=OK
+10000 exact lookups: scan=479.89 ms index=0.49 ms ratio=969.8x checksum=OK
+Groups=3706, exact-index keys=3115

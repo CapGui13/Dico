@@ -1,0 +1,47 @@
+DICTIONNAIRE JESS — V91 FULL SOURCE CLOSURE
+=============================================
+
+BASE
+- V90 SOURCE RULE CLOSURE.
+- Couche additive uniquement : les gros runtimes et app.js ne sont pas modifiés.
+
+1. AUDIT EXHAUSTIF DES continuation_rule
+Le runtime Jess d’origine contient 59 définitions marquées continuation_rule. V91 les relit toutes, famille par famille.
+Classement :
+- 19 couvertes ou fermables proprement par une route exacte ;
+- 14 règles dynamiques/générales (« X puis X », « X puis couleur », etc.) dont l’action intermédiaire n’est pas spécifiée : pas d’énumération inventée ;
+- 25 règles provenant de sources MIXTE à perspective non suffisamment normalisée : quarantaine ;
+- 1 reconstruction ambiguë/illégale : quarantaine.
+
+2. 26 ROUTES EXACTES AJOUTÉES
+- Check-back : 2 routes « M4 en croisé » anciennement en quarantaine V90 ;
+- Cachalot : 4 ;
+- 1♦–2♣–X : 7 choix aval explicitement autorisés par la source ;
+- Contre d’appel 401a : 6 ;
+- Défense Kerlero contre 1SA faible : 4 ;
+- Sandwich 405b : 3.
+
+Les deux routes Check-back sont désormais résolues : après ...3♦ = M44, 3♥ montre ♠4 et 3♠ montre ♥4. Cette résolution est recoupée par l’exemple « s’il veut jouer à ♠, le répondant annonce 3♥, en croisé » et par l’usage identique du croisé dans le Double Stayman.
+
+3. ANCIEN AUDIT STRUCTUREL 153
+Le fichier V83_REMAINING_STRUCTURAL_153.json a été revérifié contre la base actuelle : 153/153 séquences ont maintenant une fiche exacte non masquée et porteuse de sens. Il n’y a donc pas 153 trous supplémentaires à combler.
+
+4. CE QUI RESTE VOLONTAIREMENT NON MATÉRIALISÉ
+V91 ne fabrique pas de séquence quand la règle dépend d’une enchère adverse/partenaire non précisée, quand la source est MIXTE et sa perspective incertaine, ou quand la reconstruction elle-même est douteuse. Ces 40 cas sont conservés et documentés dans audit/V91_CONTINUATION_RULES_59.json.
+
+5. GARANTIES
+- aucun sens Chailley utilisé pour ces ajouts ;
+- jess-runtime.js inchangé ;
+- external-runtime.js inchangé ;
+- external-hints.js inchangé ;
+- app.js inchangé ;
+- V89 semantic path guard conservé ;
+- V90 source closure conservée.
+
+FICHIERS AJOUTÉS
+- jess-source-closure-v91.js
+- tools/v91_full_source_closure_audit.js
+- audit/V91_FULL_SOURCE_CLOSURE_AUDIT.json
+- audit/V91_CONTINUATION_RULES_59.json
+- tests/v91_selftest.js
+- tests/V91_TEST_RESULTS.txt

@@ -1,0 +1,41 @@
+V93 BROWSER GATE — PASS
+27/27 contrôles OK
+Chromium headless via Playwright; local source files injected into an in-memory document because direct file:// navigation is blocked by the execution policy
+
+[OK] Desktop: démarrage en Séq à 2 / Mixte — {'mode': '2', 'seq': [], 'selected': None, 'dealerCamp': 'us', 'opponentProfile': 'standard', 'sourceMode': 'mixed', 'scenario': '*'}
+[OK] Desktop: 4 filtres source visibles — 4
+[OK] Desktop: parser strict ne modifie pas la séquence invalide — []
+[OK] Desktop: parser strict signale le fragment — Élément non reconnu : toto.
+[OK] Desktop: saisie manuelle valide normalisée — ['1♣', '1♦', '1SA']
+[OK] Desktop: mode Chailley visible et actif — sourceModeBtn active
+[OK] Desktop: retour Mixte — mixed
+[OK] Desktop: undo actif dans son contexte
+[OK] Desktop: changement 2→4 vide la séquence — {'mode': '4', 'seq': [], 'selected': None, 'dealerCamp': 'us', 'opponentProfile': 'standard', 'sourceMode': 'mixed', 'scenario': '*'}
+[OK] Desktop: undo ancien mode désactivé
+[OK] Desktop: restauration cross-mode impossible — []
+[OK] Desktop: Passe initial éclairé, donneur Nous — special pass knownNext
+[OK] Desktop: Passe initial éclairé, donneur Eux — special pass knownNext
+[OK] Desktop: Drury jouable sur 4 sièges — ['Passe', 'Passe', '1♥', 'Passe', '2♣']
+[OK] Desktop: sens Drury rendu après clic — Signification de 2♣
+2
+♣
+Drury garantissant un fit d’au moins 3 cartes, dans une main maximale du passe initial
+Drury
+Drury
+Artificielle / conventionnelle
+Information de fit
+SOURCES
+Jess · 03 - Ouverture majeure/04 - Drury.docx · §11
+Jess · 03 - Ouverture majeure/04 - Drury.docx · §3
+[OK] Desktop: inversion donneur conserve la séquence — ["Passe","Passe","1♥","Passe","2♣"] -> ["Passe","Passe","1♥","Passe","2♣"]
+[OK] Desktop: pas de saut vertical au rerender — 420->420
+[OK] Desktop: aucune exception JS
+[OK] Mobile: pas de débordement horizontal initial — {'innerWidth': 390, 'scrollWidth': 375}
+[OK] Mobile: filtre Chailley accessible
+[OK] Mobile: sélecteur donneur visible en Séq à 4
+[OK] Mobile: Passe initial éclairé — special pass knownNext
+[OK] Mobile: saisie manuelle fonctionne — ['1SA', 'Passe', '2♥', 'Passe', '2♠']
+[OK] Mobile: filtre Jess actif
+[OK] Mobile: pas de débordement après interactions — {'innerWidth': 390, 'scrollWidth': 375}
+[OK] Mobile: les 4 colonnes de table restent entièrement visibles
+[OK] Mobile: aucune exception JS

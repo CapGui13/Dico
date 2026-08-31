@@ -1,0 +1,75 @@
+DICTIONNAIRE JESS — V87 SEMANTIC MERGE + DISPLAY CLEANUP
+========================================================
+
+Base : V86 3EF FAMILY CLOSURE.
+Objet : corriger les définitions externes/Jess qui se recoupent à l'écran et supprimer les renvois de mise en page des documents source.
+
+1. CAS SIGNALÉ
+---------------
+Séquence : 1♣ – 1♥ – 2♣ – 2♦
+Avant : deux cartes Chailley recouvrantes, dont une contenant « Voir les développements page suivante ».
+Après : une seule définition :
+« 3e couleur forcing artificielle, 10H+ environ, avec ou sans ♦ ; demande à l’ouvreur de poursuivre sa description. Non autoforcing. »
+Les deux provenances sont conservées uniquement dans le bloc Sources.
+
+2. CAS ANALOGUES 3eF
+---------------------
+Même fusion appliquée à :
+- 1♣ – 1♠ – 2♣ – 2♦ ;
+- 1♦ – 1♠ – 2♦ – 2♥.
+Dans le troisième cas, les compléments réellement sémantiques de la source riche sont conservés (usages possibles, priorité au fit ♠ par 3 cartes).
+
+3. RÈGLE DE FUSION GLOBALE
+---------------------------
+V87 fusionne à l'affichage seulement :
+- les doublons sémantiques stricts ;
+- une formulation courte entièrement subsumée par une formulation plus riche, avec statut forcing compatible ;
+- les formulations concordantes de la même 3e couleur forcing artificielle.
+
+Garde-fous :
+- aucune fusion si une collision Chailley explicite est marquée ;
+- aucune fusion si les statuts forcing sont incompatibles ;
+- les vraies variantes différentes restent séparées.
+
+Résultat mode 2 :
+- 6 231 variantes externes brutes ;
+- 6 150 cartes d'affichage après fusion ;
+- 81 cartes redondantes supprimées visuellement ;
+- 80 séquences simplifiées.
+
+4. NETTOYAGE DES RENVOIS DOCUMENTAIRES
+---------------------------------------
+Les textes affichés ne montrent plus les renvois de mise en page du type :
+- « voir les développements page suivante » ;
+- « voir ci-dessus / ci-dessous » ;
+- « voir plus haut / plus bas » ;
+- « cf. introduction / page suivante » ;
+- parenthèses « (cf. …) » / « (voir …) » purement documentaires.
+
+97 entrées mode 2 contenaient au moins un de ces artefacts dans leur texte source brut.
+Le runtime source reste intégralement inchangé : le nettoyage est uniquement une couche d'affichage.
+
+5. SOURCES / TRAÇABILITÉ
+-------------------------
+Lorsqu'une carte fusionne plusieurs sources, l'UI affiche une seule définition et un badge « N sources concordantes » ; toutes les provenances restent listées dans Sources.
+
+6. INTÉGRITÉ
+------------
+- jess-runtime.js : bit-identique à V86.
+- external-runtime.js : bit-identique à V86.
+- aucune règle de bridge ajoutée ou supprimée dans cette passe.
+- les arbitrages humains V83 sont inchangés.
+
+7. TESTS
+--------
+- V87 : 11/11 contrôles OK.
+- Régression V86 : tous les contrôles OK.
+- Régression V84 restart/undo : 10/10.
+- Syntaxe : app.js, jess-runtime.js, external-runtime.js OK.
+
+Fichiers d'audit :
+- audit/V87_DISPLAY_MERGE_MATRIX.json
+- audit/V87_DOCUMENT_NAVIGATION_CLEANUP.json
+- tests/V87_TEST_RESULTS.txt
+- tests/V86_REGRESSION_ON_V87.txt
+- tests/V84_REGRESSION_ON_V87.txt

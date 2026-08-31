@@ -1,0 +1,93 @@
+{
+  "version": "V92_P1_HARDENING",
+  "generated_from": "V91 + V90/V91 source closures",
+  "semantic_barrier_count": 34,
+  "semantic_barriers": [
+    "1♣ – 2♠",
+    "1♣ – 2♣",
+    "1♣ – 2♥",
+    "1♣ – 2♦",
+    "1♣ – 3♣",
+    "1♥ – 1SA",
+    "1♥ – 3♣",
+    "1♥ – 3♥",
+    "1♦ – 2♦",
+    "1♦ – 3♣",
+    "1♦ – 3♦",
+    "2♠ – 4♥",
+    "2♥ – 2SA",
+    "2♥ – 2♠",
+    "2♥ – 3♦",
+    "2♦ – 2SA",
+    "2♦ – 3♣",
+    "1♠ – 2♦ – 2SA",
+    "1♣ – 1♥ – 3♦",
+    "1♣ – 1♦ – 1♥",
+    "1♥ – 2♣ – 2SA",
+    "1♦ – 2SA – 3♣",
+    "1♦ – 2SA – 4♥",
+    "1♦ – 2♥ – 3♣",
+    "2♦ – 2♥ – 3♣",
+    "2♦ – 3♦ – 4♣",
+    "1SA – 2♥ – 2♠ – 2SA",
+    "1SA – 2♦ – 2♥ – 2SA",
+    "1SA – 2♦ – 2♥ – 2♠",
+    "1♣ – 1♦ – 1SA – 3♦",
+    "2♦ – 2♥ – 2♠ – 3♥",
+    "1♣ – 1♠ – 2♠ – 2SA – 3♠",
+    "1♣ – 1♠ – 2♥ – 2♠ – 3♠",
+    "1♣ – 1♦ – 1♥ – 1♠ – 1SA"
+  ],
+  "scenario_a_count": 138,
+  "scenario_a_partnership_count": 61,
+  "scenario_a_table_count": 77,
+  "all_mode4_partnership_count": 61,
+  "all_mode4_table_count": 2234,
+  "multi_display_route_count": 185,
+  "no_display_route_count": 5,
+  "quarantined_unresolved_routes": [
+    {
+      "id": "29d56312d79c28",
+      "scenario": "E — Les adversaires ouvrent / notre camp intervient",
+      "sequence": "1SA",
+      "definition_summaries": [
+        "7+-10-H, ne promet pas l’arrêt"
+      ]
+    },
+    {
+      "id": "92e7efd252e2df",
+      "scenario": "E — Les adversaires ouvrent / notre camp intervient",
+      "sequence": "2SA",
+      "definition_summaries": [
+        "10+-11H, promet l’arrêt"
+      ]
+    },
+    {
+      "id": "2f57255faa15c5",
+      "scenario": "E — Les adversaires ouvrent / notre camp intervient",
+      "sequence": "3SA",
+      "definition_summaries": [
+        "12H+"
+      ]
+    },
+    {
+      "id": "9afb0cc2c2b8d3",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "3SA",
+      "definition_summaries": [
+        "montre le bicolore mineur non-FM",
+        "peut s’annoncer dès qu’on possède l’arrêt dans un jeu de 15H+, régulier ou non",
+        "est un bon pari, puisqu’on n’envisage pas d’autre contrat de manche"
+      ]
+    },
+    {
+      "id": "b83bc6dc16c06f",
+      "scenario": "F — Défense contre une ouverture adverse",
+      "sequence": "4SA",
+      "definition_summaries": [
+        "est limité à la manche"
+      ]
+    }
+  ],
+  "policy": "canonical four-seat expansion; only opponent Pass may be implicit; meaningful Jess endpoints belong to our camp"
+}

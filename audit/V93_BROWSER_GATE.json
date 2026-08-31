@@ -1,0 +1,145 @@
+{
+  "version": "V93_P2_UX_BROWSER_GATE",
+  "engine": "Chromium headless via Playwright; local source files injected into an in-memory document because direct file:// navigation is blocked by the execution policy",
+  "status": "PASS",
+  "passed": 27,
+  "total": 27,
+  "checks": [
+    {
+      "name": "Desktop: démarrage en Séq à 2 / Mixte",
+      "passed": true,
+      "detail": "{'mode': '2', 'seq': [], 'selected': None, 'dealerCamp': 'us', 'opponentProfile': 'standard', 'sourceMode': 'mixed', 'scenario': '*'}"
+    },
+    {
+      "name": "Desktop: 4 filtres source visibles",
+      "passed": true,
+      "detail": "4"
+    },
+    {
+      "name": "Desktop: parser strict ne modifie pas la séquence invalide",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Desktop: parser strict signale le fragment",
+      "passed": true,
+      "detail": "Élément non reconnu : toto."
+    },
+    {
+      "name": "Desktop: saisie manuelle valide normalisée",
+      "passed": true,
+      "detail": "['1♣', '1♦', '1SA']"
+    },
+    {
+      "name": "Desktop: mode Chailley visible et actif",
+      "passed": true,
+      "detail": "sourceModeBtn active"
+    },
+    {
+      "name": "Desktop: retour Mixte",
+      "passed": true,
+      "detail": "mixed"
+    },
+    {
+      "name": "Desktop: undo actif dans son contexte",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Desktop: changement 2→4 vide la séquence",
+      "passed": true,
+      "detail": "{'mode': '4', 'seq': [], 'selected': None, 'dealerCamp': 'us', 'opponentProfile': 'standard', 'sourceMode': 'mixed', 'scenario': '*'}"
+    },
+    {
+      "name": "Desktop: undo ancien mode désactivé",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Desktop: restauration cross-mode impossible",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Desktop: Passe initial éclairé, donneur Nous",
+      "passed": true,
+      "detail": "special pass knownNext"
+    },
+    {
+      "name": "Desktop: Passe initial éclairé, donneur Eux",
+      "passed": true,
+      "detail": "special pass knownNext"
+    },
+    {
+      "name": "Desktop: Drury jouable sur 4 sièges",
+      "passed": true,
+      "detail": "['Passe', 'Passe', '1♥', 'Passe', '2♣']"
+    },
+    {
+      "name": "Desktop: sens Drury rendu après clic",
+      "passed": true,
+      "detail": "Signification de 2♣\n2\n♣\nDrury garantissant un fit d’au moins 3 cartes, dans une main maximale du passe initial\nDrury\nDrury\nArtificielle / conventionnelle\nInformation de fit\nSOURCES\nJess · 03 - Ouverture majeure/04 - Drury.docx · §11\nJess · 03 - Ouverture majeure/04 - Drury.docx · §3"
+    },
+    {
+      "name": "Desktop: inversion donneur conserve la séquence",
+      "passed": true,
+      "detail": "[\"Passe\",\"Passe\",\"1♥\",\"Passe\",\"2♣\"] -> [\"Passe\",\"Passe\",\"1♥\",\"Passe\",\"2♣\"]"
+    },
+    {
+      "name": "Desktop: pas de saut vertical au rerender",
+      "passed": true,
+      "detail": "420->420"
+    },
+    {
+      "name": "Desktop: aucune exception JS",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile: pas de débordement horizontal initial",
+      "passed": true,
+      "detail": "{'innerWidth': 390, 'scrollWidth': 375}"
+    },
+    {
+      "name": "Mobile: filtre Chailley accessible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile: sélecteur donneur visible en Séq à 4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile: Passe initial éclairé",
+      "passed": true,
+      "detail": "special pass knownNext"
+    },
+    {
+      "name": "Mobile: saisie manuelle fonctionne",
+      "passed": true,
+      "detail": "['1SA', 'Passe', '2♥', 'Passe', '2♠']"
+    },
+    {
+      "name": "Mobile: filtre Jess actif",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile: pas de débordement après interactions",
+      "passed": true,
+      "detail": "{'innerWidth': 390, 'scrollWidth': 375}"
+    },
+    {
+      "name": "Mobile: les 4 colonnes de table restent entièrement visibles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile: aucune exception JS",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "error": ""
+}

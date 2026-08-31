@@ -1,0 +1,45 @@
+DICTIONNAIRE JESS — V84 RESTART / UNDO HARDENING
+================================================
+
+BASE
+- Base technique : V83 STRUCTURAL_FALLBACK_AUDIT.
+- Les runtimes métier jess-runtime.js et external-runtime.js sont bit-identiques à V83.
+- Aucun arbitrage Jess/Chailley n'a été modifié automatiquement.
+
+OBJECTIF DE LA PASSE
+Durcir la navigation entre donnes et la fonction Annuler sans inventer de sens d'enchère.
+
+CHANGEMENTS UI
+1. Fermeture réelle d'une enchère reconnue :
+   - 4 Passe initiaux ;
+   - ou 3 Passe consécutifs après au moins une action non-Passe.
+2. Après une enchère réellement fermée, un clic sur Passe ou sur une enchère contractuelle démarre la donne suivante automatiquement.
+3. X et XX ne peuvent pas démarrer artificiellement une nouvelle donne.
+4. Le restart rapide V72 par enchère contractuelle moins chère reste actif hors enchère fermée.
+5. Le remplacement du carton sélectionné par une enchère alternative crée maintenant un snapshot : Annuler restaure exactement le carton remplacé.
+6. terminalStatus(), déjà présent mais non exploité visuellement en V83, est maintenant affiché dans la zone des continuations lorsqu'une source décrit explicitement l'enchère comme « pour jouer », « PLJ », « conclusion » ou « enchère d'arrêt ». Ce statut n'interdit aucune intervention adverse et ne ferme pas artificiellement la séquence.
+
+AUDIT MÉTIER CONSERVATEUR
+- V83 avait examiné 209 groupes structurels.
+- 15 promotions précises avaient été ajoutées.
+- 35 groupes structurels douteux/rares avaient été mis en quarantaine.
+- 153 groupes avaient été conservés en sens structurel uniquement faute de preuve autonome suffisante.
+- Relecture ciblée des 7 reliquats de séq à 2 : ils servent principalement de nœuds de contexte pour des continuations documentées ; aucune nouvelle définition n'est promue en V84.
+- Les conflits forts actifs et les 17 arbitrages humains issus des DOCX restent séparés et non auto-résolus.
+
+TESTS
+Voir tests/V84_TEST_RESULTS.txt.
+- 8/8 cas fonctionnels de restart.
+- snapshot de remplacement alternatif vérifié.
+- branche d'affichage terminal vérifiée.
+- syntaxe app.js vérifiée.
+- runtimes métier comparés bit à bit avec V83.
+
+FICHIERS D'AUDIT
+- audit/V83_STRUCTURAL_AUDIT_SNAPSHOT.json
+- audit/V83_REMAINING_STRUCTURAL_153.json
+- audit/V83_ACTIVE_STRONG_CONFLICTS_14.json
+- arbitrages/Arbitrages_Jess_V83_17_cas_clarifies.docx
+
+STATUT
+V84 est une passe UI / fiabilité sûre. Elle ne prétend pas résoudre les décisions de système qui nécessitent encore un arbitrage humain.
