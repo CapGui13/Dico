@@ -532,6 +532,29 @@ function parseDetailed(s){
   return {tokens,invalid};
 }
 function parse(s){return parseDetailed(s).tokens}
+// The four-seat mode is a real auction; the two-seat mode is a partnership
+// shorthand. Never silently accept a descending contract in either mode.
+function manualAuctionError(tokens,mode){
+  const prefix=[];
+  let contractSeat=-1, doubling=0;
+  for(let i=0;i<tokens.length;i++){
+    const call=tokens[i],label=`Enchère ${i+1} (${call})`;
+    if(mode==='4'&&auctionIsClosed(prefix))return `${label} : la séquence est déjà terminée.`;
+    if(isContractBid(call)){
+      if(!legalContractContinuation(prefix,call))return `${label} : le contrat doit être supérieur au précédent.`;
+      contractSeat=i;doubling=0;
+    }else if(mode==='4'&&call==='X'){
+      if(contractSeat<0||doubling!==0||(i-contractSeat)%2===0)return `${label} : contre non autorisé dans cette séquence.`;
+      doubling=1;
+    }else if(mode==='4'&&call==='XX'){
+      if(contractSeat<0||doubling!==1||(i-contractSeat)%2!==0)return `${label} : surcontre non autorisé dans cette séquence.`;
+      doubling=2;
+    }
+    prefix.push(call);
+  }
+  return '';
+}
+
 function setManualError(msg=''){
   const el=$('manualError'); if(!el)return;
   el.textContent=msg; el.classList.toggle('visible',!!msg);
@@ -1981,6 +2004,8 @@ $('applyManual').addEventListener('click',()=>{
     return;
   }
   const proposed=parsed.tokens;
+  const legalityError=manualAuctionError(proposed,state.mode);
+  if(legalityError){setManualError(legalityError);return;}
   if(sourceIsExternalOnly()&&!sequenceAllowedByExternalPath(proposed)){
     setManualError('Cette séquence sort des branches documentées par la source exclusive active.');
     return;
